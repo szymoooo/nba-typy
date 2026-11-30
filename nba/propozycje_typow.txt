@@ -1,6 +1,7 @@
-Magic @ Pistons -> Typ: Pistons
-Hawks @ Knicks -> Typ: Knicks
-Nuggets @ Raptors -> Typ: Nuggets
-Pelicans @ Trail Blazers -> Typ: Trail Blazers
-Clippers @ Warriors -> Typ: Warriors
-Timberwolves @ Kings -> Typ: Timberwolves
+Wizards @ Hornets -> Typ: Wizards
+Nuggets @ Pistons -> Typ: Pistons
+Thunder @ Nets -> Typ: Thunder
+Lakers @ Rockets -> Typ: Lakers
+Celtics @ Mavericks -> Typ: Mavericks
+Spurs @ Bucks -> Typ: Spurs
+Pelicans @ Kings -> Typ: Pelicans
