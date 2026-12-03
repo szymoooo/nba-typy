@@ -1,32 +1,14 @@
 {
-  "generated_at": "2026-11-22T00:35:58.148918",
-  "date": "2026-11-22",
+  "generated_at": "2026-12-03T09:47:39.716700",
+  "date": "2026-12-03",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "Dziki Warszawa @ Zastal Zielona Góra",
-      "ai_pick": null,
-      "formula_pick": "Dziki Warszawa",
-      "note": "AI fallback"
-    },
-    {
-      "matchup": "Energa Trefl Sopot @ WKS Śląsk Wrocław",
+      "matchup": "WKS Śląsk Wrocław @ Anwil Włocławek",
       "ai_pick": null,
       "formula_pick": "WKS Śląsk Wrocław",
-      "note": "AI fallback"
-    },
-    {
-      "matchup": "AMW Arka Gdynia @ Tasomix Rosiek Stal Ostrów Wielkopolski",
-      "ai_pick": null,
-      "formula_pick": "AMW Arka Gdynia",
-      "note": "AI fallback"
-    },
-    {
-      "matchup": "Legia Warszawa @ MKS Dąbrowa Górnicza",
-      "ai_pick": null,
-      "formula_pick": "MKS Dąbrowa Górnicza",
       "note": "AI fallback"
     }
   ]
