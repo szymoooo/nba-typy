@@ -1,14 +1,20 @@
 {
-  "generated_at": "2026-12-03T09:47:39.716700",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-03T23:11:40.328653",
+  "date": "2026-12-04",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "WKS Śląsk Wrocław @ Anwil Włocławek",
+      "matchup": "Arriva Lotto Twarde Pierniki Toruń @ Górnik Zamek Książ Wałbrzych",
       "ai_pick": null,
-      "formula_pick": "WKS Śląsk Wrocław",
+      "formula_pick": "Górnik Zamek Książ Wałbrzych",
+      "note": "AI fallback"
+    },
+    {
+      "matchup": "Enea Łaciate Astoria Bydgoszcz @ Legia Warszawa",
+      "ai_pick": null,
+      "formula_pick": "Enea Łaciate Astoria Bydgoszcz",
       "note": "AI fallback"
     }
   ]
