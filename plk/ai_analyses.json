@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-03T23:11:40.328653",
-  "date": "2026-12-04",
+  "generated_at": "2026-12-04T23:37:33.717639",
+  "date": "2026-12-05",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "Arriva Lotto Twarde Pierniki Toruń @ Górnik Zamek Książ Wałbrzych",
+      "matchup": "Tasomix Rosiek Stal Ostrów Wielkopolski @ King Szczecin",
       "ai_pick": null,
-      "formula_pick": "Górnik Zamek Książ Wałbrzych",
+      "formula_pick": "King Szczecin",
       "note": "AI fallback"
     },
     {
-      "matchup": "Enea Łaciate Astoria Bydgoszcz @ Legia Warszawa",
+      "matchup": "Dziki Warszawa @ AMW Arka Gdynia",
       "ai_pick": null,
-      "formula_pick": "Enea Łaciate Astoria Bydgoszcz",
+      "formula_pick": "Dziki Warszawa",
       "note": "AI fallback"
     }
   ]
