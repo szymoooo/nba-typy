@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04T23:37:33.717639",
-  "date": "2026-12-05",
+  "generated_at": "2026-12-05T22:54:37.383371",
+  "date": "2026-12-06",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "Tasomix Rosiek Stal Ostrów Wielkopolski @ King Szczecin",
+      "matchup": "WKS Śląsk Wrocław @ PGE Start Lublin",
       "ai_pick": null,
-      "formula_pick": "King Szczecin",
+      "formula_pick": "WKS Śląsk Wrocław",
       "note": "AI fallback"
     },
     {
-      "matchup": "Dziki Warszawa @ AMW Arka Gdynia",
+      "matchup": "Zastal Zielona Góra @ Energa Trefl Sopot",
       "ai_pick": null,
-      "formula_pick": "Dziki Warszawa",
+      "formula_pick": "Zastal Zielona Góra",
       "note": "AI fallback"
     }
   ]
