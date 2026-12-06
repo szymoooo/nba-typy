@@ -8892,13 +8892,13 @@
   {
     "home_team": {
       "name": "Energa Trefl Sopot",
-      "score": 0,
+      "score": 19,
       "team_id": 23,
       "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14"
     },
     "away_team": {
       "name": "Zastal Zielona Góra",
-      "score": 0,
+      "score": 17,
       "team_id": 26,
       "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14"
     },
@@ -8911,8 +8911,8 @@
     "avg_yt_viewers": null,
     "peak_yt_viewers": null,
     "tv_channel": "polsat",
-    "fiba_game_id": null,
-    "odds_home": 5.5,
+    "fiba_game_id": "2963843",
+    "odds_home": 5.6,
     "odds_away": 1.12,
     "city": "Sopot",
     "arena": "Ergo Arena",
@@ -8943,7 +8943,7 @@
     "total_q3_pts": 0,
     "total_q4_pts": 0,
     "total_ot_pts": 0,
-    "possessions": 0,
+    "possessions": 24,
     "highest_lead": 0,
     "round_name": "9 kolejka",
     "stage_name": "Runda Zasadnicza",
