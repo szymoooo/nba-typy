@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-05T22:54:37.383371",
-  "date": "2026-12-06",
+  "generated_at": "2026-12-06T23:01:36.438299",
+  "date": "2026-12-07",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "WKS Śląsk Wrocław @ PGE Start Lublin",
+      "matchup": "Euvic GTK Gliwice @ Energa Czarni Słupsk",
       "ai_pick": null,
-      "formula_pick": "WKS Śląsk Wrocław",
+      "formula_pick": "Euvic GTK Gliwice",
       "note": "AI fallback"
     },
     {
-      "matchup": "Zastal Zielona Góra @ Energa Trefl Sopot",
+      "matchup": "MKS Dąbrowa Górnicza @ Anwil Włocławek",
       "ai_pick": null,
-      "formula_pick": "Zastal Zielona Góra",
+      "formula_pick": "MKS Dąbrowa Górnicza",
       "note": "AI fallback"
     }
   ]
