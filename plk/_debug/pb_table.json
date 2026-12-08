@@ -14,28 +14,15 @@
       "losses_home": 0,
       "losses_away": 1,
       "losses_walkovers": 0,
-      "possessions": 714,
-      "opponents_possessions": 706,
+      "possessions": 719,
+      "opponents_possessions": 713,
       "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
       "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
-      "live_game": {
-        "game_id": 39635,
-        "score": "83-107",
-        "win": false,
-        "opponent_abbr": "WLO",
-        "role": "away",
-        "opponent": "Anwil Włocławek",
-        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-        "date": "07.12.2026 20:15",
-        "draw": false,
-        "fiba_game_id": "2964106",
-        "win_prob": 50.0,
-        "info": "Q4 00:00"
-      },
+      "live_game": null,
       "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=14",
       "streak": "LWWWWWWWW",
       "seconds": 108000.0,
-      "pace": 79.3,
+      "pace": 79.9,
       "ot_number": 0,
       "real_position": 1,
       "games_list": [
@@ -47,8 +34,7 @@
           "role": "away",
           "opponent": "Anwil Włocławek",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "date": "07.12.2026 20:15",
-          "draw": false
+          "date": "07.12.2026 20:15"
         },
         {
           "game_id": 39625,
@@ -344,15 +330,15 @@
         }
       ],
       "points": 17,
-      "offensive_rating": 115.7,
-      "defensive_rating": 109.8,
+      "offensive_rating": 114.9,
+      "defensive_rating": 108.7,
       "wins_percent": 88.9,
-      "small_points_per_100_possessions": 115.7,
+      "small_points_per_100_possessions": 114.9,
       "avg_small_points_scored": 91.8,
       "avg_small_points_lost": 86.1,
-      "avg_possessions": 79.3,
-      "avg_opponents_possessions": 78.4,
-      "net_rating": 5.9,
+      "avg_possessions": 79.9,
+      "avg_opponents_possessions": 79.2,
+      "net_rating": 6.2,
       "small_points_plus_minus": 51,
       "small_points_ratio": 1.066,
       "position": 1
@@ -714,30 +700,17 @@
       "losses_home": 1,
       "losses_away": 3,
       "losses_walkovers": 0,
-      "possessions": 731,
-      "opponents_possessions": 736,
+      "possessions": 738,
+      "opponents_possessions": 741,
       "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
       "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
-      "live_game": {
-        "game_id": 39635,
-        "score": "107-83",
-        "win": true,
-        "opponent_abbr": "DAB",
-        "role": "home",
-        "opponent": "MKS Dąbrowa Górnicza",
-        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-        "date": "07.12.2026 20:15",
-        "draw": false,
-        "fiba_game_id": "2964106",
-        "win_prob": 50.0,
-        "info": "Q4 00:00"
-      },
+      "live_game": null,
       "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=14",
       "streak": "WWWLLWLLWW",
       "seconds": 121500.0,
-      "pace": 72.2,
+      "pace": 72.9,
       "ot_number": 1,
-      "real_position": 6,
+      "real_position": 3,
       "games_list": [
         {
           "game_id": 39635,
@@ -747,8 +720,7 @@
           "role": "home",
           "opponent": "MKS Dąbrowa Górnicza",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "date": "07.12.2026 20:15",
-          "draw": false
+          "date": "07.12.2026 20:15"
         },
         {
           "game_id": 39660,
@@ -1044,15 +1016,15 @@
         }
       ],
       "points": 16,
-      "offensive_rating": 114.9,
-      "defensive_rating": 107.7,
+      "offensive_rating": 113.8,
+      "defensive_rating": 107.0,
       "wins_percent": 60.0,
-      "small_points_per_100_possessions": 114.9,
+      "small_points_per_100_possessions": 113.8,
       "avg_small_points_scored": 84.0,
       "avg_small_points_lost": 79.3,
-      "avg_possessions": 73.1,
-      "avg_opponents_possessions": 73.6,
-      "net_rating": 7.2,
+      "avg_possessions": 73.8,
+      "avg_opponents_possessions": 74.1,
+      "net_rating": 6.8,
       "small_points_plus_minus": 47,
       "small_points_ratio": 1.059,
       "position": 3
@@ -1081,7 +1053,7 @@
       "seconds": 120000.0,
       "pace": 76.5,
       "ot_number": 0,
-      "real_position": 3,
+      "real_position": 4,
       "games_list": [
         {
           "game_id": 39633,
@@ -1424,7 +1396,7 @@
       "seconds": 109500.0,
       "pace": 78.6,
       "ot_number": 1,
-      "real_position": 4,
+      "real_position": 5,
       "games_list": [
         {
           "game_id": 39631,
@@ -1767,7 +1739,7 @@
       "seconds": 108000.0,
       "pace": 75.6,
       "ot_number": 0,
-      "real_position": 5,
+      "real_position": 6,
       "games_list": [
         {
           "game_id": 39630,
