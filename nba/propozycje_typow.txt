@@ -1,4 +1,2 @@
-Heat @ Pacers -> Typ: Heat
-Hornets @ Raptors -> Typ: Raptors
-Nets @ Bulls -> Typ: Bulls
-Warriors @ Pelicans -> Typ: Warriors
+Celtics @ Hawks -> Typ: Hawks
+Spurs @ Grizzlies -> Typ: Spurs
