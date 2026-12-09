@@ -1,20 +1,14 @@
 {
-  "generated_at": "2026-12-06T23:01:36.438299",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-09T23:02:42.558782",
+  "date": "2026-12-10",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "Euvic GTK Gliwice @ Energa Czarni Słupsk",
+      "matchup": "Euvic GTK Gliwice @ Legia Warszawa",
       "ai_pick": null,
-      "formula_pick": "Euvic GTK Gliwice",
-      "note": "AI fallback"
-    },
-    {
-      "matchup": "MKS Dąbrowa Górnicza @ Anwil Włocławek",
-      "ai_pick": null,
-      "formula_pick": "MKS Dąbrowa Górnicza",
+      "formula_pick": "Legia Warszawa",
       "note": "AI fallback"
     }
   ]
