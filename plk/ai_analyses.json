@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T23:02:42.558782",
-  "date": "2026-12-10",
+  "generated_at": "2026-12-11T01:03:20.950465",
+  "date": "2026-12-11",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "Euvic GTK Gliwice @ Legia Warszawa",
+      "matchup": "Energa Czarni Słupsk @ Arriva Lotto Twarde Pierniki Toruń",
       "ai_pick": null,
-      "formula_pick": "Legia Warszawa",
+      "formula_pick": "Arriva Lotto Twarde Pierniki Toruń",
       "note": "AI fallback"
     }
   ]
