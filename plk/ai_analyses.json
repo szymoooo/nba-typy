@@ -1,32 +1,20 @@
 {
-  "generated_at": "2026-12-12T01:10:04.058318",
-  "date": "2026-12-12",
+  "generated_at": "2026-12-12T23:41:33.443757",
+  "date": "2026-12-13",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "WKS Śląsk Wrocław @ Górnik Zamek Książ Wałbrzych",
+      "matchup": "AMW Arka Gdynia @ Zastal Zielona Góra",
       "ai_pick": null,
-      "formula_pick": "Górnik Zamek Książ Wałbrzych",
+      "formula_pick": "AMW Arka Gdynia",
       "note": "AI fallback"
     },
     {
-      "matchup": "Dziki Warszawa @ King Szczecin",
+      "matchup": "Tasomix Rosiek Stal Ostrów Wielkopolski @ MKS Dąbrowa Górnicza",
       "ai_pick": null,
-      "formula_pick": "King Szczecin",
-      "note": "AI fallback"
-    },
-    {
-      "matchup": "Anwil Włocławek @ Enea Łaciate Astoria Bydgoszcz",
-      "ai_pick": null,
-      "formula_pick": "Enea Łaciate Astoria Bydgoszcz",
-      "note": "AI fallback"
-    },
-    {
-      "matchup": "PGE Start Lublin @ Energa Trefl Sopot",
-      "ai_pick": null,
-      "formula_pick": "PGE Start Lublin",
+      "formula_pick": "MKS Dąbrowa Górnicza",
       "note": "AI fallback"
     }
   ]
