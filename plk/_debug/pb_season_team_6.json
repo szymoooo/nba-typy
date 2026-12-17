@@ -2,12 +2,12 @@
   "season_team_id": 4093,
   "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
   "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-  "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=14",
+  "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
   "team": {
     "team_id": 6,
     "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
     "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-    "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=14",
+    "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
     "pzkosz_id": "93",
     "abbreviation": "OST"
   },
@@ -30,211 +30,211 @@
   },
   "avg_stat_line": {
     "points": 75.1,
-    "seconds": 12166.7,
-    "time": "203:00",
-    "f2m": 19.0,
-    "f2a": 37.3,
-    "f2p": 50.9,
-    "f3m": 7.0,
-    "f3a": 25.9,
-    "f3p": 27.0,
-    "ftm": 16.1,
-    "fta": 22.0,
-    "ftp": 73.2,
-    "fgm": 26.0,
-    "fga": 63.2,
-    "fgp": 41.1,
-    "rebounds": 40.8,
-    "off_rebounds": 13.4,
-    "def_rebounds": 27.3,
-    "assists": 16.4,
-    "fouls": 21.6,
-    "fouls_on": 20.7,
-    "turnovers": 15.2,
+    "seconds": 12150.0,
+    "time": "202:00",
+    "f2m": 18.3,
+    "f2a": 36.2,
+    "f2p": 50.6,
+    "f3m": 7.4,
+    "f3a": 26.2,
+    "f3p": 28.2,
+    "ftm": 16.3,
+    "fta": 22.3,
+    "ftp": 73.1,
+    "fgm": 25.7,
+    "fga": 62.4,
+    "fgp": 41.2,
+    "rebounds": 39.3,
+    "off_rebounds": 12.8,
+    "def_rebounds": 26.5,
+    "assists": 16.8,
+    "fouls": 21.4,
+    "fouls_on": 20.9,
+    "turnovers": 15.7,
     "steals": 6.6,
-    "blocks": 3.9,
+    "blocks": 3.6,
     "blocks_on": 3.2,
-    "eval": 84.4,
-    "plus_minus": -41.7
+    "eval": 83.0,
+    "plus_minus": -53.0
   },
   "stat_line": {
-    "points": 676.0,
-    "seconds": 109500.0,
-    "time": "1825:00",
-    "f2m": 171.0,
-    "f2a": 336.0,
-    "f2p": 50.9,
-    "f3m": 63.0,
-    "f3a": 233.0,
-    "f3p": 27.0,
-    "ftm": 145.0,
-    "fta": 198.0,
-    "ftp": 73.2,
-    "fgm": 234.0,
-    "fga": 569.0,
-    "fgp": 41.1,
-    "rebounds": 367.0,
-    "off_rebounds": 121.0,
-    "def_rebounds": 246.0,
-    "assists": 148.0,
-    "fouls": 194.0,
-    "fouls_on": 186.0,
-    "turnovers": 137.0,
-    "steals": 59.0,
-    "blocks": 35.0,
-    "blocks_on": 29.0,
-    "eval": 760.0,
-    "plus_minus": -375.0
+    "points": 751.0,
+    "seconds": 121500.0,
+    "time": "2025:00",
+    "f2m": 183.0,
+    "f2a": 362.0,
+    "f2p": 50.6,
+    "f3m": 74.0,
+    "f3a": 262.0,
+    "f3p": 28.2,
+    "ftm": 163.0,
+    "fta": 223.0,
+    "ftp": 73.1,
+    "fgm": 257.0,
+    "fga": 624.0,
+    "fgp": 41.2,
+    "rebounds": 393.0,
+    "off_rebounds": 128.0,
+    "def_rebounds": 265.0,
+    "assists": 168.0,
+    "fouls": 214.0,
+    "fouls_on": 209.0,
+    "turnovers": 157.0,
+    "steals": 66.0,
+    "blocks": 36.0,
+    "blocks_on": 32.0,
+    "eval": 830.0,
+    "plus_minus": -530.0
   },
   "stat_line_per_36_min": {
-    "points": 66.7,
-    "seconds": 109500.0,
-    "time": "1825:00",
-    "f2m": 16.9,
-    "f2a": 33.1,
-    "f2p": 50.9,
-    "f3m": 6.2,
-    "f3a": 23.0,
-    "f3p": 27.0,
-    "ftm": 14.3,
-    "fta": 19.5,
-    "ftp": 73.2,
-    "fgm": 23.1,
-    "fga": 56.1,
-    "fgp": 41.1,
-    "rebounds": 36.2,
-    "off_rebounds": 11.9,
-    "def_rebounds": 24.3,
-    "assists": 14.6,
-    "fouls": 19.1,
-    "fouls_on": 18.3,
-    "turnovers": 13.5,
-    "steals": 5.8,
-    "blocks": 3.5,
-    "blocks_on": 2.9,
-    "eval": 75.0,
-    "plus_minus": -37.0
+    "points": 66.8,
+    "seconds": 121500.0,
+    "time": "2025:00",
+    "f2m": 16.3,
+    "f2a": 32.2,
+    "f2p": 50.6,
+    "f3m": 6.6,
+    "f3a": 23.3,
+    "f3p": 28.2,
+    "ftm": 14.5,
+    "fta": 19.8,
+    "ftp": 73.1,
+    "fgm": 22.8,
+    "fga": 55.5,
+    "fgp": 41.2,
+    "rebounds": 34.9,
+    "off_rebounds": 11.4,
+    "def_rebounds": 23.6,
+    "assists": 14.9,
+    "fouls": 19.0,
+    "fouls_on": 18.6,
+    "turnovers": 14.0,
+    "steals": 5.9,
+    "blocks": 3.2,
+    "blocks_on": 2.8,
+    "eval": 73.8,
+    "plus_minus": -47.1
   },
   "stat_line_per_100_possessions": {
-    "points": 101.8,
-    "f2m": 25.8,
-    "f2a": 50.6,
-    "f3m": 9.5,
-    "f3a": 35.1,
-    "ftm": 21.8,
-    "fta": 29.8,
-    "fgm": 35.2,
-    "fga": 85.7,
-    "rebounds": 55.3,
-    "off_rebounds": 18.2,
-    "def_rebounds": 37.0,
-    "assists": 22.3,
-    "fouls": 29.2,
-    "fouls_on": 28.0,
-    "turnovers": 20.6,
+    "points": 101.1,
+    "f2m": 24.6,
+    "f2a": 48.7,
+    "f3m": 10.0,
+    "f3a": 35.3,
+    "ftm": 21.9,
+    "fta": 30.0,
+    "fgm": 34.6,
+    "fga": 84.0,
+    "rebounds": 52.9,
+    "off_rebounds": 17.2,
+    "def_rebounds": 35.7,
+    "assists": 22.6,
+    "fouls": 28.8,
+    "fouls_on": 28.1,
+    "turnovers": 21.1,
     "steals": 8.9,
-    "blocks": 5.3,
-    "blocks_on": 4.4,
-    "eval": 114.5,
-    "plus_minus": -56.5,
-    "f2p": 50.9,
-    "f3p": 27.0,
-    "ftp": 73.2,
-    "fgp": 41.1,
-    "seconds": 109500.0,
-    "possessions": 664,
-    "time": "1825:00"
+    "blocks": 4.8,
+    "blocks_on": 4.3,
+    "eval": 111.7,
+    "plus_minus": -71.3,
+    "f2p": 50.6,
+    "f3p": 28.2,
+    "ftp": 73.1,
+    "fgp": 41.2,
+    "seconds": 121500.0,
+    "possessions": 743,
+    "time": "2025:00"
   },
   "advanced_stat_line": {
-    "pace": 72.9,
-    "bench_pts_perc": 33.3,
-    "starters_pts_perc": 66.7,
-    "lead_perc": 33.5,
-    "draw_perc": 5.3,
+    "pace": 73.5,
+    "bench_pts_perc": 34.1,
+    "starters_pts_perc": 65.9,
+    "lead_perc": 30.3,
+    "draw_perc": 4.9,
     "avg_spectators": 2662.5,
-    "polish_pts_perc": 30.2,
-    "polish_time_perc": 29.4,
-    "continuation": 12.52,
-    "fast_break_perc": 17.0,
-    "avg_age": "28-258",
+    "polish_pts_perc": 31.0,
+    "polish_time_perc": 29.7,
+    "continuation": 12.7,
+    "fast_break_perc": 16.9,
+    "avg_age": "28-273",
     "avg_height": 197.1,
-    "ts": 51.5,
-    "drtg": 112.6,
-    "ortg": 101.8,
-    "net_rtg": -10.8,
-    "ftr": 34.8,
-    "efg": 46.7,
-    "f3r": 40.9,
-    "f2r": 59.1,
-    "tov_perc": 17.3,
-    "reb_perc": 51.0,
-    "oreb_perc": 34.7,
-    "dreb_perc": 66.5,
-    "blk_perc": 10.4,
+    "ts": 52.0,
+    "drtg": 114.9,
+    "ortg": 101.1,
+    "net_rtg": -13.8,
+    "ftr": 35.7,
+    "efg": 47.1,
+    "f3r": 42.0,
+    "f2r": 58.0,
+    "tov_perc": 17.9,
+    "reb_perc": 49.7,
+    "oreb_perc": 33.5,
+    "dreb_perc": 64.8,
+    "blk_perc": 9.6,
     "stl_perc": 8.7,
-    "ast_perc": 63.2,
-    "ast_to_tov": 1.08,
-    "hollinger_tov_perc": 14.6
+    "ast_perc": 65.4,
+    "ast_to_tov": 1.07,
+    "hollinger_tov_perc": 15.0
   },
   "opponent_stat_line": {
-    "points": 751.0,
-    "seconds": 109500.0,
-    "time": "1825:00",
-    "f2m": 181.0,
-    "f2a": 337.0,
-    "f2p": 53.7,
-    "f3m": 81.0,
-    "f3a": 273.0,
-    "f3p": 29.7,
-    "ftm": 146.0,
-    "fta": 202.0,
-    "ftp": 72.3,
-    "fgm": 262.0,
-    "fga": 610.0,
-    "fgp": 43.0,
-    "rebounds": 352.0,
-    "off_rebounds": 124.0,
-    "def_rebounds": 228.0,
-    "assists": 169.0,
-    "fouls": 189.0,
-    "fouls_on": 187.0,
-    "turnovers": 100.0,
-    "steals": 75.0,
-    "blocks": 29.0,
-    "blocks_on": 35.0,
-    "eval": 872.0,
-    "plus_minus": 375.0
+    "points": 857.0,
+    "seconds": 121500.0,
+    "time": "2025:00",
+    "f2m": 204.0,
+    "f2a": 374.0,
+    "f2p": 54.5,
+    "f3m": 96.0,
+    "f3a": 314.0,
+    "f3p": 30.6,
+    "ftm": 161.0,
+    "fta": 224.0,
+    "ftp": 71.9,
+    "fgm": 300.0,
+    "fga": 688.0,
+    "fgp": 43.6,
+    "rebounds": 398.0,
+    "off_rebounds": 144.0,
+    "def_rebounds": 254.0,
+    "assists": 198.0,
+    "fouls": 213.0,
+    "fouls_on": 207.0,
+    "turnovers": 113.0,
+    "steals": 86.0,
+    "blocks": 32.0,
+    "blocks_on": 36.0,
+    "eval": 1007.0,
+    "plus_minus": 530.0
   },
   "opponent_avg_stat_line": {
-    "points": 83.4,
-    "seconds": 12166.7,
-    "f2m": 20.1,
+    "points": 85.7,
+    "seconds": 12150.0,
+    "f2m": 20.4,
     "f2a": 37.4,
-    "f2p": 53.7,
-    "f3m": 9.0,
-    "f3a": 30.3,
-    "f3p": 29.7,
-    "ftm": 16.2,
+    "f2p": 54.5,
+    "f3m": 9.6,
+    "f3a": 31.4,
+    "f3p": 30.6,
+    "ftm": 16.1,
     "fta": 22.4,
-    "ftp": 72.3,
-    "fgm": 29.1,
-    "fga": 67.8,
-    "fgp": 43.0,
-    "rebounds": 39.1,
-    "off_rebounds": 13.8,
-    "def_rebounds": 25.3,
-    "assists": 18.8,
-    "fouls": 21.0,
-    "fouls_on": 20.8,
-    "turnovers": 11.1,
-    "steals": 8.3,
+    "ftp": 71.9,
+    "fgm": 30.0,
+    "fga": 68.8,
+    "fgp": 43.6,
+    "rebounds": 39.8,
+    "off_rebounds": 14.4,
+    "def_rebounds": 25.4,
+    "assists": 19.8,
+    "fouls": 21.3,
+    "fouls_on": 20.7,
+    "turnovers": 11.3,
+    "steals": 8.6,
     "blocks": 3.2,
-    "blocks_on": 3.9,
-    "eval": 96.9,
-    "plus_minus": 41.7
+    "blocks_on": 3.6,
+    "eval": 100.7,
+    "plus_minus": 53.0
   },
-  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
-  "total_games_played": 9,
+  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
+  "total_games_played": 10,
   "games": [
     {
       "role": "AWAY",
@@ -252,7 +252,7 @@
         "home_team": {
           "score": 79,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -260,7 +260,7 @@
         "away_team": {
           "score": 84,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -280,7 +280,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {
         "points": 84.0,
         "seconds": 13500.0,
@@ -343,7 +343,7 @@
         "home_team": {
           "score": 65,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -351,7 +351,7 @@
         "away_team": {
           "score": 81,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -371,7 +371,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {
         "points": 65.0,
         "seconds": 12000.0,
@@ -434,7 +434,7 @@
         "home_team": {
           "score": 84,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -442,7 +442,7 @@
         "away_team": {
           "score": 87,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -462,7 +462,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {
         "points": 87.0,
         "seconds": 12000.0,
@@ -525,7 +525,7 @@
         "home_team": {
           "score": 84,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -533,7 +533,7 @@
         "away_team": {
           "score": 74,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -553,7 +553,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {
         "points": 74.0,
         "seconds": 12000.0,
@@ -616,7 +616,7 @@
         "home_team": {
           "score": 83,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -624,7 +624,7 @@
         "away_team": {
           "score": 82,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -644,7 +644,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {
         "points": 82.0,
         "seconds": 12000.0,
@@ -707,7 +707,7 @@
         "home_team": {
           "score": 69,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -715,7 +715,7 @@
         "away_team": {
           "score": 74,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -735,7 +735,7 @@
       },
       "opponent": "Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {
         "points": 69.0,
         "seconds": 12000.0,
@@ -798,7 +798,7 @@
         "home_team": {
           "score": 59,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -806,7 +806,7 @@
         "away_team": {
           "score": 73,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -826,7 +826,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {
         "points": 59.0,
         "seconds": 12000.0,
@@ -889,7 +889,7 @@
         "home_team": {
           "score": 82,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -897,7 +897,7 @@
         "away_team": {
           "score": 86,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -917,7 +917,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {
         "points": 82.0,
         "seconds": 12000.0,
@@ -980,7 +980,7 @@
         "home_team": {
           "score": 107,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -988,7 +988,7 @@
         "away_team": {
           "score": 74,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1008,7 +1008,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {
         "points": 74.0,
         "seconds": 12000.0,
@@ -1057,7 +1057,7 @@
     },
     {
       "role": "AWAY",
-      "won": null,
+      "won": false,
       "legacy_issue": false,
       "game": {
         "league": {
@@ -1069,39 +1069,82 @@
         "season": "2027",
         "game_id": 39637,
         "home_team": {
-          "score": 0,
+          "score": 106,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
         },
         "away_team": {
-          "score": 0,
+          "score": 75,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
         },
         "date": "2026-12-13T15:00:00",
-        "finished": false,
+        "finished": true,
         "in_progress": false,
         "comment": "",
         "overtimes_number": 0,
         "round": "10 kolejka",
         "stage": "Runda Zasadnicza",
         "tv_channel": "yt",
-        "youtube_url": "https://www.youtube.com/watch?v=7ntbK4lwTA4",
+        "youtube_url": "https://www.youtube.com/watch?v=HozCtUE4i6E",
         "external_game_id": null,
-        "home_odds": 1.27,
-        "away_odds": 3.55
+        "home_odds": 1.23,
+        "away_odds": 3.8
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
-      "stat_line": {},
-      "extra_stat_line": {}
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
+      "stat_line": {
+        "points": 75.0,
+        "seconds": 12000.0,
+        "time": "200:00",
+        "f2m": 12.0,
+        "f2a": 26.0,
+        "f2p": 46.2,
+        "f3m": 11.0,
+        "f3a": 29.0,
+        "f3p": 37.9,
+        "ftm": 18.0,
+        "fta": 25.0,
+        "ftp": 72.0,
+        "fgm": 23.0,
+        "fga": 55.0,
+        "fgp": 41.8,
+        "rebounds": 26.0,
+        "off_rebounds": 7.0,
+        "def_rebounds": 19.0,
+        "assists": 20.0,
+        "fouls": 20.0,
+        "fouls_on": 23.0,
+        "turnovers": 20.0,
+        "steals": 7.0,
+        "blocks": 1.0,
+        "blocks_on": 3.0,
+        "eval": 68.0,
+        "plus_minus": -155.0
+      },
+      "extra_stat_line": {
+        "pts_from_turnovers": 5,
+        "pts_from_paint": 20,
+        "made_from_paint": 10,
+        "attempts_from_paint": 18,
+        "seconds_chance_pts": 9,
+        "fast_break_pts": 12,
+        "bench_pts": 31,
+        "highest_lead": 1,
+        "highest_lead_score": "0-1",
+        "highest_run": 6,
+        "highest_run_score": "71-46",
+        "changing_lead": 1,
+        "draws": 1,
+        "seconds_on_lead": 23
+      }
     },
     {
       "role": "HOME",
@@ -1119,7 +1162,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1127,7 +1170,7 @@
         "away_team": {
           "score": 0,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -1140,14 +1183,14 @@
         "round": "11 kolejka",
         "stage": "Runda Zasadnicza",
         "tv_channel": "yt",
-        "youtube_url": null,
+        "youtube_url": "https://www.youtube.com/watch?v=w1rhjuHZUdw",
         "external_game_id": null,
-        "home_odds": null,
-        "away_odds": null
+        "home_odds": 1.95,
+        "away_odds": 1.78
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1167,7 +1210,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1175,7 +1218,7 @@
         "away_team": {
           "score": 0,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -1195,7 +1238,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1215,7 +1258,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1223,7 +1266,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1243,7 +1286,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1263,7 +1306,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1271,7 +1314,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1291,7 +1334,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1311,7 +1354,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -1319,7 +1362,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1339,7 +1382,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1359,7 +1402,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1367,7 +1410,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1387,7 +1430,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1407,7 +1450,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1415,7 +1458,7 @@
         "away_team": {
           "score": 0,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -1435,7 +1478,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1455,7 +1498,7 @@
         "home_team": {
           "score": 0,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -1463,7 +1506,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1483,7 +1526,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1503,7 +1546,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1511,7 +1554,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1531,7 +1574,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1551,7 +1594,7 @@
         "home_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1559,7 +1602,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1579,7 +1622,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1599,7 +1642,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1607,7 +1650,7 @@
         "away_team": {
           "score": 0,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -1627,7 +1670,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1647,7 +1690,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1655,7 +1698,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -1675,7 +1718,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1695,7 +1738,7 @@
         "home_team": {
           "score": 0,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -1703,7 +1746,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1723,7 +1766,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1743,7 +1786,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1751,7 +1794,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1771,7 +1814,7 @@
       },
       "opponent": "Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1791,7 +1834,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1799,7 +1842,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1819,7 +1862,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1839,7 +1882,7 @@
         "home_team": {
           "score": 0,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -1847,7 +1890,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1867,7 +1910,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1887,7 +1930,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1895,7 +1938,7 @@
         "away_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1915,7 +1958,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1935,7 +1978,7 @@
         "home_team": {
           "score": 0,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -1943,7 +1986,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1963,7 +2006,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1983,7 +2026,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1991,7 +2034,7 @@
         "away_team": {
           "score": 0,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -2011,7 +2054,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -2031,7 +2074,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -2039,7 +2082,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -2059,7 +2102,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     }

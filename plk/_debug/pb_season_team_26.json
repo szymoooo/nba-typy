@@ -2,12 +2,12 @@
   "season_team_id": 4097,
   "name": "Zastal Zielona Góra",
   "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-  "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=14",
+  "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
   "team": {
     "team_id": 26,
     "name": "Zastal Zielona Góra",
     "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-    "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=14",
+    "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
     "pzkosz_id": "769",
     "abbreviation": "ZIE"
   },
@@ -29,212 +29,212 @@
     }
   },
   "avg_stat_line": {
-    "points": 84.6,
+    "points": 85.8,
     "seconds": 12000.0,
     "time": "200:00",
-    "f2m": 21.0,
-    "f2a": 37.3,
-    "f2p": 56.2,
-    "f3m": 9.3,
-    "f3a": 27.6,
-    "f3p": 33.9,
+    "f2m": 20.9,
+    "f2a": 37.4,
+    "f2p": 55.9,
+    "f3m": 9.8,
+    "f3a": 27.4,
+    "f3p": 35.8,
     "ftm": 14.6,
-    "fta": 20.8,
-    "ftp": 70.1,
-    "fgm": 30.3,
-    "fga": 64.9,
-    "fgp": 46.7,
-    "rebounds": 34.0,
+    "fta": 21.2,
+    "ftp": 68.9,
+    "fgm": 30.7,
+    "fga": 64.8,
+    "fgp": 47.4,
+    "rebounds": 34.3,
     "off_rebounds": 10.2,
-    "def_rebounds": 23.8,
-    "assists": 22.2,
-    "fouls": 22.1,
-    "fouls_on": 20.6,
-    "turnovers": 13.3,
-    "steals": 9.1,
-    "blocks": 2.8,
-    "blocks_on": 3.0,
-    "eval": 98.6,
-    "plus_minus": -14.4
-  },
-  "stat_line": {
-    "points": 761.0,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 189.0,
-    "f2a": 336.0,
-    "f2p": 56.2,
-    "f3m": 84.0,
-    "f3a": 248.0,
-    "f3p": 33.9,
-    "ftm": 131.0,
-    "fta": 187.0,
-    "ftp": 70.1,
-    "fgm": 273.0,
-    "fga": 584.0,
-    "fgp": 46.7,
-    "rebounds": 306.0,
-    "off_rebounds": 92.0,
-    "def_rebounds": 214.0,
-    "assists": 200.0,
-    "fouls": 199.0,
-    "fouls_on": 185.0,
-    "turnovers": 120.0,
-    "steals": 82.0,
-    "blocks": 25.0,
-    "blocks_on": 27.0,
-    "eval": 887.0,
-    "plus_minus": -130.0
-  },
-  "stat_line_per_36_min": {
-    "points": 76.1,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 18.9,
-    "f2a": 33.6,
-    "f2p": 56.2,
-    "f3m": 8.4,
-    "f3a": 24.8,
-    "f3p": 33.9,
-    "ftm": 13.1,
-    "fta": 18.7,
-    "ftp": 70.1,
-    "fgm": 27.3,
-    "fga": 58.4,
-    "fgp": 46.7,
-    "rebounds": 30.6,
-    "off_rebounds": 9.2,
-    "def_rebounds": 21.4,
-    "assists": 20.0,
-    "fouls": 19.9,
-    "fouls_on": 18.5,
-    "turnovers": 12.0,
-    "steals": 8.2,
-    "blocks": 2.5,
-    "blocks_on": 2.7,
-    "eval": 88.7,
-    "plus_minus": -13.0
-  },
-  "stat_line_per_100_possessions": {
-    "points": 111.4,
-    "f2m": 27.7,
-    "f2a": 49.2,
-    "f3m": 12.3,
-    "f3a": 36.3,
-    "ftm": 19.2,
-    "fta": 27.4,
-    "fgm": 40.0,
-    "fga": 85.5,
-    "rebounds": 44.8,
-    "off_rebounds": 13.5,
-    "def_rebounds": 31.3,
-    "assists": 29.3,
-    "fouls": 29.1,
-    "fouls_on": 27.1,
-    "turnovers": 17.6,
-    "steals": 12.0,
-    "blocks": 3.7,
-    "blocks_on": 4.0,
-    "eval": 129.9,
-    "plus_minus": -19.0,
-    "f2p": 56.2,
-    "f3p": 33.9,
-    "ftp": 70.1,
-    "fgp": 46.7,
-    "seconds": 108000.0,
-    "possessions": 683,
-    "time": "1800:00"
-  },
-  "advanced_stat_line": {
-    "pace": 75.9,
-    "bench_pts_perc": 38.5,
-    "starters_pts_perc": 61.5,
-    "lead_perc": 37.3,
-    "draw_perc": 5.7,
-    "avg_spectators": 4753.7,
-    "polish_pts_perc": 26.0,
-    "polish_time_perc": 33.8,
-    "continuation": 41.52,
-    "fast_break_perc": 15.9,
-    "avg_age": "30-058",
-    "avg_height": 193.9,
-    "ts": 57.1,
-    "drtg": 115.2,
-    "ortg": 111.4,
-    "net_rtg": -3.8,
-    "ftr": 32.0,
-    "efg": 53.9,
-    "f3r": 42.5,
-    "f2r": 57.5,
-    "tov_perc": 15.3,
-    "reb_perc": 48.3,
-    "oreb_perc": 28.3,
-    "dreb_perc": 69.5,
-    "blk_perc": 7.5,
-    "stl_perc": 11.9,
-    "ast_perc": 73.3,
-    "ast_to_tov": 1.67,
-    "hollinger_tov_perc": 12.2
-  },
-  "opponent_stat_line": {
-    "points": 787.0,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 189.0,
-    "f2a": 332.0,
-    "f2p": 56.9,
-    "f3m": 86.0,
-    "f3a": 232.0,
-    "f3p": 37.1,
-    "ftm": 151.0,
-    "fta": 204.0,
-    "ftp": 74.0,
-    "fgm": 275.0,
-    "fga": 564.0,
-    "fgp": 48.8,
-    "rebounds": 327.0,
-    "off_rebounds": 94.0,
-    "def_rebounds": 233.0,
-    "assists": 177.0,
-    "fouls": 188.0,
-    "fouls_on": 196.0,
-    "turnovers": 127.0,
-    "steals": 56.0,
-    "blocks": 27.0,
-    "blocks_on": 25.0,
-    "eval": 905.0,
-    "plus_minus": 130.0
-  },
-  "opponent_avg_stat_line": {
-    "points": 87.4,
-    "seconds": 12000.0,
-    "f2m": 21.0,
-    "f2a": 36.9,
-    "f2p": 56.9,
-    "f3m": 9.6,
-    "f3a": 25.8,
-    "f3p": 37.1,
-    "ftm": 16.8,
-    "fta": 22.7,
-    "ftp": 74.0,
-    "fgm": 30.6,
-    "fga": 62.7,
-    "fgp": 48.8,
-    "rebounds": 36.3,
-    "off_rebounds": 10.4,
-    "def_rebounds": 25.9,
-    "assists": 19.7,
-    "fouls": 20.9,
-    "fouls_on": 21.8,
-    "turnovers": 14.1,
-    "steals": 6.2,
+    "def_rebounds": 24.1,
+    "assists": 22.7,
+    "fouls": 22.2,
+    "fouls_on": 20.8,
+    "turnovers": 12.8,
+    "steals": 9.2,
     "blocks": 3.0,
     "blocks_on": 2.8,
-    "eval": 100.6,
-    "plus_minus": 14.4
+    "eval": 101.5,
+    "plus_minus": -2.0
   },
-  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
-  "total_games_played": 9,
+  "stat_line": {
+    "points": 858.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 209.0,
+    "f2a": 374.0,
+    "f2p": 55.9,
+    "f3m": 98.0,
+    "f3a": 274.0,
+    "f3p": 35.8,
+    "ftm": 146.0,
+    "fta": 212.0,
+    "ftp": 68.9,
+    "fgm": 307.0,
+    "fga": 648.0,
+    "fgp": 47.4,
+    "rebounds": 343.0,
+    "off_rebounds": 102.0,
+    "def_rebounds": 241.0,
+    "assists": 227.0,
+    "fouls": 222.0,
+    "fouls_on": 208.0,
+    "turnovers": 128.0,
+    "steals": 92.0,
+    "blocks": 30.0,
+    "blocks_on": 28.0,
+    "eval": 1015.0,
+    "plus_minus": -20.0
+  },
+  "stat_line_per_36_min": {
+    "points": 77.2,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 18.8,
+    "f2a": 33.7,
+    "f2p": 55.9,
+    "f3m": 8.8,
+    "f3a": 24.7,
+    "f3p": 35.8,
+    "ftm": 13.1,
+    "fta": 19.1,
+    "ftp": 68.9,
+    "fgm": 27.6,
+    "fga": 58.3,
+    "fgp": 47.4,
+    "rebounds": 30.9,
+    "off_rebounds": 9.2,
+    "def_rebounds": 21.7,
+    "assists": 20.4,
+    "fouls": 20.0,
+    "fouls_on": 18.7,
+    "turnovers": 11.5,
+    "steals": 8.3,
+    "blocks": 2.7,
+    "blocks_on": 2.5,
+    "eval": 91.3,
+    "plus_minus": -1.8
+  },
+  "stat_line_per_100_possessions": {
+    "points": 113.3,
+    "f2m": 27.6,
+    "f2a": 49.4,
+    "f3m": 12.9,
+    "f3a": 36.2,
+    "ftm": 19.3,
+    "fta": 28.0,
+    "fgm": 40.6,
+    "fga": 85.6,
+    "rebounds": 45.3,
+    "off_rebounds": 13.5,
+    "def_rebounds": 31.8,
+    "assists": 30.0,
+    "fouls": 29.3,
+    "fouls_on": 27.5,
+    "turnovers": 16.9,
+    "steals": 12.2,
+    "blocks": 4.0,
+    "blocks_on": 3.7,
+    "eval": 134.1,
+    "plus_minus": -2.6,
+    "f2p": 55.9,
+    "f3p": 35.8,
+    "ftp": 68.9,
+    "fgp": 47.4,
+    "seconds": 120000.0,
+    "possessions": 757,
+    "time": "2000:00"
+  },
+  "advanced_stat_line": {
+    "pace": 75.7,
+    "bench_pts_perc": 37.8,
+    "starters_pts_perc": 62.2,
+    "lead_perc": 41.0,
+    "draw_perc": 5.7,
+    "avg_spectators": 4591.3,
+    "polish_pts_perc": 25.1,
+    "polish_time_perc": 32.8,
+    "continuation": 41.44,
+    "fast_break_perc": 16.7,
+    "avg_age": "30-104",
+    "avg_height": 194.0,
+    "ts": 57.9,
+    "drtg": 113.9,
+    "ortg": 113.3,
+    "net_rtg": -0.6,
+    "ftr": 32.7,
+    "efg": 54.9,
+    "f3r": 42.3,
+    "f2r": 57.7,
+    "tov_perc": 14.7,
+    "reb_perc": 49.1,
+    "oreb_perc": 28.3,
+    "dreb_perc": 71.1,
+    "blk_perc": 8.2,
+    "stl_perc": 12.1,
+    "ast_perc": 73.9,
+    "ast_to_tov": 1.77,
+    "hollinger_tov_perc": 11.7
+  },
+  "opponent_stat_line": {
+    "points": 862.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 212.0,
+    "f2a": 365.0,
+    "f2p": 58.1,
+    "f3m": 92.0,
+    "f3a": 257.0,
+    "f3p": 35.8,
+    "ftm": 162.0,
+    "fta": 221.0,
+    "ftp": 73.3,
+    "fgm": 304.0,
+    "fga": 622.0,
+    "fgp": 48.9,
+    "rebounds": 356.0,
+    "off_rebounds": 98.0,
+    "def_rebounds": 258.0,
+    "assists": 196.0,
+    "fouls": 211.0,
+    "fouls_on": 218.0,
+    "turnovers": 140.0,
+    "steals": 57.0,
+    "blocks": 28.0,
+    "blocks_on": 30.0,
+    "eval": 982.0,
+    "plus_minus": 20.0
+  },
+  "opponent_avg_stat_line": {
+    "points": 86.2,
+    "seconds": 12000.0,
+    "f2m": 21.2,
+    "f2a": 36.5,
+    "f2p": 58.1,
+    "f3m": 9.2,
+    "f3a": 25.7,
+    "f3p": 35.8,
+    "ftm": 16.2,
+    "fta": 22.1,
+    "ftp": 73.3,
+    "fgm": 30.4,
+    "fga": 62.2,
+    "fgp": 48.9,
+    "rebounds": 35.6,
+    "off_rebounds": 9.8,
+    "def_rebounds": 25.8,
+    "assists": 19.6,
+    "fouls": 21.1,
+    "fouls_on": 21.8,
+    "turnovers": 14.0,
+    "steals": 5.7,
+    "blocks": 2.8,
+    "blocks_on": 3.0,
+    "eval": 98.2,
+    "plus_minus": 2.0
+  },
+  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
+  "total_games_played": 10,
   "games": [
     {
       "role": "AWAY",
@@ -252,7 +252,7 @@
         "home_team": {
           "score": 105,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -260,7 +260,7 @@
         "away_team": {
           "score": 95,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -280,7 +280,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {
         "points": 95.0,
         "seconds": 12000.0,
@@ -343,7 +343,7 @@
         "home_team": {
           "score": 104,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -351,7 +351,7 @@
         "away_team": {
           "score": 87,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -371,7 +371,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {
         "points": 104.0,
         "seconds": 12000.0,
@@ -434,7 +434,7 @@
         "home_team": {
           "score": 76,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -442,7 +442,7 @@
         "away_team": {
           "score": 84,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -462,7 +462,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {
         "points": 84.0,
         "seconds": 12000.0,
@@ -525,7 +525,7 @@
         "home_team": {
           "score": 78,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -533,7 +533,7 @@
         "away_team": {
           "score": 77,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -553,7 +553,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {
         "points": 78.0,
         "seconds": 12000.0,
@@ -616,7 +616,7 @@
         "home_team": {
           "score": 87,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -624,7 +624,7 @@
         "away_team": {
           "score": 71,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -644,7 +644,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {
         "points": 71.0,
         "seconds": 12000.0,
@@ -707,7 +707,7 @@
         "home_team": {
           "score": 69,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -715,7 +715,7 @@
         "away_team": {
           "score": 74,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -735,7 +735,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {
         "points": 74.0,
         "seconds": 12000.0,
@@ -798,7 +798,7 @@
         "home_team": {
           "score": 91,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -806,7 +806,7 @@
         "away_team": {
           "score": 85,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -826,7 +826,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {
         "points": 85.0,
         "seconds": 12000.0,
@@ -889,7 +889,7 @@
         "home_team": {
           "score": 83,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -897,7 +897,7 @@
         "away_team": {
           "score": 96,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -917,7 +917,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {
         "points": 83.0,
         "seconds": 12000.0,
@@ -980,7 +980,7 @@
         "home_team": {
           "score": 99,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -988,7 +988,7 @@
         "away_team": {
           "score": 87,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1008,7 +1008,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {
         "points": 87.0,
         "seconds": 12000.0,
@@ -1057,7 +1057,7 @@
     },
     {
       "role": "HOME",
-      "won": null,
+      "won": true,
       "legacy_issue": false,
       "game": {
         "league": {
@@ -1069,23 +1069,23 @@
         "season": "2027",
         "game_id": 39641,
         "home_team": {
-          "score": 0,
+          "score": 97,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
         },
         "away_team": {
-          "score": 0,
+          "score": 75,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
         },
         "date": "2026-12-13T12:30:00",
-        "finished": false,
+        "finished": true,
         "in_progress": false,
         "comment": "",
         "overtimes_number": 0,
@@ -1094,14 +1094,57 @@
         "tv_channel": "polsat",
         "youtube_url": null,
         "external_game_id": null,
-        "home_odds": 1.75,
-        "away_odds": 2.0
+        "home_odds": 1.93,
+        "away_odds": 1.78
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
-      "stat_line": {},
-      "extra_stat_line": {}
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
+      "stat_line": {
+        "points": 97.0,
+        "seconds": 12000.0,
+        "time": "200:00",
+        "f2m": 20.0,
+        "f2a": 38.0,
+        "f2p": 52.6,
+        "f3m": 14.0,
+        "f3a": 26.0,
+        "f3p": 53.8,
+        "ftm": 15.0,
+        "fta": 25.0,
+        "ftp": 60.0,
+        "fgm": 34.0,
+        "fga": 64.0,
+        "fgp": 53.1,
+        "rebounds": 37.0,
+        "off_rebounds": 10.0,
+        "def_rebounds": 27.0,
+        "assists": 27.0,
+        "fouls": 23.0,
+        "fouls_on": 23.0,
+        "turnovers": 8.0,
+        "steals": 10.0,
+        "blocks": 5.0,
+        "blocks_on": 1.0,
+        "eval": 127.0,
+        "plus_minus": 110.0
+      },
+      "extra_stat_line": {
+        "pts_from_turnovers": 13,
+        "pts_from_paint": 40,
+        "made_from_paint": 20,
+        "attempts_from_paint": 37,
+        "seconds_chance_pts": 14,
+        "fast_break_pts": 22,
+        "bench_pts": 31,
+        "highest_lead": 23,
+        "highest_lead_score": "97-74",
+        "highest_run": 10,
+        "highest_run_score": "44-40",
+        "changing_lead": 8,
+        "draws": 4,
+        "seconds_on_lead": 1766
+      }
     },
     {
       "role": "AWAY",
@@ -1119,7 +1162,7 @@
         "home_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1127,7 +1170,7 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1142,12 +1185,12 @@
         "tv_channel": "polsat",
         "youtube_url": null,
         "external_game_id": null,
-        "home_odds": null,
-        "away_odds": null
+        "home_odds": 2.65,
+        "away_odds": 1.45
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1167,7 +1210,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1175,7 +1218,7 @@
         "away_team": {
           "score": 0,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -1195,7 +1238,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1215,7 +1258,7 @@
         "home_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1223,7 +1266,7 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1243,7 +1286,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1263,7 +1306,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1271,12 +1314,12 @@
         "away_team": {
           "score": 0,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
         },
-        "date": "2027-01-02T19:45:00",
+        "date": "2027-01-03T19:45:00",
         "finished": false,
         "in_progress": false,
         "comment": "",
@@ -1291,7 +1334,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1311,7 +1354,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1319,19 +1362,19 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
         },
-        "date": "2027-01-10T15:00:00",
+        "date": "2027-01-10T17:30:00",
         "finished": false,
         "in_progress": false,
         "comment": "",
         "overtimes_number": 0,
         "round": "15 kolejka",
         "stage": "Runda Zasadnicza",
-        "tv_channel": "yt",
+        "tv_channel": "polsat",
         "youtube_url": null,
         "external_game_id": null,
         "home_odds": null,
@@ -1339,7 +1382,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1359,7 +1402,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1367,7 +1410,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1387,7 +1430,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1407,7 +1450,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1415,7 +1458,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1435,7 +1478,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1455,7 +1498,7 @@
         "home_team": {
           "score": 0,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -1463,7 +1506,7 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1483,7 +1526,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1503,7 +1546,7 @@
         "home_team": {
           "score": 0,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -1511,7 +1554,7 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1531,7 +1574,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1551,7 +1594,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1559,7 +1602,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1579,7 +1622,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1599,7 +1642,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1607,7 +1650,7 @@
         "away_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1627,7 +1670,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1647,7 +1690,7 @@
         "home_team": {
           "score": 0,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -1655,7 +1698,7 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1675,7 +1718,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1695,7 +1738,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1703,7 +1746,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -1723,7 +1766,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1743,7 +1786,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1751,7 +1794,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1771,7 +1814,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1791,7 +1834,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1799,7 +1842,7 @@
         "away_team": {
           "score": 0,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -1819,7 +1862,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1839,7 +1882,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1847,7 +1890,7 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1867,7 +1910,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1887,7 +1930,7 @@
         "home_team": {
           "score": 0,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -1895,7 +1938,7 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1915,7 +1958,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1935,7 +1978,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1943,7 +1986,7 @@
         "away_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1963,7 +2006,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1983,7 +2026,7 @@
         "home_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1991,7 +2034,7 @@
         "away_team": {
           "score": 0,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -2011,7 +2054,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -2031,7 +2074,7 @@
         "home_team": {
           "score": 0,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -2039,7 +2082,7 @@
         "away_team": {
           "score": 0,
           "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -2059,7 +2102,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     }
