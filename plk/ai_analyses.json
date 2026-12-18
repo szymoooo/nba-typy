@@ -1,20 +1,26 @@
 {
-  "generated_at": "2026-12-17T22:43:21.181385",
-  "date": "2026-12-18",
+  "generated_at": "2026-12-18T22:30:30.124890",
+  "date": "2026-12-19",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "Enea Łaciate Astoria Bydgoszcz @ Tasomix Rosiek Stal Ostrów Wielkopolski",
+      "matchup": "King Szczecin @ AMW Arka Gdynia",
       "ai_pick": null,
-      "formula_pick": "Enea Łaciate Astoria Bydgoszcz",
+      "formula_pick": "King Szczecin",
       "note": "AI fallback"
     },
     {
-      "matchup": "Zastal Zielona Góra @ PGE Start Lublin",
+      "matchup": "Arriva Lotto Twarde Pierniki Toruń @ Legia Warszawa",
       "ai_pick": null,
-      "formula_pick": "Zastal Zielona Góra",
+      "formula_pick": "Legia Warszawa",
+      "note": "AI fallback"
+    },
+    {
+      "matchup": "Energa Czarni Słupsk @ WKS Śląsk Wrocław",
+      "ai_pick": null,
+      "formula_pick": "WKS Śląsk Wrocław",
       "note": "AI fallback"
     }
   ]

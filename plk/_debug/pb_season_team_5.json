@@ -2,12 +2,12 @@
   "season_team_id": 4096,
   "name": "WKS Śląsk Wrocław",
   "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-  "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=14",
+  "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
   "team": {
     "team_id": 5,
     "name": "WKS Śląsk Wrocław",
     "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-    "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=14",
+    "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
     "pzkosz_id": "768",
     "abbreviation": "WRO"
   },
@@ -29,212 +29,212 @@
     }
   },
   "avg_stat_line": {
-    "points": 83.9,
+    "points": 82.9,
     "seconds": 12000.0,
     "time": "200:00",
-    "f2m": 22.5,
+    "f2m": 22.2,
     "f2a": 39.2,
-    "f2p": 57.4,
-    "f3m": 8.1,
-    "f3a": 24.1,
-    "f3p": 33.6,
-    "ftm": 14.6,
-    "fta": 21.0,
-    "ftp": 69.5,
-    "fgm": 30.6,
-    "fga": 63.3,
-    "fgp": 48.3,
-    "rebounds": 33.2,
-    "off_rebounds": 8.5,
-    "def_rebounds": 24.7,
-    "assists": 21.4,
-    "fouls": 20.0,
-    "fouls_on": 19.4,
-    "turnovers": 13.4,
-    "steals": 8.6,
-    "blocks": 2.2,
-    "blocks_on": 2.7,
-    "eval": 96.8,
-    "plus_minus": -11.0
+    "f2p": 56.6,
+    "f3m": 8.0,
+    "f3a": 24.3,
+    "f3p": 33.0,
+    "ftm": 14.5,
+    "fta": 21.2,
+    "ftp": 68.7,
+    "fgm": 30.2,
+    "fga": 63.5,
+    "fgp": 47.6,
+    "rebounds": 33.1,
+    "off_rebounds": 8.6,
+    "def_rebounds": 24.5,
+    "assists": 21.6,
+    "fouls": 20.3,
+    "fouls_on": 19.5,
+    "turnovers": 13.2,
+    "steals": 8.8,
+    "blocks": 2.4,
+    "blocks_on": 2.6,
+    "eval": 95.7,
+    "plus_minus": -10.9
   },
   "stat_line": {
-    "points": 839.0,
-    "seconds": 120000.0,
-    "time": "2000:00",
-    "f2m": 225.0,
-    "f2a": 392.0,
-    "f2p": 57.4,
-    "f3m": 81.0,
-    "f3a": 241.0,
-    "f3p": 33.6,
-    "ftm": 146.0,
-    "fta": 210.0,
-    "ftp": 69.5,
-    "fgm": 306.0,
-    "fga": 633.0,
-    "fgp": 48.3,
-    "rebounds": 332.0,
-    "off_rebounds": 85.0,
-    "def_rebounds": 247.0,
-    "assists": 214.0,
-    "fouls": 200.0,
-    "fouls_on": 194.0,
-    "turnovers": 134.0,
-    "steals": 86.0,
-    "blocks": 22.0,
-    "blocks_on": 27.0,
-    "eval": 968.0,
-    "plus_minus": -110.0
+    "points": 912.0,
+    "seconds": 132000.0,
+    "time": "2200:00",
+    "f2m": 244.0,
+    "f2a": 431.0,
+    "f2p": 56.6,
+    "f3m": 88.0,
+    "f3a": 267.0,
+    "f3p": 33.0,
+    "ftm": 160.0,
+    "fta": 233.0,
+    "ftp": 68.7,
+    "fgm": 332.0,
+    "fga": 698.0,
+    "fgp": 47.6,
+    "rebounds": 364.0,
+    "off_rebounds": 95.0,
+    "def_rebounds": 269.0,
+    "assists": 238.0,
+    "fouls": 223.0,
+    "fouls_on": 214.0,
+    "turnovers": 145.0,
+    "steals": 97.0,
+    "blocks": 26.0,
+    "blocks_on": 29.0,
+    "eval": 1053.0,
+    "plus_minus": -120.0
   },
   "stat_line_per_36_min": {
-    "points": 75.5,
-    "seconds": 120000.0,
-    "time": "2000:00",
-    "f2m": 20.2,
+    "points": 74.6,
+    "seconds": 132000.0,
+    "time": "2200:00",
+    "f2m": 20.0,
     "f2a": 35.3,
-    "f2p": 57.4,
-    "f3m": 7.3,
-    "f3a": 21.7,
-    "f3p": 33.6,
+    "f2p": 56.6,
+    "f3m": 7.2,
+    "f3a": 21.8,
+    "f3p": 33.0,
     "ftm": 13.1,
-    "fta": 18.9,
-    "ftp": 69.5,
-    "fgm": 27.5,
-    "fga": 57.0,
-    "fgp": 48.3,
-    "rebounds": 29.9,
-    "off_rebounds": 7.6,
-    "def_rebounds": 22.2,
-    "assists": 19.3,
-    "fouls": 18.0,
+    "fta": 19.1,
+    "ftp": 68.7,
+    "fgm": 27.2,
+    "fga": 57.1,
+    "fgp": 47.6,
+    "rebounds": 29.8,
+    "off_rebounds": 7.8,
+    "def_rebounds": 22.0,
+    "assists": 19.5,
+    "fouls": 18.2,
     "fouls_on": 17.5,
-    "turnovers": 12.1,
-    "steals": 7.7,
-    "blocks": 2.0,
+    "turnovers": 11.9,
+    "steals": 7.9,
+    "blocks": 2.1,
     "blocks_on": 2.4,
-    "eval": 87.1,
-    "plus_minus": -9.9
+    "eval": 86.2,
+    "plus_minus": -9.8
   },
   "stat_line_per_100_possessions": {
-    "points": 109.7,
-    "f2m": 29.4,
-    "f2a": 51.2,
-    "f3m": 10.6,
-    "f3a": 31.5,
-    "ftm": 19.1,
-    "fta": 27.5,
-    "fgm": 40.0,
-    "fga": 82.7,
-    "rebounds": 43.4,
-    "off_rebounds": 11.1,
-    "def_rebounds": 32.3,
-    "assists": 28.0,
-    "fouls": 26.1,
-    "fouls_on": 25.4,
-    "turnovers": 17.5,
-    "steals": 11.2,
-    "blocks": 2.9,
+    "points": 108.6,
+    "f2m": 29.0,
+    "f2a": 51.3,
+    "f3m": 10.5,
+    "f3a": 31.8,
+    "ftm": 19.0,
+    "fta": 27.7,
+    "fgm": 39.5,
+    "fga": 83.1,
+    "rebounds": 43.3,
+    "off_rebounds": 11.3,
+    "def_rebounds": 32.0,
+    "assists": 28.3,
+    "fouls": 26.5,
+    "fouls_on": 25.5,
+    "turnovers": 17.3,
+    "steals": 11.5,
+    "blocks": 3.1,
     "blocks_on": 3.5,
-    "eval": 126.5,
-    "plus_minus": -14.4,
-    "f2p": 57.4,
-    "f3p": 33.6,
-    "ftp": 69.5,
-    "fgp": 48.3,
-    "seconds": 120000.0,
-    "possessions": 765,
-    "time": "2000:00"
+    "eval": 125.4,
+    "plus_minus": -14.3,
+    "f2p": 56.6,
+    "f3p": 33.0,
+    "ftp": 68.7,
+    "fgp": 47.6,
+    "seconds": 132000.0,
+    "possessions": 840,
+    "time": "2200:00"
   },
   "advanced_stat_line": {
-    "pace": 76.5,
-    "bench_pts_perc": 41.7,
-    "starters_pts_perc": 58.3,
-    "lead_perc": 39.6,
-    "draw_perc": 4.5,
+    "pace": 76.2,
+    "bench_pts_perc": 40.8,
+    "starters_pts_perc": 59.2,
+    "lead_perc": 42.1,
+    "draw_perc": 4.9,
     "avg_spectators": 2845.8,
-    "polish_pts_perc": 30.8,
-    "polish_time_perc": 37.9,
-    "continuation": 36.1,
-    "fast_break_perc": 18.2,
-    "avg_age": "28-037",
+    "polish_pts_perc": 31.4,
+    "polish_time_perc": 38.4,
+    "continuation": 36.86,
+    "fast_break_perc": 18.3,
+    "avg_age": "28-085",
     "avg_height": 0,
-    "ts": 57.8,
-    "drtg": 112.5,
-    "ortg": 109.7,
-    "net_rtg": -2.8,
-    "ftr": 33.2,
-    "efg": 54.7,
-    "f3r": 38.1,
-    "f2r": 61.9,
-    "tov_perc": 15.6,
-    "reb_perc": 47.1,
-    "oreb_perc": 24.3,
-    "dreb_perc": 69.6,
-    "blk_perc": 5.9,
-    "stl_perc": 11.1,
-    "ast_perc": 69.9,
-    "ast_to_tov": 1.6,
-    "hollinger_tov_perc": 12.5
+    "ts": 57.0,
+    "drtg": 112.0,
+    "ortg": 108.6,
+    "net_rtg": -3.4,
+    "ftr": 33.4,
+    "efg": 53.9,
+    "f3r": 38.3,
+    "f2r": 61.7,
+    "tov_perc": 15.3,
+    "reb_perc": 46.1,
+    "oreb_perc": 24.2,
+    "dreb_perc": 67.8,
+    "blk_perc": 6.3,
+    "stl_perc": 11.5,
+    "ast_perc": 71.7,
+    "ast_to_tov": 1.64,
+    "hollinger_tov_perc": 12.3
   },
   "opponent_stat_line": {
-    "points": 861.0,
-    "seconds": 120000.0,
-    "time": "2000:00",
-    "f2m": 215.0,
-    "f2a": 376.0,
-    "f2p": 57.2,
-    "f3m": 91.0,
-    "f3a": 263.0,
-    "f3p": 34.6,
-    "ftm": 158.0,
-    "fta": 219.0,
+    "points": 936.0,
+    "seconds": 132000.0,
+    "time": "2200:00",
+    "f2m": 230.0,
+    "f2a": 414.0,
+    "f2p": 55.6,
+    "f3m": 101.0,
+    "f3a": 293.0,
+    "f3p": 34.5,
+    "ftm": 173.0,
+    "fta": 240.0,
     "ftp": 72.1,
-    "fgm": 306.0,
-    "fga": 639.0,
-    "fgp": 47.9,
-    "rebounds": 373.0,
-    "off_rebounds": 108.0,
-    "def_rebounds": 265.0,
-    "assists": 202.0,
-    "fouls": 198.0,
-    "fouls_on": 197.0,
-    "turnovers": 144.0,
-    "steals": 77.0,
-    "blocks": 27.0,
-    "blocks_on": 22.0,
-    "eval": 1002.0,
-    "plus_minus": 110.0
+    "fgm": 331.0,
+    "fga": 707.0,
+    "fgp": 46.8,
+    "rebounds": 425.0,
+    "off_rebounds": 128.0,
+    "def_rebounds": 297.0,
+    "assists": 216.0,
+    "fouls": 219.0,
+    "fouls_on": 219.0,
+    "turnovers": 160.0,
+    "steals": 82.0,
+    "blocks": 29.0,
+    "blocks_on": 26.0,
+    "eval": 1085.0,
+    "plus_minus": 120.0
   },
   "opponent_avg_stat_line": {
-    "points": 86.1,
+    "points": 85.1,
     "seconds": 12000.0,
-    "f2m": 21.5,
+    "f2m": 20.9,
     "f2a": 37.6,
-    "f2p": 57.2,
-    "f3m": 9.1,
-    "f3a": 26.3,
-    "f3p": 34.6,
-    "ftm": 15.8,
-    "fta": 21.9,
+    "f2p": 55.6,
+    "f3m": 9.2,
+    "f3a": 26.6,
+    "f3p": 34.5,
+    "ftm": 15.7,
+    "fta": 21.8,
     "ftp": 72.1,
-    "fgm": 30.6,
-    "fga": 63.9,
-    "fgp": 47.9,
-    "rebounds": 37.3,
-    "off_rebounds": 10.8,
-    "def_rebounds": 26.5,
-    "assists": 20.2,
-    "fouls": 19.8,
-    "fouls_on": 19.7,
-    "turnovers": 14.4,
-    "steals": 7.7,
-    "blocks": 2.7,
-    "blocks_on": 2.2,
-    "eval": 100.2,
-    "plus_minus": 11.0
+    "fgm": 30.1,
+    "fga": 64.3,
+    "fgp": 46.8,
+    "rebounds": 38.6,
+    "off_rebounds": 11.6,
+    "def_rebounds": 27.0,
+    "assists": 19.6,
+    "fouls": 19.9,
+    "fouls_on": 19.9,
+    "turnovers": 14.5,
+    "steals": 7.5,
+    "blocks": 2.6,
+    "blocks_on": 2.4,
+    "eval": 98.6,
+    "plus_minus": 10.9
   },
-  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
-  "total_games_played": 10,
+  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
+  "total_games_played": 11,
   "games": [
     {
       "role": "AWAY",
@@ -252,7 +252,7 @@
         "home_team": {
           "score": 95,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -260,7 +260,7 @@
         "away_team": {
           "score": 70,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -280,7 +280,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {
         "points": 70.0,
         "seconds": 12000.0,
@@ -343,7 +343,7 @@
         "home_team": {
           "score": 69,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -351,7 +351,7 @@
         "away_team": {
           "score": 82,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -371,7 +371,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {
         "points": 82.0,
         "seconds": 12000.0,
@@ -434,7 +434,7 @@
         "home_team": {
           "score": 97,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -442,7 +442,7 @@
         "away_team": {
           "score": 80,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -462,7 +462,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {
         "points": 80.0,
         "seconds": 12000.0,
@@ -525,7 +525,7 @@
         "home_team": {
           "score": 100,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -533,7 +533,7 @@
         "away_team": {
           "score": 77,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -553,7 +553,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {
         "points": 100.0,
         "seconds": 12000.0,
@@ -616,7 +616,7 @@
         "home_team": {
           "score": 84,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -624,7 +624,7 @@
         "away_team": {
           "score": 96,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -644,7 +644,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {
         "points": 96.0,
         "seconds": 12000.0,
@@ -707,7 +707,7 @@
         "home_team": {
           "score": 81,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -715,7 +715,7 @@
         "away_team": {
           "score": 76,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -735,7 +735,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {
         "points": 81.0,
         "seconds": 12000.0,
@@ -798,15 +798,15 @@
         "home_team": {
           "score": 91,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
         },
         "away_team": {
           "score": 85,
-          "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "name": "ORLEN Zastal Zielona Góra",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -824,9 +824,9 @@
         "home_odds": 1.58,
         "away_odds": 2.23
       },
-      "opponent": "Zastal Zielona Góra",
+      "opponent": "ORLEN Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {
         "points": 91.0,
         "seconds": 12000.0,
@@ -889,7 +889,7 @@
         "home_team": {
           "score": 87,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -897,7 +897,7 @@
         "away_team": {
           "score": 83,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -917,7 +917,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {
         "points": 87.0,
         "seconds": 12000.0,
@@ -980,7 +980,7 @@
         "home_team": {
           "score": 95,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -988,7 +988,7 @@
         "away_team": {
           "score": 57,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1008,7 +1008,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {
         "points": 57.0,
         "seconds": 12000.0,
@@ -1071,7 +1071,7 @@
         "home_team": {
           "score": 100,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1079,7 +1079,7 @@
         "away_team": {
           "score": 95,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1099,7 +1099,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {
         "points": 95.0,
         "seconds": 12000.0,
@@ -1148,7 +1148,7 @@
     },
     {
       "role": "AWAY",
-      "won": null,
+      "won": false,
       "legacy_issue": false,
       "game": {
         "league": {
@@ -1160,23 +1160,23 @@
         "season": "2027",
         "game_id": 39643,
         "home_team": {
-          "score": 0,
+          "score": 75,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
         },
         "away_team": {
-          "score": 0,
+          "score": 73,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
         },
         "date": "2026-12-12T12:30:00",
-        "finished": false,
+        "finished": true,
         "in_progress": false,
         "comment": "",
         "overtimes_number": 0,
@@ -1186,13 +1186,56 @@
         "youtube_url": null,
         "external_game_id": null,
         "home_odds": 1.5,
-        "away_odds": 2.45
+        "away_odds": 2.4
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
-      "stat_line": {},
-      "extra_stat_line": {}
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
+      "stat_line": {
+        "points": 73.0,
+        "seconds": 12000.0,
+        "time": "200:00",
+        "f2m": 19.0,
+        "f2a": 39.0,
+        "f2p": 48.7,
+        "f3m": 7.0,
+        "f3a": 26.0,
+        "f3p": 26.9,
+        "ftm": 14.0,
+        "fta": 23.0,
+        "ftp": 60.9,
+        "fgm": 26.0,
+        "fga": 65.0,
+        "fgp": 40.0,
+        "rebounds": 32.0,
+        "off_rebounds": 10.0,
+        "def_rebounds": 22.0,
+        "assists": 24.0,
+        "fouls": 23.0,
+        "fouls_on": 20.0,
+        "turnovers": 11.0,
+        "steals": 11.0,
+        "blocks": 4.0,
+        "blocks_on": 2.0,
+        "eval": 82.0,
+        "plus_minus": -10.0
+      },
+      "extra_stat_line": {
+        "pts_from_turnovers": 8,
+        "pts_from_paint": 30,
+        "made_from_paint": 15,
+        "attempts_from_paint": 25,
+        "seconds_chance_pts": 6,
+        "fast_break_pts": 14,
+        "bench_pts": 22,
+        "highest_lead": 9,
+        "highest_lead_score": "20-29",
+        "highest_run": 7,
+        "highest_run_score": "17-22",
+        "changing_lead": 14,
+        "draws": 3,
+        "seconds_on_lead": 1610
+      }
     },
     {
       "role": "HOME",
@@ -1210,7 +1253,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1218,7 +1261,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1233,12 +1276,12 @@
         "tv_channel": "polsat",
         "youtube_url": null,
         "external_game_id": null,
-        "home_odds": null,
-        "away_odds": null
+        "home_odds": 1.2,
+        "away_odds": 4.2
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1258,7 +1301,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1266,7 +1309,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1286,7 +1329,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1306,7 +1349,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1314,7 +1357,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1334,7 +1377,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1354,7 +1397,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1362,7 +1405,7 @@
         "away_team": {
           "score": 0,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -1382,7 +1425,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1401,8 +1444,8 @@
         "game_id": 39689,
         "home_team": {
           "score": 0,
-          "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "name": "ORLEN Zastal Zielona Góra",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1410,7 +1453,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1428,9 +1471,9 @@
         "home_odds": null,
         "away_odds": null
       },
-      "opponent": "Zastal Zielona Góra",
+      "opponent": "ORLEN Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1450,7 +1493,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1458,7 +1501,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1478,7 +1521,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1498,7 +1541,7 @@
         "home_team": {
           "score": 0,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -1506,7 +1549,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1526,7 +1569,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1546,7 +1589,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1554,7 +1597,7 @@
         "away_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1574,7 +1617,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1594,7 +1637,7 @@
         "home_team": {
           "score": 0,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -1602,7 +1645,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1622,7 +1665,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1642,7 +1685,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1650,7 +1693,7 @@
         "away_team": {
           "score": 0,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -1670,7 +1713,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1690,7 +1733,7 @@
         "home_team": {
           "score": 0,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -1698,7 +1741,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1718,7 +1761,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1738,7 +1781,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1746,7 +1789,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1766,7 +1809,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1786,7 +1829,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1794,7 +1837,7 @@
         "away_team": {
           "score": 0,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -1814,7 +1857,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1834,7 +1877,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1842,7 +1885,7 @@
         "away_team": {
           "score": 0,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -1862,7 +1905,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1882,7 +1925,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1890,7 +1933,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1910,7 +1953,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1930,7 +1973,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1938,7 +1981,7 @@
         "away_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1958,7 +2001,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1978,7 +2021,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1986,7 +2029,7 @@
         "away_team": {
           "score": 0,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -2006,7 +2049,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -2026,7 +2069,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -2034,7 +2077,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -2054,7 +2097,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -2074,7 +2117,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -2082,7 +2125,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -2102,7 +2145,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     }
@@ -2182,6 +2225,11 @@
       "player_id": 2108,
       "name": "Jakub Urbaniak",
       "image_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/zawodnicy/s29/110/225-225/92281.jpg"
+    },
+    {
+      "player_id": 7186,
+      "name": "Anthony Slaughter",
+      "image_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/zawodnicy/s29/110/225-225/116484.jpeg"
     }
   ]
 }

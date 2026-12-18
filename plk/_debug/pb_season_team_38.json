@@ -2,12 +2,12 @@
   "season_team_id": 4086,
   "name": "Energa Czarni Słupsk",
   "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-  "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=14",
+  "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
   "team": {
     "team_id": 38,
     "name": "Energa Czarni Słupsk",
     "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-    "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=14",
+    "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
     "pzkosz_id": "3008",
     "abbreviation": "STK"
   },
@@ -29,212 +29,212 @@
     }
   },
   "avg_stat_line": {
-    "points": 79.1,
+    "points": 78.3,
     "seconds": 12000.0,
     "time": "200:00",
-    "f2m": 18.6,
-    "f2a": 39.3,
+    "f2m": 18.4,
+    "f2a": 39.0,
     "f2p": 47.2,
     "f3m": 9.2,
-    "f3a": 28.1,
-    "f3p": 32.8,
-    "ftm": 14.3,
-    "fta": 20.8,
-    "ftp": 69.0,
-    "fgm": 27.8,
-    "fga": 67.4,
-    "fgp": 41.2,
-    "rebounds": 33.0,
-    "off_rebounds": 12.0,
-    "def_rebounds": 21.0,
-    "assists": 14.4,
-    "fouls": 22.4,
-    "fouls_on": 21.7,
+    "f3a": 27.9,
+    "f3p": 33.0,
+    "ftm": 13.9,
+    "fta": 20.4,
+    "ftp": 68.1,
+    "fgm": 27.6,
+    "fga": 66.9,
+    "fgp": 41.3,
+    "rebounds": 32.6,
+    "off_rebounds": 11.7,
+    "def_rebounds": 20.9,
+    "assists": 15.2,
+    "fouls": 22.1,
+    "fouls_on": 21.6,
     "turnovers": 11.4,
     "steals": 8.2,
-    "blocks": 3.1,
-    "blocks_on": 4.1,
-    "eval": 80.3,
-    "plus_minus": -45.6
+    "blocks": 3.0,
+    "blocks_on": 4.2,
+    "eval": 80.1,
+    "plus_minus": -47.0
   },
   "stat_line": {
-    "points": 712.0,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 167.0,
-    "f2a": 354.0,
+    "points": 783.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 184.0,
+    "f2a": 390.0,
     "f2p": 47.2,
-    "f3m": 83.0,
-    "f3a": 253.0,
-    "f3p": 32.8,
-    "ftm": 129.0,
-    "fta": 187.0,
-    "ftp": 69.0,
-    "fgm": 250.0,
-    "fga": 607.0,
-    "fgp": 41.2,
-    "rebounds": 297.0,
-    "off_rebounds": 108.0,
-    "def_rebounds": 189.0,
-    "assists": 130.0,
-    "fouls": 202.0,
-    "fouls_on": 195.0,
-    "turnovers": 103.0,
-    "steals": 74.0,
-    "blocks": 28.0,
-    "blocks_on": 37.0,
-    "eval": 723.0,
-    "plus_minus": -410.0
+    "f3m": 92.0,
+    "f3a": 279.0,
+    "f3p": 33.0,
+    "ftm": 139.0,
+    "fta": 204.0,
+    "ftp": 68.1,
+    "fgm": 276.0,
+    "fga": 669.0,
+    "fgp": 41.3,
+    "rebounds": 326.0,
+    "off_rebounds": 117.0,
+    "def_rebounds": 209.0,
+    "assists": 152.0,
+    "fouls": 221.0,
+    "fouls_on": 216.0,
+    "turnovers": 114.0,
+    "steals": 82.0,
+    "blocks": 30.0,
+    "blocks_on": 42.0,
+    "eval": 801.0,
+    "plus_minus": -470.0
   },
   "stat_line_per_36_min": {
-    "points": 71.2,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 16.7,
-    "f2a": 35.4,
+    "points": 70.5,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 16.6,
+    "f2a": 35.1,
     "f2p": 47.2,
     "f3m": 8.3,
-    "f3a": 25.3,
-    "f3p": 32.8,
-    "ftm": 12.9,
-    "fta": 18.7,
-    "ftp": 69.0,
-    "fgm": 25.0,
-    "fga": 60.7,
-    "fgp": 41.2,
-    "rebounds": 29.7,
-    "off_rebounds": 10.8,
-    "def_rebounds": 18.9,
-    "assists": 13.0,
-    "fouls": 20.2,
-    "fouls_on": 19.5,
+    "f3a": 25.1,
+    "f3p": 33.0,
+    "ftm": 12.5,
+    "fta": 18.4,
+    "ftp": 68.1,
+    "fgm": 24.8,
+    "fga": 60.2,
+    "fgp": 41.3,
+    "rebounds": 29.3,
+    "off_rebounds": 10.5,
+    "def_rebounds": 18.8,
+    "assists": 13.7,
+    "fouls": 19.9,
+    "fouls_on": 19.4,
     "turnovers": 10.3,
     "steals": 7.4,
-    "blocks": 2.8,
-    "blocks_on": 3.7,
-    "eval": 72.3,
-    "plus_minus": -41.0
+    "blocks": 2.7,
+    "blocks_on": 3.8,
+    "eval": 72.1,
+    "plus_minus": -42.3
   },
   "stat_line_per_100_possessions": {
-    "points": 104.6,
+    "points": 104.1,
     "f2m": 24.5,
-    "f2a": 52.0,
+    "f2a": 51.9,
     "f3m": 12.2,
-    "f3a": 37.2,
-    "ftm": 18.9,
-    "fta": 27.5,
+    "f3a": 37.1,
+    "ftm": 18.5,
+    "fta": 27.1,
     "fgm": 36.7,
-    "fga": 89.1,
-    "rebounds": 43.6,
-    "off_rebounds": 15.9,
+    "fga": 89.0,
+    "rebounds": 43.4,
+    "off_rebounds": 15.6,
     "def_rebounds": 27.8,
-    "assists": 19.1,
-    "fouls": 29.7,
-    "fouls_on": 28.6,
-    "turnovers": 15.1,
+    "assists": 20.2,
+    "fouls": 29.4,
+    "fouls_on": 28.7,
+    "turnovers": 15.2,
     "steals": 10.9,
-    "blocks": 4.1,
-    "blocks_on": 5.4,
-    "eval": 106.2,
-    "plus_minus": -60.2,
+    "blocks": 4.0,
+    "blocks_on": 5.6,
+    "eval": 106.5,
+    "plus_minus": -62.5,
     "f2p": 47.2,
-    "f3p": 32.8,
-    "ftp": 69.0,
-    "fgp": 41.2,
-    "seconds": 108000.0,
-    "possessions": 681,
-    "time": "1800:00"
+    "f3p": 33.0,
+    "ftp": 68.1,
+    "fgp": 41.3,
+    "seconds": 120000.0,
+    "possessions": 752,
+    "time": "2000:00"
   },
   "advanced_stat_line": {
-    "pace": 75.6,
-    "bench_pts_perc": 33.4,
-    "starters_pts_perc": 66.6,
-    "lead_perc": 15.9,
-    "draw_perc": 3.8,
+    "pace": 75.1,
+    "bench_pts_perc": 33.0,
+    "starters_pts_perc": 67.0,
+    "lead_perc": 16.1,
+    "draw_perc": 4.0,
     "avg_spectators": 1890.4,
-    "polish_pts_perc": 20.8,
-    "polish_time_perc": 26.6,
-    "continuation": 4.6,
-    "fast_break_perc": 10.8,
-    "avg_age": "27-222",
+    "polish_pts_perc": 20.3,
+    "polish_time_perc": 26.5,
+    "continuation": 4.38,
+    "fast_break_perc": 10.9,
+    "avg_age": "27-243",
     "avg_height": 197.0,
     "ts": 51.6,
     "drtg": 116.9,
-    "ortg": 104.6,
-    "net_rtg": -12.3,
-    "ftr": 30.8,
-    "efg": 48.0,
+    "ortg": 104.1,
+    "net_rtg": -12.8,
+    "ftr": 30.5,
+    "efg": 48.1,
     "f3r": 41.7,
     "f2r": 58.3,
-    "tov_perc": 13.0,
-    "reb_perc": 44.0,
-    "oreb_perc": 28.5,
-    "dreb_perc": 63.9,
-    "blk_perc": 8.3,
-    "stl_perc": 10.7,
-    "ast_perc": 52.0,
-    "ast_to_tov": 1.26,
-    "hollinger_tov_perc": 11.2
+    "tov_perc": 13.1,
+    "reb_perc": 43.8,
+    "oreb_perc": 28.0,
+    "dreb_perc": 64.1,
+    "blk_perc": 8.1,
+    "stl_perc": 10.8,
+    "ast_perc": 55.1,
+    "ast_to_tov": 1.33,
+    "hollinger_tov_perc": 11.1
   },
   "opponent_stat_line": {
-    "points": 794.0,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 203.0,
-    "f2a": 337.0,
-    "f2p": 60.2,
-    "f3m": 77.0,
-    "f3a": 226.0,
-    "f3p": 34.1,
-    "ftm": 157.0,
-    "fta": 205.0,
+    "points": 877.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 226.0,
+    "f2a": 369.0,
+    "f2p": 61.2,
+    "f3m": 86.0,
+    "f3a": 254.0,
+    "f3p": 33.9,
+    "ftm": 167.0,
+    "fta": 218.0,
     "ftp": 76.6,
-    "fgm": 280.0,
-    "fga": 563.0,
-    "fgp": 49.7,
-    "rebounds": 378.0,
-    "off_rebounds": 107.0,
-    "def_rebounds": 271.0,
-    "assists": 179.0,
-    "fouls": 199.0,
-    "fouls_on": 198.0,
-    "turnovers": 145.0,
-    "steals": 65.0,
-    "blocks": 37.0,
-    "blocks_on": 28.0,
-    "eval": 977.0,
-    "plus_minus": 410.0
+    "fgm": 312.0,
+    "fga": 623.0,
+    "fgp": 50.1,
+    "rebounds": 418.0,
+    "off_rebounds": 117.0,
+    "def_rebounds": 301.0,
+    "assists": 197.0,
+    "fouls": 221.0,
+    "fouls_on": 217.0,
+    "turnovers": 160.0,
+    "steals": 73.0,
+    "blocks": 42.0,
+    "blocks_on": 30.0,
+    "eval": 1085.0,
+    "plus_minus": 470.0
   },
   "opponent_avg_stat_line": {
-    "points": 88.2,
+    "points": 87.7,
     "seconds": 12000.0,
     "f2m": 22.6,
-    "f2a": 37.4,
-    "f2p": 60.2,
+    "f2a": 36.9,
+    "f2p": 61.2,
     "f3m": 8.6,
-    "f3a": 25.1,
-    "f3p": 34.1,
-    "ftm": 17.4,
-    "fta": 22.8,
+    "f3a": 25.4,
+    "f3p": 33.9,
+    "ftm": 16.7,
+    "fta": 21.8,
     "ftp": 76.6,
-    "fgm": 31.1,
-    "fga": 62.6,
-    "fgp": 49.7,
-    "rebounds": 42.0,
-    "off_rebounds": 11.9,
+    "fgm": 31.2,
+    "fga": 62.3,
+    "fgp": 50.1,
+    "rebounds": 41.8,
+    "off_rebounds": 11.7,
     "def_rebounds": 30.1,
-    "assists": 19.9,
+    "assists": 19.7,
     "fouls": 22.1,
-    "fouls_on": 22.0,
-    "turnovers": 16.1,
-    "steals": 7.2,
-    "blocks": 4.1,
-    "blocks_on": 3.1,
-    "eval": 108.6,
-    "plus_minus": 45.6
+    "fouls_on": 21.7,
+    "turnovers": 16.0,
+    "steals": 7.3,
+    "blocks": 4.2,
+    "blocks_on": 3.0,
+    "eval": 108.5,
+    "plus_minus": 47.0
   },
-  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
-  "total_games_played": 9,
+  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
+  "total_games_played": 10,
   "games": [
     {
       "role": "HOME",
@@ -252,7 +252,7 @@
         "home_team": {
           "score": 76,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -260,7 +260,7 @@
         "away_team": {
           "score": 79,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -280,7 +280,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {
         "points": 76.0,
         "seconds": 12000.0,
@@ -343,7 +343,7 @@
         "home_team": {
           "score": 79,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -351,7 +351,7 @@
         "away_team": {
           "score": 78,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -371,7 +371,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {
         "points": 78.0,
         "seconds": 12000.0,
@@ -434,7 +434,7 @@
         "home_team": {
           "score": 84,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -442,7 +442,7 @@
         "away_team": {
           "score": 87,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -462,7 +462,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {
         "points": 84.0,
         "seconds": 12000.0,
@@ -525,7 +525,7 @@
         "home_team": {
           "score": 91,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -533,7 +533,7 @@
         "away_team": {
           "score": 81,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -553,7 +553,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {
         "points": 81.0,
         "seconds": 12000.0,
@@ -616,7 +616,7 @@
         "home_team": {
           "score": 72,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -624,7 +624,7 @@
         "away_team": {
           "score": 84,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -644,7 +644,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {
         "points": 72.0,
         "seconds": 12000.0,
@@ -707,7 +707,7 @@
         "home_team": {
           "score": 105,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -715,7 +715,7 @@
         "away_team": {
           "score": 95,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -735,7 +735,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {
         "points": 95.0,
         "seconds": 12000.0,
@@ -798,7 +798,7 @@
         "home_team": {
           "score": 90,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -806,7 +806,7 @@
         "away_team": {
           "score": 100,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -826,7 +826,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {
         "points": 90.0,
         "seconds": 12000.0,
@@ -889,7 +889,7 @@
         "home_team": {
           "score": 95,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -897,7 +897,7 @@
         "away_team": {
           "score": 58,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -917,7 +917,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {
         "points": 58.0,
         "seconds": 12000.0,
@@ -980,7 +980,7 @@
         "home_team": {
           "score": 78,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -988,7 +988,7 @@
         "away_team": {
           "score": 74,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1008,7 +1008,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {
         "points": 78.0,
         "seconds": 12000.0,
@@ -1057,7 +1057,7 @@
     },
     {
       "role": "AWAY",
-      "won": null,
+      "won": false,
       "legacy_issue": false,
       "game": {
         "league": {
@@ -1069,23 +1069,23 @@
         "season": "2027",
         "game_id": 39639,
         "home_team": {
-          "score": 0,
+          "score": 83,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
         },
         "away_team": {
-          "score": 0,
+          "score": 71,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
         },
         "date": "2026-12-11T20:15:00",
-        "finished": false,
+        "finished": true,
         "in_progress": false,
         "comment": "",
         "overtimes_number": 0,
@@ -1094,14 +1094,57 @@
         "tv_channel": "polsat",
         "youtube_url": null,
         "external_game_id": null,
-        "home_odds": 1.32,
-        "away_odds": 3.25
+        "home_odds": 1.3,
+        "away_odds": 3.2
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
-      "stat_line": {},
-      "extra_stat_line": {}
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
+      "stat_line": {
+        "points": 71.0,
+        "seconds": 12000.0,
+        "time": "200:00",
+        "f2m": 17.0,
+        "f2a": 36.0,
+        "f2p": 47.2,
+        "f3m": 9.0,
+        "f3a": 26.0,
+        "f3p": 34.6,
+        "ftm": 10.0,
+        "fta": 17.0,
+        "ftp": 58.8,
+        "fgm": 26.0,
+        "fga": 62.0,
+        "fgp": 41.9,
+        "rebounds": 29.0,
+        "off_rebounds": 9.0,
+        "def_rebounds": 20.0,
+        "assists": 22.0,
+        "fouls": 19.0,
+        "fouls_on": 21.0,
+        "turnovers": 11.0,
+        "steals": 8.0,
+        "blocks": 2.0,
+        "blocks_on": 5.0,
+        "eval": 75.0,
+        "plus_minus": -60.0
+      },
+      "extra_stat_line": {
+        "pts_from_turnovers": 20,
+        "pts_from_paint": 30,
+        "made_from_paint": 15,
+        "attempts_from_paint": 27,
+        "seconds_chance_pts": 4,
+        "fast_break_pts": 8,
+        "bench_pts": 20,
+        "highest_lead": 4,
+        "highest_lead_score": "24-28",
+        "highest_run": 7,
+        "highest_run_score": "22-25",
+        "changing_lead": 3,
+        "draws": 2,
+        "seconds_on_lead": 425
+      }
     },
     {
       "role": "AWAY",
@@ -1119,7 +1162,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1127,7 +1170,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1142,12 +1185,12 @@
         "tv_channel": "polsat",
         "youtube_url": null,
         "external_game_id": null,
-        "home_odds": null,
-        "away_odds": null
+        "home_odds": 1.2,
+        "away_odds": 4.2
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1167,7 +1210,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1175,7 +1218,7 @@
         "away_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1195,7 +1238,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1215,7 +1258,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1223,7 +1266,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -1243,7 +1286,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1263,7 +1306,7 @@
         "home_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1271,7 +1314,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1291,7 +1334,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1311,35 +1354,35 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
         },
         "away_team": {
           "score": 0,
-          "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "name": "ORLEN Zastal Zielona Góra",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
         },
-        "date": "2027-01-10T15:00:00",
+        "date": "2027-01-10T17:30:00",
         "finished": false,
         "in_progress": false,
         "comment": "",
         "overtimes_number": 0,
         "round": "15 kolejka",
         "stage": "Runda Zasadnicza",
-        "tv_channel": "yt",
+        "tv_channel": "polsat",
         "youtube_url": null,
         "external_game_id": null,
         "home_odds": null,
         "away_odds": null
       },
-      "opponent": "Zastal Zielona Góra",
+      "opponent": "ORLEN Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1359,7 +1402,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1367,7 +1410,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1387,7 +1430,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1406,8 +1449,8 @@
         "game_id": 39692,
         "home_team": {
           "score": 0,
-          "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "name": "ORLEN Zastal Zielona Góra",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1415,7 +1458,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1433,9 +1476,9 @@
         "home_odds": null,
         "away_odds": null
       },
-      "opponent": "Zastal Zielona Góra",
+      "opponent": "ORLEN Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1455,7 +1498,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1463,7 +1506,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1483,7 +1526,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1503,7 +1546,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1511,7 +1554,7 @@
         "away_team": {
           "score": 0,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -1531,7 +1574,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1551,7 +1594,7 @@
         "home_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1559,7 +1602,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1579,7 +1622,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1599,7 +1642,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1607,7 +1650,7 @@
         "away_team": {
           "score": 0,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -1627,7 +1670,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1647,7 +1690,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1655,7 +1698,7 @@
         "away_team": {
           "score": 0,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -1675,7 +1718,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1695,7 +1738,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1703,7 +1746,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1723,7 +1766,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1743,7 +1786,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1751,7 +1794,7 @@
         "away_team": {
           "score": 0,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -1771,7 +1814,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1791,7 +1834,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1799,7 +1842,7 @@
         "away_team": {
           "score": 0,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -1819,7 +1862,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1839,7 +1882,7 @@
         "home_team": {
           "score": 0,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -1847,7 +1890,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1867,7 +1910,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1887,7 +1930,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1895,7 +1938,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1915,7 +1958,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1935,7 +1978,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1943,7 +1986,7 @@
         "away_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1963,7 +2006,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1983,7 +2026,7 @@
         "home_team": {
           "score": 0,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -1991,7 +2034,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -2011,7 +2054,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -2031,7 +2074,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -2039,7 +2082,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -2059,7 +2102,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     }

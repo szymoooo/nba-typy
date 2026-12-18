@@ -209,7 +209,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39738,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -289,7 +289,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39669,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -472,7 +472,7 @@
       ],
       "next_games_list": [
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39801,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -652,7 +652,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39652,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -687,54 +687,40 @@
       "position": 2
     },
     {
-      "team": "Zastal Zielona Góra",
+      "team": "ORLEN Zastal Zielona Góra",
       "abbr": "ZIE",
       "team_id": 26,
       "games": 11,
       "wins": 6,
       "losses": 5,
-      "small_points_scored": 943,
-      "small_points_lost": 945,
+      "small_points_scored": 951,
+      "small_points_lost": 951,
       "wins_home": 3,
       "wins_away": 3,
       "losses_home": 1,
       "losses_away": 4,
       "losses_walkovers": 0,
-      "possessions": 827,
-      "opponents_possessions": 827,
+      "possessions": 828,
+      "opponents_possessions": 829,
       "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
       "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
-      "live_game": {
-        "game_id": 39648,
-        "score": "85-83",
-        "win": true,
-        "opponent_abbr": "LUB",
-        "role": "away",
-        "opponent": "PGE Start Lublin",
-        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-        "date": "18.12.2026 20:15",
-        "draw": false,
-        "fiba_game_id": "2967796",
-        "win_prob": 50.0,
-        "info": "Q4 02:42"
-      },
+      "live_game": null,
       "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
       "streak": "WWLLLWLWWWL",
-      "seconds": 131190.0,
-      "pace": 75.6,
+      "seconds": 132000.0,
+      "pace": 75.3,
       "ot_number": 0,
-      "real_position": 9,
+      "real_position": 3,
       "games_list": [
         {
           "game_id": 39648,
-          "score": "85-83",
+          "score": "93-89",
           "win": true,
           "opponent_abbr": "LUB",
           "role": "away",
           "opponent": "PGE Start Lublin",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "date": "18.12.2026 20:15",
-          "draw": false
+          "date": "18.12.2026 20:15"
         },
         {
           "game_id": 39641,
@@ -1030,17 +1016,17 @@
         }
       ],
       "points": 17,
-      "offensive_rating": 114.0,
-      "defensive_rating": 114.3,
+      "offensive_rating": 114.9,
+      "defensive_rating": 114.7,
       "wins_percent": 54.5,
-      "small_points_per_100_possessions": 114.0,
-      "avg_small_points_scored": 85.7,
-      "avg_small_points_lost": 85.9,
-      "avg_possessions": 75.2,
-      "avg_opponents_possessions": 75.2,
-      "net_rating": -0.3,
-      "small_points_plus_minus": -2,
-      "small_points_ratio": 0.998,
+      "small_points_per_100_possessions": 114.9,
+      "avg_small_points_scored": 86.5,
+      "avg_small_points_lost": 86.5,
+      "avg_possessions": 75.3,
+      "avg_opponents_possessions": 75.4,
+      "net_rating": 0.2,
+      "small_points_plus_minus": 0,
+      "small_points_ratio": 1.0,
       "position": 3
     },
     {
@@ -1067,7 +1053,7 @@
       "seconds": 121500.0,
       "pace": 72.4,
       "ot_number": 1,
-      "real_position": 3,
+      "real_position": 4,
       "games_list": [
         {
           "game_id": 39641,
@@ -1075,7 +1061,7 @@
           "win": false,
           "opponent_abbr": "ZIE",
           "role": "away",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "13.12.2026 12:30"
         },
@@ -1282,7 +1268,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39709,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -1410,7 +1396,7 @@
       "seconds": 133500.0,
       "pace": 72.7,
       "ot_number": 1,
-      "real_position": 4,
+      "real_position": 5,
       "games_list": [
         {
           "game_id": 39638,
@@ -1488,7 +1474,7 @@
           "win": false,
           "opponent_abbr": "ZIE",
           "role": "away",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "24.10.2026 17:30"
         },
@@ -1645,7 +1631,7 @@
           "role": "home"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39702,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -1753,7 +1739,7 @@
       "seconds": 132000.0,
       "pace": 76.4,
       "ot_number": 0,
-      "real_position": 5,
+      "real_position": 6,
       "games_list": [
         {
           "game_id": 39643,
@@ -1801,7 +1787,7 @@
           "win": true,
           "opponent_abbr": "ZIE",
           "role": "home",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "14.11.2026 19:30"
         },
@@ -2008,7 +1994,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39689,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -2096,7 +2082,7 @@
       "seconds": 121500.0,
       "pace": 78.7,
       "ot_number": 1,
-      "real_position": 6,
+      "real_position": 7,
       "games_list": [
         {
           "game_id": 39642,
@@ -2124,7 +2110,7 @@
           "win": true,
           "opponent_abbr": "ZIE",
           "role": "away",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "22.11.2026 12:30"
         },
@@ -2231,7 +2217,7 @@
           "role": "home"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39777,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -2439,7 +2425,7 @@
       "seconds": 133500.0,
       "pace": 78.3,
       "ot_number": 1,
-      "real_position": 7,
+      "real_position": 8,
       "games_list": [
         {
           "game_id": 39644,
@@ -2547,7 +2533,7 @@
           "win": true,
           "opponent_abbr": "ZIE",
           "role": "home",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "03.10.2026 17:30"
         }
@@ -2604,7 +2590,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39763,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -2782,7 +2768,7 @@
       "seconds": 121500.0,
       "pace": 72.9,
       "ot_number": 1,
-      "real_position": 8,
+      "real_position": 9,
       "games_list": [
         {
           "game_id": 39643,
@@ -2977,7 +2963,7 @@
           "role": "home"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39729,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -3057,7 +3043,7 @@
           "role": "home"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39665,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -3183,7 +3169,7 @@
           "win": true,
           "opponent_abbr": "ZIE",
           "role": "home",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "31.10.2026 20:00"
         },
@@ -3240,7 +3226,7 @@
           "role": "home"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39794,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -3451,48 +3437,34 @@
       "games": 11,
       "wins": 4,
       "losses": 7,
-      "small_points_scored": 896,
-      "small_points_lost": 945,
+      "small_points_scored": 902,
+      "small_points_lost": 953,
       "wins_home": 3,
       "wins_away": 1,
       "losses_home": 4,
       "losses_away": 3,
       "losses_walkovers": 0,
-      "possessions": 820,
-      "opponents_possessions": 817,
+      "possessions": 822,
+      "opponents_possessions": 818,
       "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
       "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
-      "live_game": {
-        "game_id": 39648,
-        "score": "83-85",
-        "win": false,
-        "opponent_abbr": "ZIE",
-        "role": "home",
-        "opponent": "Zastal Zielona Góra",
-        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-        "date": "18.12.2026 20:15",
-        "draw": false,
-        "fiba_game_id": "2967796",
-        "win_prob": 50.0,
-        "info": "Q4 02:42"
-      },
+      "live_game": null,
       "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
       "streak": "LWWLWLLLWLL",
-      "seconds": 132690.0,
-      "pace": 74.2,
+      "seconds": 133500.0,
+      "pace": 73.9,
       "ot_number": 1,
       "real_position": 11,
       "games_list": [
         {
           "game_id": 39648,
-          "score": "83-85",
+          "score": "89-93",
           "win": false,
           "opponent_abbr": "ZIE",
           "role": "home",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "date": "18.12.2026 20:15",
-          "draw": false
+          "date": "18.12.2026 20:15"
         },
         {
           "game_id": 39640,
@@ -3617,7 +3589,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39780,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -3788,17 +3760,17 @@
         }
       ],
       "points": 15,
-      "offensive_rating": 109.3,
-      "defensive_rating": 115.7,
+      "offensive_rating": 109.7,
+      "defensive_rating": 116.5,
       "wins_percent": 36.4,
-      "small_points_per_100_possessions": 109.3,
-      "avg_small_points_scored": 81.5,
-      "avg_small_points_lost": 85.9,
-      "avg_possessions": 74.5,
-      "avg_opponents_possessions": 74.3,
-      "net_rating": -6.4,
-      "small_points_plus_minus": -49,
-      "small_points_ratio": 0.948,
+      "small_points_per_100_possessions": 109.7,
+      "avg_small_points_scored": 82.0,
+      "avg_small_points_lost": 86.6,
+      "avg_possessions": 74.7,
+      "avg_opponents_possessions": 74.4,
+      "net_rating": -6.8,
+      "small_points_plus_minus": -51,
+      "small_points_ratio": 0.946,
       "position": 11
     },
     {
@@ -3913,7 +3885,7 @@
           "win": false,
           "opponent_abbr": "ZIE",
           "role": "away",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "09.10.2026 18:00"
         },
@@ -3970,7 +3942,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39770,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -4226,7 +4198,7 @@
           "win": false,
           "opponent_abbr": "ZIE",
           "role": "home",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "08.11.2026 17:30"
         },
@@ -4343,7 +4315,7 @@
           "role": "home"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39749,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -4589,7 +4561,7 @@
           "win": false,
           "opponent_abbr": "ZIE",
           "role": "home",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "17.10.2026 15:00"
         },
@@ -4716,7 +4688,7 @@
           "role": "home"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39722,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -5089,7 +5061,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39692,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -5109,7 +5081,7 @@
           "role": "away"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39681,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -5215,7 +5187,7 @@
           "win": true,
           "opponent_abbr": "ZIE",
           "role": "home",
-          "opponent": "Zastal Zielona Góra",
+          "opponent": "ORLEN Zastal Zielona Góra",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "date": "06.12.2026 17:30"
         },
@@ -5372,7 +5344,7 @@
           "role": "home"
         },
         {
-          "name": "Zastal Zielona Góra",
+          "name": "ORLEN Zastal Zielona Góra",
           "game_id": 39747,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
@@ -5544,7 +5516,7 @@
                 "win": false,
                 "opponent_abbr": "ZIE",
                 "role": "away",
-                "opponent": "Zastal Zielona Góra",
+                "opponent": "ORLEN Zastal Zielona Góra",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
                 "date": "13.12.2026 12:30"
               },
@@ -5581,7 +5553,7 @@
             ]
           },
           {
-            "team": "Zastal Zielona Góra",
+            "team": "ORLEN Zastal Zielona Góra",
             "abbr": "ZIE",
             "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
             "points": 7,
@@ -5591,8 +5563,8 @@
             "small_points_scored": 438,
             "small_points_lost": 444,
             "small_points_plus_minus": -6,
-            "total_small_points_scored": 943,
-            "total_small_points_plus_minus": -2,
+            "total_small_points_scored": 951,
+            "total_small_points_plus_minus": 0,
             "total_wins": 6,
             "total_losses": 5,
             "games_list": [
@@ -5680,7 +5652,7 @@
                 "win": false,
                 "opponent_abbr": "ZIE",
                 "role": "away",
-                "opponent": "Zastal Zielona Góra",
+                "opponent": "ORLEN Zastal Zielona Góra",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
                 "date": "24.10.2026 17:30"
               },
@@ -5748,7 +5720,7 @@
                 "win": true,
                 "opponent_abbr": "ZIE",
                 "role": "home",
-                "opponent": "Zastal Zielona Góra",
+                "opponent": "ORLEN Zastal Zielona Góra",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
                 "date": "14.11.2026 19:30"
               },
@@ -5806,7 +5778,7 @@
                 "win": true,
                 "opponent_abbr": "ZIE",
                 "role": "away",
-                "opponent": "Zastal Zielona Góra",
+                "opponent": "ORLEN Zastal Zielona Góra",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
                 "date": "22.11.2026 12:30"
               },
@@ -5844,7 +5816,7 @@
                 "win": true,
                 "opponent_abbr": "ZIE",
                 "role": "home",
-                "opponent": "Zastal Zielona Góra",
+                "opponent": "ORLEN Zastal Zielona Góra",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
                 "date": "03.10.2026 17:30"
               },
@@ -5877,7 +5849,7 @@
         "step": "small_table_points",
         "teams": [
           {
-            "team": "Zastal Zielona Góra",
+            "team": "ORLEN Zastal Zielona Góra",
             "abbr": "ZIE",
             "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
             "points": 2,
@@ -5887,8 +5859,8 @@
             "small_points_scored": 97,
             "small_points_lost": 75,
             "small_points_plus_minus": 22,
-            "total_small_points_scored": 943,
-            "total_small_points_plus_minus": -2,
+            "total_small_points_scored": 951,
+            "total_small_points_plus_minus": 0,
             "total_wins": 6,
             "total_losses": 5,
             "games_list": [
@@ -5926,7 +5898,7 @@
                 "win": false,
                 "opponent_abbr": "ZIE",
                 "role": "away",
-                "opponent": "Zastal Zielona Góra",
+                "opponent": "ORLEN Zastal Zielona Góra",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
                 "date": "13.12.2026 12:30"
               }
@@ -6081,8 +6053,8 @@
             "small_points_scored": 94,
             "small_points_lost": 101,
             "small_points_plus_minus": -7,
-            "total_small_points_scored": 896,
-            "total_small_points_plus_minus": -49,
+            "total_small_points_scored": 902,
+            "total_small_points_plus_minus": -51,
             "total_wins": 4,
             "total_losses": 7,
             "games_list": [

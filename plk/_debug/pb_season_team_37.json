@@ -2,12 +2,12 @@
   "season_team_id": 4089,
   "name": "Legia Warszawa",
   "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-  "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=14",
+  "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
   "team": {
     "team_id": 37,
     "name": "Legia Warszawa",
     "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-    "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=14",
+    "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
     "pzkosz_id": "11",
     "abbreviation": "LEG"
   },
@@ -29,212 +29,212 @@
     }
   },
   "avg_stat_line": {
-    "points": 77.3,
+    "points": 78.1,
     "seconds": 12000.0,
     "time": "200:00",
     "f2m": 19.4,
-    "f2a": 39.9,
-    "f2p": 48.7,
-    "f3m": 7.3,
-    "f3a": 27.3,
-    "f3p": 26.8,
-    "ftm": 16.4,
-    "fta": 23.3,
-    "ftp": 70.5,
+    "f2a": 39.6,
+    "f2p": 49.0,
+    "f3m": 7.4,
+    "f3a": 27.2,
+    "f3p": 27.2,
+    "ftm": 17.1,
+    "fta": 24.1,
+    "ftp": 71.0,
     "fgm": 26.8,
-    "fga": 67.2,
-    "fgp": 39.8,
-    "rebounds": 40.8,
+    "fga": 66.8,
+    "fgp": 40.1,
+    "rebounds": 40.4,
     "off_rebounds": 14.2,
-    "def_rebounds": 26.6,
-    "assists": 15.2,
-    "fouls": 22.0,
-    "fouls_on": 21.3,
-    "turnovers": 13.8,
+    "def_rebounds": 26.2,
+    "assists": 15.8,
+    "fouls": 21.6,
+    "fouls_on": 21.7,
+    "turnovers": 13.7,
     "steals": 8.1,
-    "blocks": 2.8,
-    "blocks_on": 3.0,
-    "eval": 83.1,
-    "plus_minus": -22.2
+    "blocks": 2.9,
+    "blocks_on": 2.8,
+    "eval": 84.6,
+    "plus_minus": -18.5
   },
   "stat_line": {
-    "points": 696.0,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 175.0,
-    "f2a": 359.0,
-    "f2p": 48.7,
-    "f3m": 66.0,
-    "f3a": 246.0,
-    "f3p": 26.8,
-    "ftm": 148.0,
-    "fta": 210.0,
-    "ftp": 70.5,
-    "fgm": 241.0,
-    "fga": 605.0,
-    "fgp": 39.8,
-    "rebounds": 367.0,
-    "off_rebounds": 128.0,
-    "def_rebounds": 239.0,
-    "assists": 137.0,
-    "fouls": 198.0,
-    "fouls_on": 192.0,
-    "turnovers": 124.0,
-    "steals": 73.0,
-    "blocks": 25.0,
-    "blocks_on": 27.0,
-    "eval": 748.0,
-    "plus_minus": -200.0
+    "points": 781.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 194.0,
+    "f2a": 396.0,
+    "f2p": 49.0,
+    "f3m": 74.0,
+    "f3a": 272.0,
+    "f3p": 27.2,
+    "ftm": 171.0,
+    "fta": 241.0,
+    "ftp": 71.0,
+    "fgm": 268.0,
+    "fga": 668.0,
+    "fgp": 40.1,
+    "rebounds": 404.0,
+    "off_rebounds": 142.0,
+    "def_rebounds": 262.0,
+    "assists": 158.0,
+    "fouls": 216.0,
+    "fouls_on": 217.0,
+    "turnovers": 137.0,
+    "steals": 81.0,
+    "blocks": 29.0,
+    "blocks_on": 28.0,
+    "eval": 846.0,
+    "plus_minus": -185.0
   },
   "stat_line_per_36_min": {
-    "points": 69.6,
-    "seconds": 108000.0,
-    "time": "1800:00",
+    "points": 70.3,
+    "seconds": 120000.0,
+    "time": "2000:00",
     "f2m": 17.5,
-    "f2a": 35.9,
-    "f2p": 48.7,
-    "f3m": 6.6,
-    "f3a": 24.6,
-    "f3p": 26.8,
-    "ftm": 14.8,
-    "fta": 21.0,
-    "ftp": 70.5,
+    "f2a": 35.6,
+    "f2p": 49.0,
+    "f3m": 6.7,
+    "f3a": 24.5,
+    "f3p": 27.2,
+    "ftm": 15.4,
+    "fta": 21.7,
+    "ftp": 71.0,
     "fgm": 24.1,
-    "fga": 60.5,
-    "fgp": 39.8,
-    "rebounds": 36.7,
+    "fga": 60.1,
+    "fgp": 40.1,
+    "rebounds": 36.4,
     "off_rebounds": 12.8,
-    "def_rebounds": 23.9,
-    "assists": 13.7,
-    "fouls": 19.8,
-    "fouls_on": 19.2,
-    "turnovers": 12.4,
+    "def_rebounds": 23.6,
+    "assists": 14.2,
+    "fouls": 19.4,
+    "fouls_on": 19.5,
+    "turnovers": 12.3,
     "steals": 7.3,
-    "blocks": 2.5,
-    "blocks_on": 2.7,
-    "eval": 74.8,
-    "plus_minus": -20.0
+    "blocks": 2.6,
+    "blocks_on": 2.5,
+    "eval": 76.1,
+    "plus_minus": -16.6
   },
   "stat_line_per_100_possessions": {
-    "points": 102.2,
-    "f2m": 25.7,
-    "f2a": 52.7,
-    "f3m": 9.7,
-    "f3a": 36.1,
-    "ftm": 21.7,
-    "fta": 30.8,
+    "points": 103.2,
+    "f2m": 25.6,
+    "f2a": 52.3,
+    "f3m": 9.8,
+    "f3a": 35.9,
+    "ftm": 22.6,
+    "fta": 31.8,
     "fgm": 35.4,
-    "fga": 88.8,
-    "rebounds": 53.9,
+    "fga": 88.2,
+    "rebounds": 53.4,
     "off_rebounds": 18.8,
-    "def_rebounds": 35.1,
-    "assists": 20.1,
-    "fouls": 29.1,
-    "fouls_on": 28.2,
-    "turnovers": 18.2,
+    "def_rebounds": 34.6,
+    "assists": 20.9,
+    "fouls": 28.5,
+    "fouls_on": 28.7,
+    "turnovers": 18.1,
     "steals": 10.7,
-    "blocks": 3.7,
-    "blocks_on": 4.0,
-    "eval": 109.8,
-    "plus_minus": -29.4,
-    "f2p": 48.7,
-    "f3p": 26.8,
-    "ftp": 70.5,
-    "fgp": 39.8,
-    "seconds": 108000.0,
-    "possessions": 681,
-    "time": "1800:00"
+    "blocks": 3.8,
+    "blocks_on": 3.7,
+    "eval": 111.8,
+    "plus_minus": -24.4,
+    "f2p": 49.0,
+    "f3p": 27.2,
+    "ftp": 71.0,
+    "fgp": 40.1,
+    "seconds": 120000.0,
+    "possessions": 757,
+    "time": "2000:00"
   },
   "advanced_stat_line": {
     "pace": 75.8,
-    "bench_pts_perc": 31.8,
-    "starters_pts_perc": 68.2,
-    "lead_perc": 48.1,
-    "draw_perc": 5.7,
-    "avg_spectators": 2344.8,
-    "polish_pts_perc": 26.1,
-    "polish_time_perc": 35.5,
-    "continuation": 19.23,
-    "fast_break_perc": 12.5,
-    "avg_age": "27-017",
-    "avg_height": 199.8,
-    "ts": 49.9,
+    "bench_pts_perc": 30.7,
+    "starters_pts_perc": 69.3,
+    "lead_perc": 51.7,
+    "draw_perc": 5.8,
+    "avg_spectators": 2175.3,
+    "polish_pts_perc": 27.1,
+    "polish_time_perc": 36.0,
+    "continuation": 20.32,
+    "fast_break_perc": 12.9,
+    "avg_age": "26-355",
+    "avg_height": 199.7,
+    "ts": 50.4,
     "drtg": 107.8,
-    "ortg": 102.2,
-    "net_rtg": -5.6,
-    "ftr": 34.7,
-    "efg": 45.3,
+    "ortg": 103.2,
+    "net_rtg": -4.6,
+    "ftr": 36.1,
+    "efg": 45.7,
     "f3r": 40.7,
     "f2r": 59.3,
-    "tov_perc": 15.1,
-    "reb_perc": 49.9,
-    "oreb_perc": 33.6,
-    "dreb_perc": 67.5,
-    "blk_perc": 7.2,
+    "tov_perc": 15.0,
+    "reb_perc": 50.1,
+    "oreb_perc": 33.7,
+    "dreb_perc": 68.1,
+    "blk_perc": 7.7,
     "stl_perc": 10.6,
-    "ast_perc": 56.8,
-    "ast_to_tov": 1.1,
-    "hollinger_tov_perc": 12.9
+    "ast_perc": 59.0,
+    "ast_to_tov": 1.15,
+    "hollinger_tov_perc": 12.8
   },
   "opponent_stat_line": {
-    "points": 736.0,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 180.0,
-    "f2a": 346.0,
-    "f2p": 52.0,
-    "f3m": 79.0,
-    "f3a": 248.0,
-    "f3p": 31.9,
-    "ftm": 139.0,
-    "fta": 200.0,
-    "ftp": 69.5,
-    "fgm": 259.0,
-    "fga": 594.0,
-    "fgp": 43.6,
-    "rebounds": 368.0,
-    "off_rebounds": 115.0,
-    "def_rebounds": 253.0,
-    "assists": 165.0,
-    "fouls": 198.0,
-    "fouls_on": 196.0,
-    "turnovers": 120.0,
-    "steals": 63.0,
-    "blocks": 27.0,
-    "blocks_on": 25.0,
-    "eval": 843.0,
-    "plus_minus": 200.0
+    "points": 818.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 197.0,
+    "f2a": 376.0,
+    "f2p": 52.4,
+    "f3m": 91.0,
+    "f3a": 274.0,
+    "f3p": 33.2,
+    "ftm": 151.0,
+    "fta": 220.0,
+    "ftp": 68.6,
+    "fgm": 288.0,
+    "fga": 650.0,
+    "fgp": 44.3,
+    "rebounds": 402.0,
+    "off_rebounds": 123.0,
+    "def_rebounds": 279.0,
+    "assists": 181.0,
+    "fouls": 223.0,
+    "fouls_on": 214.0,
+    "turnovers": 139.0,
+    "steals": 70.0,
+    "blocks": 28.0,
+    "blocks_on": 29.0,
+    "eval": 929.0,
+    "plus_minus": 185.0
   },
   "opponent_avg_stat_line": {
     "points": 81.8,
     "seconds": 12000.0,
-    "f2m": 20.0,
-    "f2a": 38.4,
-    "f2p": 52.0,
-    "f3m": 8.8,
-    "f3a": 27.6,
-    "f3p": 31.9,
-    "ftm": 15.4,
-    "fta": 22.2,
-    "ftp": 69.5,
+    "f2m": 19.7,
+    "f2a": 37.6,
+    "f2p": 52.4,
+    "f3m": 9.1,
+    "f3a": 27.4,
+    "f3p": 33.2,
+    "ftm": 15.1,
+    "fta": 22.0,
+    "ftp": 68.6,
     "fgm": 28.8,
-    "fga": 66.0,
-    "fgp": 43.6,
-    "rebounds": 40.9,
-    "off_rebounds": 12.8,
-    "def_rebounds": 28.1,
-    "assists": 18.3,
-    "fouls": 22.0,
-    "fouls_on": 21.8,
-    "turnovers": 13.3,
+    "fga": 65.0,
+    "fgp": 44.3,
+    "rebounds": 40.2,
+    "off_rebounds": 12.3,
+    "def_rebounds": 27.9,
+    "assists": 18.1,
+    "fouls": 22.3,
+    "fouls_on": 21.4,
+    "turnovers": 13.9,
     "steals": 7.0,
-    "blocks": 3.0,
-    "blocks_on": 2.8,
-    "eval": 93.7,
-    "plus_minus": 22.2
+    "blocks": 2.8,
+    "blocks_on": 2.9,
+    "eval": 92.9,
+    "plus_minus": 18.5
   },
-  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
-  "total_games_played": 9,
+  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+  "total_games_played": 10,
   "games": [
     {
       "role": "AWAY",
@@ -252,7 +252,7 @@
         "home_team": {
           "score": 76,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -260,7 +260,7 @@
         "away_team": {
           "score": 79,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -280,7 +280,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {
         "points": 79.0,
         "seconds": 12000.0,
@@ -342,8 +342,8 @@
         "game_id": 39573,
         "home_team": {
           "score": 104,
-          "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "name": "ORLEN Zastal Zielona Góra",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -351,7 +351,7 @@
         "away_team": {
           "score": 87,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -369,9 +369,9 @@
         "home_odds": 1.77,
         "away_odds": 1.97
       },
-      "opponent": "Zastal Zielona Góra",
+      "opponent": "ORLEN Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {
         "points": 87.0,
         "seconds": 12000.0,
@@ -434,7 +434,7 @@
         "home_team": {
           "score": 73,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -442,7 +442,7 @@
         "away_team": {
           "score": 72,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -462,7 +462,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {
         "points": 73.0,
         "seconds": 12000.0,
@@ -525,7 +525,7 @@
         "home_team": {
           "score": 84,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -533,7 +533,7 @@
         "away_team": {
           "score": 74,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -553,7 +553,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {
         "points": 84.0,
         "seconds": 12000.0,
@@ -616,7 +616,7 @@
         "home_team": {
           "score": 77,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -624,7 +624,7 @@
         "away_team": {
           "score": 92,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -644,7 +644,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {
         "points": 77.0,
         "seconds": 12000.0,
@@ -707,7 +707,7 @@
         "home_team": {
           "score": 67,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -715,7 +715,7 @@
         "away_team": {
           "score": 60,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -735,7 +735,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {
         "points": 60.0,
         "seconds": 12000.0,
@@ -798,7 +798,7 @@
         "home_team": {
           "score": 78,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -806,7 +806,7 @@
         "away_team": {
           "score": 85,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -826,7 +826,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {
         "points": 78.0,
         "seconds": 12000.0,
@@ -889,7 +889,7 @@
         "home_team": {
           "score": 93,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -897,7 +897,7 @@
         "away_team": {
           "score": 81,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -917,7 +917,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {
         "points": 81.0,
         "seconds": 12000.0,
@@ -980,7 +980,7 @@
         "home_team": {
           "score": 77,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -988,7 +988,7 @@
         "away_team": {
           "score": 73,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -1008,7 +1008,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {
         "points": 77.0,
         "seconds": 12000.0,
@@ -1057,7 +1057,7 @@
     },
     {
       "role": "HOME",
-      "won": null,
+      "won": true,
       "legacy_issue": false,
       "game": {
         "league": {
@@ -1069,23 +1069,23 @@
         "season": "2027",
         "game_id": 39636,
         "home_team": {
-          "score": 0,
+          "score": 85,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
         },
         "away_team": {
-          "score": 0,
+          "score": 82,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
         },
         "date": "2026-12-10T19:00:00",
-        "finished": false,
+        "finished": true,
         "in_progress": false,
         "comment": "",
         "overtimes_number": 0,
@@ -1094,14 +1094,57 @@
         "tv_channel": "yt",
         "youtube_url": "https://www.youtube.com/watch?v=2IUB0x7-LR4",
         "external_game_id": null,
-        "home_odds": 1.18,
-        "away_odds": 4.5
+        "home_odds": 1.15,
+        "away_odds": 4.75
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
-      "stat_line": {},
-      "extra_stat_line": {}
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+      "stat_line": {
+        "points": 85.0,
+        "seconds": 12000.0,
+        "time": "200:00",
+        "f2m": 19.0,
+        "f2a": 37.0,
+        "f2p": 51.4,
+        "f3m": 8.0,
+        "f3a": 26.0,
+        "f3p": 30.8,
+        "ftm": 23.0,
+        "fta": 31.0,
+        "ftp": 74.2,
+        "fgm": 27.0,
+        "fga": 63.0,
+        "fgp": 42.9,
+        "rebounds": 37.0,
+        "off_rebounds": 14.0,
+        "def_rebounds": 23.0,
+        "assists": 21.0,
+        "fouls": 18.0,
+        "fouls_on": 25.0,
+        "turnovers": 13.0,
+        "steals": 8.0,
+        "blocks": 4.0,
+        "blocks_on": 1.0,
+        "eval": 95.0,
+        "plus_minus": 15.0
+      },
+      "extra_stat_line": {
+        "pts_from_turnovers": 16,
+        "pts_from_paint": 34,
+        "made_from_paint": 17,
+        "attempts_from_paint": 32,
+        "seconds_chance_pts": 12,
+        "fast_break_pts": 14,
+        "bench_pts": 19,
+        "highest_lead": 13,
+        "highest_lead_score": "79-66",
+        "highest_run": 9,
+        "highest_run_score": "79-66",
+        "changing_lead": 4,
+        "draws": 4,
+        "seconds_on_lead": 2000
+      }
     },
     {
       "role": "HOME",
@@ -1119,7 +1162,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1127,7 +1170,7 @@
         "away_team": {
           "score": 0,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -1140,14 +1183,14 @@
         "round": "11 kolejka",
         "stage": "Runda Zasadnicza",
         "tv_channel": "yt",
-        "youtube_url": null,
+        "youtube_url": "https://www.youtube.com/watch?v=vYffGNbz1j4",
         "external_game_id": null,
-        "home_odds": null,
-        "away_odds": null
+        "home_odds": 1.37,
+        "away_odds": 2.95
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1167,7 +1210,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1175,7 +1218,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1195,7 +1238,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1215,7 +1258,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1223,7 +1266,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -1243,7 +1286,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1263,7 +1306,7 @@
         "home_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1271,7 +1314,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1291,7 +1334,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1311,7 +1354,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1319,7 +1362,7 @@
         "away_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1339,7 +1382,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1359,7 +1402,7 @@
         "home_team": {
           "score": 0,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -1367,7 +1410,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1387,7 +1430,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1407,7 +1450,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1415,7 +1458,7 @@
         "away_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1435,7 +1478,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1455,7 +1498,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1463,7 +1506,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1483,7 +1526,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1503,7 +1546,7 @@
         "home_team": {
           "score": 0,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -1511,7 +1554,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1531,7 +1574,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1551,7 +1594,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1559,7 +1602,7 @@
         "away_team": {
           "score": 0,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -1579,7 +1622,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1599,7 +1642,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1607,7 +1650,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1627,7 +1670,7 @@
       },
       "opponent": "Euvic GTK Gliwice",
       "opponent_team_id": 36,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1647,7 +1690,7 @@
         "home_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1655,7 +1698,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1675,7 +1718,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1695,7 +1738,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1703,7 +1746,7 @@
         "away_team": {
           "score": 0,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -1723,7 +1766,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1743,7 +1786,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -1751,7 +1794,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1771,7 +1814,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1791,7 +1834,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1799,7 +1842,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1819,7 +1862,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1839,15 +1882,15 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
         },
         "away_team": {
           "score": 0,
-          "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "name": "ORLEN Zastal Zielona Góra",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1865,9 +1908,9 @@
         "home_odds": null,
         "away_odds": null
       },
-      "opponent": "Zastal Zielona Góra",
+      "opponent": "ORLEN Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1887,7 +1930,7 @@
         "home_team": {
           "score": 0,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -1895,12 +1938,12 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
         },
-        "date": "2027-04-17T00:00:00",
+        "date": "2027-04-16T00:00:00",
         "finished": false,
         "in_progress": false,
         "comment": "",
@@ -1915,7 +1958,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1935,7 +1978,7 @@
         "home_team": {
           "score": 0,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -1943,7 +1986,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1963,7 +2006,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1983,7 +2026,7 @@
         "home_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1991,7 +2034,7 @@
         "away_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -2011,7 +2054,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -2031,7 +2074,7 @@
         "home_team": {
           "score": 0,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -2039,7 +2082,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -2059,7 +2102,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     }
