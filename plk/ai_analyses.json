@@ -1,26 +1,20 @@
 {
-  "generated_at": "2026-12-19T00:02:07.700190",
-  "date": "2026-12-19",
+  "generated_at": "2026-12-19T22:52:37.309022",
+  "date": "2026-12-20",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "King Szczecin @ AMW Arka Gdynia",
+      "matchup": "MKS Dąbrowa Górnicza @ Dziki Warszawa",
       "ai_pick": null,
-      "formula_pick": "King Szczecin",
+      "formula_pick": "MKS Dąbrowa Górnicza",
       "note": "AI fallback"
     },
     {
-      "matchup": "Arriva Lotto Twarde Pierniki Toruń @ Legia Warszawa",
+      "matchup": "Energa Trefl Sopot @ Górnik Zamek Książ Wałbrzych",
       "ai_pick": null,
-      "formula_pick": "Legia Warszawa",
-      "note": "AI fallback"
-    },
-    {
-      "matchup": "Energa Czarni Słupsk @ WKS Śląsk Wrocław",
-      "ai_pick": null,
-      "formula_pick": "WKS Śląsk Wrocław",
+      "formula_pick": "Górnik Zamek Książ Wałbrzych",
       "note": "AI fallback"
     }
   ]
