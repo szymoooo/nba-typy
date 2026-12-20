@@ -1,1 +1,10 @@
-Lakers @ Nuggets -> Typ: Lakers
+Wizards @ Nets -> Typ: Nets
+Rockets @ Raptors -> Typ: Rockets
+Suns @ Grizzlies -> Typ: Grizzlies
+Jazz @ Cavaliers -> Typ: Cavaliers
+Kings @ Heat -> Typ: Heat
+Thunder @ Hawks -> Typ: Hawks
+Spurs @ Pelicans -> Typ: Spurs
+Pistons @ Celtics -> Typ: Celtics
+Warriors @ Bucks -> Typ: Warriors
+Pacers @ Clippers -> Typ: Pacers
