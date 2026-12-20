@@ -1,20 +1,14 @@
 {
-  "generated_at": "2026-12-19T22:52:37.309022",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-20T23:49:25.176645",
+  "date": "2026-12-21",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "MKS Dąbrowa Górnicza @ Dziki Warszawa",
+      "matchup": "Anwil Włocławek @ Euvic GTK Gliwice",
       "ai_pick": null,
-      "formula_pick": "MKS Dąbrowa Górnicza",
-      "note": "AI fallback"
-    },
-    {
-      "matchup": "Energa Trefl Sopot @ Górnik Zamek Książ Wałbrzych",
-      "ai_pick": null,
-      "formula_pick": "Górnik Zamek Książ Wałbrzych",
+      "formula_pick": "Anwil Włocławek",
       "note": "AI fallback"
     }
   ]

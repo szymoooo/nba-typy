@@ -2,12 +2,12 @@
   "season_team_id": 4094,
   "name": "Euvic GTK Gliwice",
   "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-  "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=14",
+  "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
   "team": {
     "team_id": 36,
     "name": "Euvic GTK Gliwice",
     "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-    "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=14",
+    "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
     "pzkosz_id": "42",
     "abbreviation": "GLI"
   },
@@ -29,212 +29,212 @@
     }
   },
   "avg_stat_line": {
-    "points": 77.3,
+    "points": 77.8,
     "seconds": 12000.0,
     "time": "200:00",
-    "f2m": 19.8,
-    "f2a": 36.8,
-    "f2p": 53.8,
-    "f3m": 7.7,
-    "f3a": 24.1,
-    "f3p": 31.8,
-    "ftm": 14.8,
-    "fta": 21.6,
-    "ftp": 68.6,
-    "fgm": 27.4,
-    "fga": 60.9,
-    "fgp": 45.1,
-    "rebounds": 35.6,
-    "off_rebounds": 9.9,
+    "f2m": 19.5,
+    "f2a": 36.1,
+    "f2p": 54.0,
+    "f3m": 8.1,
+    "f3a": 24.3,
+    "f3p": 33.3,
+    "ftm": 14.5,
+    "fta": 21.4,
+    "ftp": 67.8,
+    "fgm": 27.6,
+    "fga": 60.4,
+    "fgp": 45.7,
+    "rebounds": 35.4,
+    "off_rebounds": 9.7,
     "def_rebounds": 25.7,
-    "assists": 17.2,
-    "fouls": 22.6,
-    "fouls_on": 22.7,
-    "turnovers": 15.3,
-    "steals": 7.8,
-    "blocks": 3.1,
-    "blocks_on": 3.4,
-    "eval": 85.4,
-    "plus_minus": -15.6
+    "assists": 17.1,
+    "fouls": 22.8,
+    "fouls_on": 22.2,
+    "turnovers": 15.7,
+    "steals": 7.7,
+    "blocks": 2.9,
+    "blocks_on": 3.5,
+    "eval": 85.5,
+    "plus_minus": -15.5
   },
   "stat_line": {
-    "points": 696.0,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 178.0,
-    "f2a": 331.0,
-    "f2p": 53.8,
-    "f3m": 69.0,
-    "f3a": 217.0,
-    "f3p": 31.8,
-    "ftm": 133.0,
-    "fta": 194.0,
-    "ftp": 68.6,
-    "fgm": 247.0,
-    "fga": 548.0,
-    "fgp": 45.1,
-    "rebounds": 320.0,
-    "off_rebounds": 89.0,
-    "def_rebounds": 231.0,
-    "assists": 155.0,
-    "fouls": 203.0,
-    "fouls_on": 204.0,
-    "turnovers": 138.0,
-    "steals": 70.0,
-    "blocks": 28.0,
-    "blocks_on": 31.0,
-    "eval": 769.0,
-    "plus_minus": -140.0
+    "points": 778.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 195.0,
+    "f2a": 361.0,
+    "f2p": 54.0,
+    "f3m": 81.0,
+    "f3a": 243.0,
+    "f3p": 33.3,
+    "ftm": 145.0,
+    "fta": 214.0,
+    "ftp": 67.8,
+    "fgm": 276.0,
+    "fga": 604.0,
+    "fgp": 45.7,
+    "rebounds": 354.0,
+    "off_rebounds": 97.0,
+    "def_rebounds": 257.0,
+    "assists": 171.0,
+    "fouls": 228.0,
+    "fouls_on": 222.0,
+    "turnovers": 157.0,
+    "steals": 77.0,
+    "blocks": 29.0,
+    "blocks_on": 35.0,
+    "eval": 855.0,
+    "plus_minus": -155.0
   },
   "stat_line_per_36_min": {
-    "points": 69.6,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 17.8,
-    "f2a": 33.1,
-    "f2p": 53.8,
-    "f3m": 6.9,
-    "f3a": 21.7,
-    "f3p": 31.8,
-    "ftm": 13.3,
-    "fta": 19.4,
-    "ftp": 68.6,
-    "fgm": 24.7,
-    "fga": 54.8,
-    "fgp": 45.1,
-    "rebounds": 32.0,
-    "off_rebounds": 8.9,
+    "points": 70.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 17.6,
+    "f2a": 32.5,
+    "f2p": 54.0,
+    "f3m": 7.3,
+    "f3a": 21.9,
+    "f3p": 33.3,
+    "ftm": 13.0,
+    "fta": 19.3,
+    "ftp": 67.8,
+    "fgm": 24.8,
+    "fga": 54.4,
+    "fgp": 45.7,
+    "rebounds": 31.9,
+    "off_rebounds": 8.7,
     "def_rebounds": 23.1,
-    "assists": 15.5,
-    "fouls": 20.3,
-    "fouls_on": 20.4,
-    "turnovers": 13.8,
-    "steals": 7.0,
-    "blocks": 2.8,
+    "assists": 15.4,
+    "fouls": 20.5,
+    "fouls_on": 20.0,
+    "turnovers": 14.1,
+    "steals": 6.9,
+    "blocks": 2.6,
     "blocks_on": 3.1,
-    "eval": 76.9,
-    "plus_minus": -14.0
+    "eval": 77.0,
+    "plus_minus": -13.9
   },
   "stat_line_per_100_possessions": {
-    "points": 102.8,
-    "f2m": 26.3,
-    "f2a": 48.9,
-    "f3m": 10.2,
-    "f3a": 32.1,
-    "ftm": 19.6,
-    "fta": 28.7,
-    "fgm": 36.5,
-    "fga": 80.9,
-    "rebounds": 47.3,
-    "off_rebounds": 13.1,
+    "points": 103.3,
+    "f2m": 25.9,
+    "f2a": 47.9,
+    "f3m": 10.8,
+    "f3a": 32.3,
+    "ftm": 19.3,
+    "fta": 28.4,
+    "fgm": 36.7,
+    "fga": 80.2,
+    "rebounds": 47.0,
+    "off_rebounds": 12.9,
     "def_rebounds": 34.1,
-    "assists": 22.9,
-    "fouls": 30.0,
-    "fouls_on": 30.1,
-    "turnovers": 20.4,
-    "steals": 10.3,
-    "blocks": 4.1,
+    "assists": 22.7,
+    "fouls": 30.3,
+    "fouls_on": 29.5,
+    "turnovers": 20.8,
+    "steals": 10.2,
+    "blocks": 3.9,
     "blocks_on": 4.6,
-    "eval": 113.6,
-    "plus_minus": -20.7,
-    "f2p": 53.8,
-    "f3p": 31.8,
-    "ftp": 68.6,
-    "fgp": 45.1,
-    "seconds": 108000.0,
-    "possessions": 677,
-    "time": "1800:00"
+    "eval": 113.5,
+    "plus_minus": -20.6,
+    "f2p": 54.0,
+    "f3p": 33.3,
+    "ftp": 67.8,
+    "fgp": 45.7,
+    "seconds": 120000.0,
+    "possessions": 753,
+    "time": "2000:00"
   },
   "advanced_stat_line": {
-    "pace": 75.1,
-    "bench_pts_perc": 36.8,
-    "starters_pts_perc": 63.2,
-    "lead_perc": 49.5,
+    "pace": 75.2,
+    "bench_pts_perc": 36.6,
+    "starters_pts_perc": 63.4,
+    "lead_perc": 45.6,
     "draw_perc": 6.3,
     "avg_spectators": 1604.0,
-    "polish_pts_perc": 27.3,
-    "polish_time_perc": 28.7,
-    "continuation": 17.48,
-    "fast_break_perc": 18.5,
-    "avg_age": "26-301",
-    "avg_height": 196.1,
-    "ts": 54.9,
-    "drtg": 107.4,
-    "ortg": 102.8,
+    "polish_pts_perc": 27.9,
+    "polish_time_perc": 28.2,
+    "continuation": 17.59,
+    "fast_break_perc": 18.4,
+    "avg_age": "26-291",
+    "avg_height": 196.2,
+    "ts": 55.7,
+    "drtg": 107.9,
+    "ortg": 103.3,
     "net_rtg": -4.6,
     "ftr": 35.4,
-    "efg": 51.4,
-    "f3r": 39.6,
-    "f2r": 60.4,
-    "tov_perc": 17.9,
-    "reb_perc": 48.6,
-    "oreb_perc": 27.5,
-    "dreb_perc": 69.0,
-    "blk_perc": 9.1,
-    "stl_perc": 10.3,
-    "ast_perc": 62.8,
-    "ast_to_tov": 1.12,
-    "hollinger_tov_perc": 14.9
+    "efg": 52.4,
+    "f3r": 40.2,
+    "f2r": 59.8,
+    "tov_perc": 18.4,
+    "reb_perc": 48.5,
+    "oreb_perc": 27.3,
+    "dreb_perc": 68.5,
+    "blk_perc": 8.4,
+    "stl_perc": 10.2,
+    "ast_perc": 62.0,
+    "ast_to_tov": 1.09,
+    "hollinger_tov_perc": 15.3
   },
   "opponent_stat_line": {
-    "points": 724.0,
-    "seconds": 108000.0,
-    "time": "1800:00",
-    "f2m": 156.0,
-    "f2a": 308.0,
-    "f2p": 50.6,
-    "f3m": 78.0,
-    "f3a": 242.0,
-    "f3p": 32.2,
-    "ftm": 178.0,
-    "fta": 235.0,
-    "ftp": 75.7,
-    "fgm": 234.0,
-    "fga": 550.0,
-    "fgp": 42.5,
-    "rebounds": 339.0,
-    "off_rebounds": 104.0,
-    "def_rebounds": 235.0,
-    "assists": 173.0,
-    "fouls": 204.0,
-    "fouls_on": 199.0,
-    "turnovers": 133.0,
-    "steals": 81.0,
-    "blocks": 31.0,
-    "blocks_on": 28.0,
-    "eval": 842.0,
-    "plus_minus": 140.0
+    "points": 809.0,
+    "seconds": 120000.0,
+    "time": "2000:00",
+    "f2m": 175.0,
+    "f2a": 345.0,
+    "f2p": 50.7,
+    "f3m": 86.0,
+    "f3a": 268.0,
+    "f3p": 32.1,
+    "ftm": 201.0,
+    "fta": 266.0,
+    "ftp": 75.6,
+    "fgm": 261.0,
+    "fga": 613.0,
+    "fgp": 42.6,
+    "rebounds": 376.0,
+    "off_rebounds": 118.0,
+    "def_rebounds": 258.0,
+    "assists": 194.0,
+    "fouls": 222.0,
+    "fouls_on": 224.0,
+    "turnovers": 146.0,
+    "steals": 89.0,
+    "blocks": 35.0,
+    "blocks_on": 29.0,
+    "eval": 940.0,
+    "plus_minus": 155.0
   },
   "opponent_avg_stat_line": {
-    "points": 80.4,
+    "points": 80.9,
     "seconds": 12000.0,
-    "f2m": 17.3,
-    "f2a": 34.2,
-    "f2p": 50.6,
-    "f3m": 8.7,
-    "f3a": 26.9,
-    "f3p": 32.2,
-    "ftm": 19.8,
-    "fta": 26.1,
-    "ftp": 75.7,
-    "fgm": 26.0,
-    "fga": 61.1,
-    "fgp": 42.5,
-    "rebounds": 37.7,
-    "off_rebounds": 11.6,
-    "def_rebounds": 26.1,
-    "assists": 19.2,
-    "fouls": 22.7,
-    "fouls_on": 22.1,
-    "turnovers": 14.8,
-    "steals": 9.0,
-    "blocks": 3.4,
-    "blocks_on": 3.1,
-    "eval": 93.6,
-    "plus_minus": 15.6
+    "f2m": 17.5,
+    "f2a": 34.5,
+    "f2p": 50.7,
+    "f3m": 8.6,
+    "f3a": 26.8,
+    "f3p": 32.1,
+    "ftm": 20.1,
+    "fta": 26.6,
+    "ftp": 75.6,
+    "fgm": 26.1,
+    "fga": 61.3,
+    "fgp": 42.6,
+    "rebounds": 37.6,
+    "off_rebounds": 11.8,
+    "def_rebounds": 25.8,
+    "assists": 19.4,
+    "fouls": 22.2,
+    "fouls_on": 22.4,
+    "turnovers": 14.6,
+    "steals": 8.9,
+    "blocks": 3.5,
+    "blocks_on": 2.9,
+    "eval": 94.0,
+    "plus_minus": 15.5
   },
-  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
-  "total_games_played": 9,
+  "server_image_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+  "total_games_played": 10,
   "games": [
     {
       "role": "HOME",
@@ -252,7 +252,7 @@
         "home_team": {
           "score": 78,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -260,7 +260,7 @@
         "away_team": {
           "score": 89,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -280,7 +280,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {
         "points": 78.0,
         "seconds": 12000.0,
@@ -343,7 +343,7 @@
         "home_team": {
           "score": 74,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -351,7 +351,7 @@
         "away_team": {
           "score": 75,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -371,7 +371,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {
         "points": 75.0,
         "seconds": 12000.0,
@@ -434,15 +434,15 @@
         "home_team": {
           "score": 76,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
         },
         "away_team": {
           "score": 84,
-          "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "name": "ORLEN Zastal Zielona Góra",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -460,9 +460,9 @@
         "home_odds": 2.96,
         "away_odds": 1.35
       },
-      "opponent": "Zastal Zielona Góra",
+      "opponent": "ORLEN Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {
         "points": 76.0,
         "seconds": 12000.0,
@@ -525,7 +525,7 @@
         "home_team": {
           "score": 90,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -533,7 +533,7 @@
         "away_team": {
           "score": 69,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -553,7 +553,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {
         "points": 90.0,
         "seconds": 12000.0,
@@ -616,7 +616,7 @@
         "home_team": {
           "score": 84,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -624,7 +624,7 @@
         "away_team": {
           "score": 96,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -644,7 +644,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {
         "points": 84.0,
         "seconds": 12000.0,
@@ -707,7 +707,7 @@
         "home_team": {
           "score": 84,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -715,7 +715,7 @@
         "away_team": {
           "score": 77,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -735,7 +735,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {
         "points": 84.0,
         "seconds": 12000.0,
@@ -798,7 +798,7 @@
         "home_team": {
           "score": 87,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -806,7 +806,7 @@
         "away_team": {
           "score": 83,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -826,7 +826,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {
         "points": 83.0,
         "seconds": 12000.0,
@@ -889,7 +889,7 @@
         "home_team": {
           "score": 70,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -897,7 +897,7 @@
         "away_team": {
           "score": 52,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -917,7 +917,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {
         "points": 52.0,
         "seconds": 12000.0,
@@ -980,7 +980,7 @@
         "home_team": {
           "score": 78,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -988,7 +988,7 @@
         "away_team": {
           "score": 74,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1008,7 +1008,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {
         "points": 74.0,
         "seconds": 12000.0,
@@ -1057,7 +1057,7 @@
     },
     {
       "role": "AWAY",
-      "won": null,
+      "won": false,
       "legacy_issue": false,
       "game": {
         "league": {
@@ -1069,23 +1069,23 @@
         "season": "2027",
         "game_id": 39636,
         "home_team": {
-          "score": 0,
+          "score": 85,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
         },
         "away_team": {
-          "score": 0,
+          "score": 82,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
         },
         "date": "2026-12-10T19:00:00",
-        "finished": false,
+        "finished": true,
         "in_progress": false,
         "comment": "",
         "overtimes_number": 0,
@@ -1094,14 +1094,57 @@
         "tv_channel": "yt",
         "youtube_url": "https://www.youtube.com/watch?v=2IUB0x7-LR4",
         "external_game_id": null,
-        "home_odds": 1.18,
-        "away_odds": 4.35
+        "home_odds": 1.15,
+        "away_odds": 4.75
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
-      "stat_line": {},
-      "extra_stat_line": {}
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+      "stat_line": {
+        "points": 82.0,
+        "seconds": 12000.0,
+        "time": "200:00",
+        "f2m": 17.0,
+        "f2a": 30.0,
+        "f2p": 56.7,
+        "f3m": 12.0,
+        "f3a": 26.0,
+        "f3p": 46.2,
+        "ftm": 12.0,
+        "fta": 20.0,
+        "ftp": 60.0,
+        "fgm": 29.0,
+        "fga": 56.0,
+        "fgp": 51.8,
+        "rebounds": 34.0,
+        "off_rebounds": 8.0,
+        "def_rebounds": 26.0,
+        "assists": 16.0,
+        "fouls": 25.0,
+        "fouls_on": 18.0,
+        "turnovers": 19.0,
+        "steals": 7.0,
+        "blocks": 1.0,
+        "blocks_on": 4.0,
+        "eval": 85.0,
+        "plus_minus": -15.0
+      },
+      "extra_stat_line": {
+        "pts_from_turnovers": 10,
+        "pts_from_paint": 30,
+        "made_from_paint": 15,
+        "attempts_from_paint": 26,
+        "seconds_chance_pts": 9,
+        "fast_break_pts": 14,
+        "bench_pts": 29,
+        "highest_lead": 3,
+        "highest_lead_score": "28-31",
+        "highest_run": 11,
+        "highest_run_score": "81-80",
+        "changing_lead": 4,
+        "draws": 4,
+        "seconds_on_lead": 244
+      }
     },
     {
       "role": "HOME",
@@ -1119,7 +1162,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1127,7 +1170,7 @@
         "away_team": {
           "score": 0,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -1140,14 +1183,14 @@
         "round": "11 kolejka",
         "stage": "Runda Zasadnicza",
         "tv_channel": "yt",
-        "youtube_url": null,
+        "youtube_url": "https://www.youtube.com/watch?v=SZi3T0gGgcg",
         "external_game_id": null,
-        "home_odds": null,
-        "away_odds": null
+        "home_odds": 3.2,
+        "away_odds": 1.32
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1167,7 +1210,7 @@
         "home_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1175,7 +1218,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1195,7 +1238,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1215,7 +1258,7 @@
         "home_team": {
           "score": 0,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -1223,7 +1266,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1243,7 +1286,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1263,7 +1306,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1271,7 +1314,7 @@
         "away_team": {
           "score": 0,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -1291,7 +1334,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1311,7 +1354,7 @@
         "home_team": {
           "score": 0,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -1319,7 +1362,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1339,7 +1382,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1359,7 +1402,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1367,7 +1410,7 @@
         "away_team": {
           "score": 0,
           "name": "Górnik Zamek Książ Wałbrzych",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
           "abbr": "WAL",
           "team_id": 19
@@ -1387,7 +1430,7 @@
       },
       "opponent": "Górnik Zamek Książ Wałbrzych",
       "opponent_team_id": 19,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1407,7 +1450,7 @@
         "home_team": {
           "score": 0,
           "name": "MKS Dąbrowa Górnicza",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
           "abbr": "DAB",
           "team_id": 32
@@ -1415,7 +1458,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1435,7 +1478,7 @@
       },
       "opponent": "MKS Dąbrowa Górnicza",
       "opponent_team_id": 32,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1455,7 +1498,7 @@
         "home_team": {
           "score": 0,
           "name": "Energa Trefl Sopot",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
           "abbr": "SOP",
           "team_id": 23
@@ -1463,7 +1506,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1483,7 +1526,7 @@
       },
       "opponent": "Energa Trefl Sopot",
       "opponent_team_id": 23,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1503,7 +1546,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1511,7 +1554,7 @@
         "away_team": {
           "score": 0,
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "abbr": "OST",
           "team_id": 6
@@ -1531,7 +1574,7 @@
       },
       "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
       "opponent_team_id": 6,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1550,8 +1593,8 @@
         "game_id": 39722,
         "home_team": {
           "score": 0,
-          "name": "Zastal Zielona Góra",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+          "name": "ORLEN Zastal Zielona Góra",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "abbr": "ZIE",
           "team_id": 26
@@ -1559,7 +1602,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1577,9 +1620,9 @@
         "home_odds": null,
         "away_odds": null
       },
-      "opponent": "Zastal Zielona Góra",
+      "opponent": "ORLEN Zastal Zielona Góra",
       "opponent_team_id": 26,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1599,7 +1642,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1607,7 +1650,7 @@
         "away_team": {
           "score": 0,
           "name": "Legia Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
           "abbr": "LEG",
           "team_id": 37
@@ -1627,7 +1670,7 @@
       },
       "opponent": "Legia Warszawa",
       "opponent_team_id": 37,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1647,7 +1690,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1655,7 +1698,7 @@
         "away_team": {
           "score": 0,
           "name": "Dziki Warszawa",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "abbr": "DZI",
           "team_id": 40
@@ -1675,7 +1718,7 @@
       },
       "opponent": "Dziki Warszawa",
       "opponent_team_id": 40,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1695,7 +1738,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1703,7 +1746,7 @@
         "away_team": {
           "score": 0,
           "name": "PGE Start Lublin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "abbr": "LUB",
           "team_id": 11
@@ -1723,7 +1766,7 @@
       },
       "opponent": "PGE Start Lublin",
       "opponent_team_id": 11,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1743,7 +1786,7 @@
         "home_team": {
           "score": 0,
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "abbr": "TOR",
           "team_id": 34
@@ -1751,7 +1794,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1771,7 +1814,7 @@
       },
       "opponent": "Arriva Lotto Twarde Pierniki Toruń",
       "opponent_team_id": 34,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1791,7 +1834,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1799,7 +1842,7 @@
         "away_team": {
           "score": 0,
           "name": "King Szczecin",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
           "abbr": "SZC",
           "team_id": 31
@@ -1819,7 +1862,7 @@
       },
       "opponent": "King Szczecin",
       "opponent_team_id": 31,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1839,7 +1882,7 @@
         "home_team": {
           "score": 0,
           "name": "WKS Śląsk Wrocław",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
           "abbr": "WRO",
           "team_id": 5
@@ -1847,7 +1890,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1867,7 +1910,7 @@
       },
       "opponent": "WKS Śląsk Wrocław",
       "opponent_team_id": 5,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1887,7 +1930,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1895,7 +1938,7 @@
         "away_team": {
           "score": 0,
           "name": "Energa Czarni Słupsk",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
           "abbr": "ECS",
           "team_id": 38
@@ -1915,7 +1958,7 @@
       },
       "opponent": "Energa Czarni Słupsk",
       "opponent_team_id": 38,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1935,7 +1978,7 @@
         "home_team": {
           "score": 0,
           "name": "Anwil Włocławek",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
           "abbr": "WLO",
           "team_id": 1
@@ -1943,7 +1986,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -1963,7 +2006,7 @@
       },
       "opponent": "Anwil Włocławek",
       "opponent_team_id": 1,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -1983,7 +2026,7 @@
         "home_team": {
           "score": 0,
           "name": "AMW Arka Gdynia",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
           "abbr": "GDY",
           "team_id": 9
@@ -1991,7 +2034,7 @@
         "away_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -2011,7 +2054,7 @@
       },
       "opponent": "AMW Arka Gdynia",
       "opponent_team_id": 9,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     },
@@ -2031,7 +2074,7 @@
         "home_team": {
           "score": 0,
           "name": "Euvic GTK Gliwice",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
           "abbr": "GLI",
           "team_id": 36
@@ -2039,7 +2082,7 @@
         "away_team": {
           "score": 0,
           "name": "Enea Łaciate Astoria Bydgoszcz",
-          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+          "logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
           "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
           "abbr": "BYD",
           "team_id": 7
@@ -2059,7 +2102,7 @@
       },
       "opponent": "Enea Łaciate Astoria Bydgoszcz",
       "opponent_team_id": 7,
-      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=14",
+      "opponent_logo": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
       "stat_line": {},
       "extra_stat_line": {}
     }
