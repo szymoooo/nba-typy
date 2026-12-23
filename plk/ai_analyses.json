@@ -1,14 +1,26 @@
 {
-  "generated_at": "2026-12-20T23:49:25.176645",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-23T00:41:21.239451",
+  "date": "2026-12-23",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "Anwil Włocławek @ Euvic GTK Gliwice",
+      "matchup": "PGE Start Lublin @ Energa Czarni Słupsk",
       "ai_pick": null,
-      "formula_pick": "Anwil Włocławek",
+      "formula_pick": "PGE Start Lublin",
+      "note": "AI fallback"
+    },
+    {
+      "matchup": "Arriva Lotto Twarde Pierniki Toruń @ Tasomix Rosiek Stal Ostrów Wielkopolski",
+      "ai_pick": null,
+      "formula_pick": "Arriva Lotto Twarde Pierniki Toruń",
+      "note": "AI fallback"
+    },
+    {
+      "matchup": "Enea Łaciate Astoria Bydgoszcz @ AMW Arka Gdynia",
+      "ai_pick": null,
+      "formula_pick": "AMW Arka Gdynia",
       "note": "AI fallback"
     }
   ]
