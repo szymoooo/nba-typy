@@ -1,4 +1,5 @@
-Pacers @ Suns -> Typ: Suns
-Nuggets @ Lakers -> Typ: Lakers
-Mavericks @ Kings -> Typ: Mavericks
-Warriors @ Clippers -> Typ: Warriors
+Spurs @ Knicks -> Typ: Spurs
+Heat @ Celtics -> Typ: Celtics
+76ers @ Lakers -> Typ: Lakers
+Thunder @ Timberwolves -> Typ: Timberwolves
+Nuggets @ Warriors -> Typ: Nuggets
