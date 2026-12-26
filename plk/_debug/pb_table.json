@@ -344,6 +344,706 @@
       "position": 1
     },
     {
+      "team": "Anwil Włocławek",
+      "abbr": "WLO",
+      "team_id": 1,
+      "games": 13,
+      "wins": 7,
+      "losses": 6,
+      "small_points_scored": 1069,
+      "small_points_lost": 1036,
+      "wins_home": 5,
+      "wins_away": 2,
+      "losses_home": 1,
+      "losses_away": 5,
+      "losses_walkovers": 0,
+      "possessions": 955,
+      "opponents_possessions": 962,
+      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
+      "live_game": null,
+      "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
+      "streak": "LWLWWWLLWLLWW",
+      "seconds": 157500.0,
+      "pace": 72.8,
+      "ot_number": 1,
+      "real_position": 2,
+      "games_list": [
+        {
+          "game_id": 39653,
+          "score": "72-85",
+          "win": false,
+          "opponent_abbr": "TOR",
+          "role": "away",
+          "opponent": "Arriva Lotto Twarde Pierniki Toruń",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
+          "date": "26.12.2026 17:30"
+        },
+        {
+          "game_id": 39651,
+          "score": "80-78",
+          "win": true,
+          "opponent_abbr": "GLI",
+          "role": "away",
+          "opponent": "Euvic GTK Gliwice",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "date": "21.12.2026 18:00"
+        },
+        {
+          "game_id": 39638,
+          "score": "77-80",
+          "win": false,
+          "opponent_abbr": "BYD",
+          "role": "away",
+          "opponent": "Enea Łaciate Astoria Bydgoszcz",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "date": "12.12.2026 17:30"
+        },
+        {
+          "game_id": 39635,
+          "score": "107-83",
+          "win": true,
+          "opponent_abbr": "DAB",
+          "role": "home",
+          "opponent": "MKS Dąbrowa Górnicza",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "date": "07.12.2026 20:15"
+        },
+        {
+          "game_id": 39660,
+          "score": "95-57",
+          "win": true,
+          "opponent_abbr": "WRO",
+          "role": "home",
+          "opponent": "WKS Śląsk Wrocław",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+          "date": "03.12.2026 20:00"
+        },
+        {
+          "game_id": 39622,
+          "score": "97-80",
+          "win": true,
+          "opponent_abbr": "SZC",
+          "role": "away",
+          "opponent": "King Szczecin",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "date": "21.11.2026 17:30"
+        },
+        {
+          "game_id": 39613,
+          "score": "67-79",
+          "win": false,
+          "opponent_abbr": "GDY",
+          "role": "home",
+          "opponent": "AMW Arka Gdynia",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "date": "13.11.2026 20:15"
+        },
+        {
+          "game_id": 39609,
+          "score": "75-96",
+          "win": false,
+          "opponent_abbr": "DZI",
+          "role": "away",
+          "opponent": "Dziki Warszawa",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "date": "07.11.2026 17:30"
+        },
+        {
+          "game_id": 39597,
+          "score": "83-82",
+          "win": true,
+          "opponent_abbr": "OST",
+          "role": "home",
+          "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "date": "30.10.2026 20:15"
+        },
+        {
+          "game_id": 39590,
+          "score": "77-78",
+          "win": false,
+          "opponent_abbr": "ZIE",
+          "role": "away",
+          "opponent": "ORLEN Zastal Zielona Góra",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "date": "24.10.2026 17:30"
+        },
+        {
+          "game_id": 39581,
+          "score": "72-73",
+          "win": false,
+          "opponent_abbr": "LEG",
+          "role": "away",
+          "opponent": "Legia Warszawa",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+          "date": "16.10.2026 20:15"
+        },
+        {
+          "game_id": 39578,
+          "score": "79-78",
+          "win": true,
+          "opponent_abbr": "ECS",
+          "role": "home",
+          "opponent": "Energa Czarni Słupsk",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "date": "11.10.2026 17:30"
+        },
+        {
+          "game_id": 39571,
+          "score": "88-87",
+          "win": true,
+          "opponent_abbr": "WAL",
+          "role": "home",
+          "opponent": "Górnik Zamek Książ Wałbrzych",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "date": "05.10.2026 19:00"
+        }
+      ],
+      "next_games_list": [
+        {
+          "name": "MKS Dąbrowa Górnicza",
+          "game_id": 39798,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
+          "date": "06.05.2027",
+          "team_id": 32,
+          "role": "away"
+        },
+        {
+          "name": "Górnik Zamek Książ Wałbrzych",
+          "game_id": 39791,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
+          "date": "01.05.2027",
+          "team_id": 19,
+          "role": "away"
+        },
+        {
+          "name": "Euvic GTK Gliwice",
+          "game_id": 39787,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+          "date": "26.04.2027",
+          "team_id": 36,
+          "role": "home"
+        },
+        {
+          "name": "AMW Arka Gdynia",
+          "game_id": 39778,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
+          "date": "18.04.2027",
+          "team_id": 9,
+          "role": "away"
+        },
+        {
+          "name": "Enea Łaciate Astoria Bydgoszcz",
+          "game_id": 39766,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
+          "date": "10.04.2027",
+          "team_id": 7,
+          "role": "home"
+        },
+        {
+          "name": "Energa Czarni Słupsk",
+          "game_id": 39762,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
+          "date": "04.04.2027",
+          "team_id": 38,
+          "role": "away"
+        },
+        {
+          "name": "WKS Śląsk Wrocław",
+          "game_id": 39754,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
+          "date": "29.03.2027",
+          "team_id": 5,
+          "role": "away"
+        },
+        {
+          "name": "King Szczecin",
+          "game_id": 39745,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
+          "date": "21.03.2027",
+          "team_id": 31,
+          "role": "home"
+        },
+        {
+          "name": "Arriva Lotto Twarde Pierniki Toruń",
+          "game_id": 39736,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
+          "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
+          "date": "14.03.2027",
+          "team_id": 34,
+          "role": "home"
+        },
+        {
+          "name": "PGE Start Lublin",
+          "game_id": 39728,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
+          "date": "06.03.2027",
+          "team_id": 11,
+          "role": "away"
+        },
+        {
+          "name": "Dziki Warszawa",
+          "game_id": 39718,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
+          "date": "13.02.2027",
+          "team_id": 40,
+          "role": "home"
+        },
+        {
+          "name": "Legia Warszawa",
+          "game_id": 39714,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+          "date": "07.02.2027",
+          "team_id": 37,
+          "role": "home"
+        },
+        {
+          "name": "ORLEN Zastal Zielona Góra",
+          "game_id": 39702,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
+          "date": "30.01.2027",
+          "team_id": 26,
+          "role": "home"
+        },
+        {
+          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "game_id": 39696,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
+          "date": "24.01.2027",
+          "team_id": 6,
+          "role": "away"
+        },
+        {
+          "name": "Energa Trefl Sopot",
+          "game_id": 39687,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
+          "date": "16.01.2027",
+          "team_id": 23,
+          "role": "home"
+        },
+        {
+          "name": "PGE Start Lublin",
+          "game_id": 39676,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
+          "date": "07.01.2027",
+          "team_id": 11,
+          "role": "home"
+        },
+        {
+          "name": "Energa Trefl Sopot",
+          "game_id": 39675,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
+          "date": "03.01.2027",
+          "team_id": 23,
+          "role": "away"
+        }
+      ],
+      "points": 20,
+      "offensive_rating": 111.9,
+      "defensive_rating": 107.7,
+      "wins_percent": 53.8,
+      "small_points_per_100_possessions": 111.9,
+      "avg_small_points_scored": 82.2,
+      "avg_small_points_lost": 79.7,
+      "avg_possessions": 73.5,
+      "avg_opponents_possessions": 74.0,
+      "net_rating": 4.2,
+      "small_points_plus_minus": 33,
+      "small_points_ratio": 1.032,
+      "position": 2
+    },
+    {
+      "team": "WKS Śląsk Wrocław",
+      "abbr": "WRO",
+      "team_id": 5,
+      "games": 13,
+      "wins": 7,
+      "losses": 5,
+      "small_points_scored": 1014,
+      "small_points_lost": 1009,
+      "wins_home": 5,
+      "wins_away": 2,
+      "losses_home": 1,
+      "losses_away": 5,
+      "losses_walkovers": 0,
+      "possessions": 920,
+      "opponents_possessions": 916,
+      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
+      "live_game": {
+        "game_id": 39654,
+        "score": "0-0",
+        "win": false,
+        "opponent_abbr": "LEG",
+        "role": "home",
+        "opponent": "Legia Warszawa",
+        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+        "date": "26.12.2026 20:00",
+        "draw": true,
+        "fiba_game_id": "2970400",
+        "win_prob": 50.0,
+        "info": "Q1 10:00"
+      },
+      "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
+      "streak": "DWLLLWWWWWLWL",
+      "seconds": 144000.0,
+      "pace": 76.7,
+      "ot_number": 0,
+      "real_position": 5,
+      "games_list": [
+        {
+          "game_id": 39654,
+          "score": "0-0",
+          "win": false,
+          "opponent_abbr": "LEG",
+          "role": "home",
+          "opponent": "Legia Warszawa",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+          "date": "26.12.2026 20:00",
+          "draw": true
+        },
+        {
+          "game_id": 39645,
+          "score": "102-73",
+          "win": true,
+          "opponent_abbr": "ECS",
+          "role": "home",
+          "opponent": "Energa Czarni Słupsk",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "date": "19.12.2026 17:30"
+        },
+        {
+          "game_id": 39643,
+          "score": "73-75",
+          "win": false,
+          "opponent_abbr": "WAL",
+          "role": "away",
+          "opponent": "Górnik Zamek Książ Wałbrzych",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "date": "12.12.2026 12:30"
+        },
+        {
+          "game_id": 39633,
+          "score": "95-100",
+          "win": false,
+          "opponent_abbr": "LUB",
+          "role": "away",
+          "opponent": "PGE Start Lublin",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "date": "06.12.2026 12:30"
+        },
+        {
+          "game_id": 39660,
+          "score": "57-95",
+          "win": false,
+          "opponent_abbr": "WLO",
+          "role": "away",
+          "opponent": "Anwil Włocławek",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+          "date": "03.12.2026 20:00"
+        },
+        {
+          "game_id": 39627,
+          "score": "87-83",
+          "win": true,
+          "opponent_abbr": "SOP",
+          "role": "home",
+          "opponent": "Energa Trefl Sopot",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+          "date": "22.11.2026 15:00"
+        },
+        {
+          "game_id": 39614,
+          "score": "91-85",
+          "win": true,
+          "opponent_abbr": "ZIE",
+          "role": "home",
+          "opponent": "ORLEN Zastal Zielona Góra",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "date": "14.11.2026 19:30"
+        },
+        {
+          "game_id": 39607,
+          "score": "81-76",
+          "win": true,
+          "opponent_abbr": "TOR",
+          "role": "home",
+          "opponent": "Arriva Lotto Twarde Pierniki Toruń",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
+          "date": "07.11.2026 19:30"
+        },
+        {
+          "game_id": 39602,
+          "score": "96-84",
+          "win": true,
+          "opponent_abbr": "GLI",
+          "role": "away",
+          "opponent": "Euvic GTK Gliwice",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "date": "01.11.2026 17:30"
+        },
+        {
+          "game_id": 39591,
+          "score": "100-77",
+          "win": true,
+          "opponent_abbr": "BYD",
+          "role": "home",
+          "opponent": "Enea Łaciate Astoria Bydgoszcz",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "date": "24.10.2026 19:30"
+        },
+        {
+          "game_id": 39586,
+          "score": "80-97",
+          "win": false,
+          "opponent_abbr": "DAB",
+          "role": "away",
+          "opponent": "MKS Dąbrowa Górnicza",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "date": "18.10.2026 17:30"
+        },
+        {
+          "game_id": 39575,
+          "score": "82-69",
+          "win": true,
+          "opponent_abbr": "SZC",
+          "role": "away",
+          "opponent": "King Szczecin",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "date": "10.10.2026 17:30"
+        },
+        {
+          "game_id": 39570,
+          "score": "70-95",
+          "win": false,
+          "opponent_abbr": "GDY",
+          "role": "away",
+          "opponent": "AMW Arka Gdynia",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "date": "04.10.2026 17:30"
+        }
+      ],
+      "next_games_list": [
+        {
+          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "game_id": 39800,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
+          "date": "06.05.2027",
+          "team_id": 6,
+          "role": "home"
+        },
+        {
+          "name": "Energa Trefl Sopot",
+          "game_id": 39792,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
+          "date": "01.05.2027",
+          "team_id": 23,
+          "role": "away"
+        },
+        {
+          "name": "MKS Dąbrowa Górnicza",
+          "game_id": 39785,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
+          "date": "25.04.2027",
+          "team_id": 32,
+          "role": "home"
+        },
+        {
+          "name": "Górnik Zamek Książ Wałbrzych",
+          "game_id": 39779,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
+          "date": "19.04.2027",
+          "team_id": 19,
+          "role": "home"
+        },
+        {
+          "name": "Euvic GTK Gliwice",
+          "game_id": 39764,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+          "date": "08.04.2027",
+          "team_id": 36,
+          "role": "home"
+        },
+        {
+          "name": "AMW Arka Gdynia",
+          "game_id": 39756,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
+          "date": "02.04.2027",
+          "team_id": 9,
+          "role": "home"
+        },
+        {
+          "name": "Anwil Włocławek",
+          "game_id": 39754,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
+          "date": "29.03.2027",
+          "team_id": 1,
+          "role": "home"
+        },
+        {
+          "name": "Energa Czarni Słupsk",
+          "game_id": 39746,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
+          "date": "21.03.2027",
+          "team_id": 38,
+          "role": "away"
+        },
+        {
+          "name": "Enea Łaciate Astoria Bydgoszcz",
+          "game_id": 39734,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
+          "date": "13.03.2027",
+          "team_id": 7,
+          "role": "away"
+        },
+        {
+          "name": "King Szczecin",
+          "game_id": 39727,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
+          "date": "05.03.2027",
+          "team_id": 31,
+          "role": "home"
+        },
+        {
+          "name": "Arriva Lotto Twarde Pierniki Toruń",
+          "game_id": 39716,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
+          "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
+          "date": "11.02.2027",
+          "team_id": 34,
+          "role": "away"
+        },
+        {
+          "name": "PGE Start Lublin",
+          "game_id": 39715,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
+          "date": "07.02.2027",
+          "team_id": 11,
+          "role": "home"
+        },
+        {
+          "name": "Dziki Warszawa",
+          "game_id": 39706,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
+          "date": "31.01.2027",
+          "team_id": 40,
+          "role": "away"
+        },
+        {
+          "name": "Legia Warszawa",
+          "game_id": 39695,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+          "date": "23.01.2027",
+          "team_id": 37,
+          "role": "away"
+        },
+        {
+          "name": "ORLEN Zastal Zielona Góra",
+          "game_id": 39689,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
+          "date": "17.01.2027",
+          "team_id": 26,
+          "role": "away"
+        },
+        {
+          "name": "Dziki Warszawa",
+          "game_id": 39679,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
+          "date": "09.01.2027",
+          "team_id": 40,
+          "role": "home"
+        },
+        {
+          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "game_id": 39671,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
+          "date": "02.01.2027",
+          "team_id": 6,
+          "role": "away"
+        }
+      ],
+      "points": 20,
+      "offensive_rating": 110.2,
+      "defensive_rating": 110.2,
+      "wins_percent": 53.8,
+      "small_points_per_100_possessions": 110.2,
+      "avg_small_points_scored": 78.0,
+      "avg_small_points_lost": 77.6,
+      "avg_possessions": 70.8,
+      "avg_opponents_possessions": 70.5,
+      "net_rating": 0.0,
+      "small_points_plus_minus": 5,
+      "small_points_ratio": 1.005,
+      "position": 3
+    },
+    {
       "team": "MKS Dąbrowa Górnicza",
       "abbr": "DAB",
       "team_id": 32,
@@ -367,7 +1067,7 @@
       "seconds": 133500.0,
       "pace": 79.5,
       "ot_number": 1,
-      "real_position": 2,
+      "real_position": 3,
       "games_list": [
         {
           "game_id": 39650,
@@ -684,7 +1384,7 @@
       "net_rating": 8.1,
       "small_points_plus_minus": 76,
       "small_points_ratio": 1.079,
-      "position": 2
+      "position": 4
     },
     {
       "team": "King Szczecin",
@@ -710,7 +1410,7 @@
       "seconds": 144000.0,
       "pace": 76.2,
       "ot_number": 0,
-      "real_position": 3,
+      "real_position": 4,
       "games_list": [
         {
           "game_id": 39652,
@@ -1027,7 +1727,350 @@
       "net_rating": 4.1,
       "small_points_plus_minus": 36,
       "small_points_ratio": 1.036,
-      "position": 3
+      "position": 5
+    },
+    {
+      "team": "Arriva Lotto Twarde Pierniki Toruń",
+      "abbr": "TOR",
+      "team_id": 34,
+      "games": 13,
+      "wins": 6,
+      "losses": 7,
+      "small_points_scored": 1099,
+      "small_points_lost": 1096,
+      "wins_home": 5,
+      "wins_away": 1,
+      "losses_home": 1,
+      "losses_away": 6,
+      "losses_walkovers": 0,
+      "possessions": 976,
+      "opponents_possessions": 973,
+      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
+      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
+      "live_game": null,
+      "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
+      "streak": "WLLWLWWLWLWLL",
+      "seconds": 156000.0,
+      "pace": 75.1,
+      "ot_number": 0,
+      "real_position": 6,
+      "games_list": [
+        {
+          "game_id": 39653,
+          "score": "85-72",
+          "win": true,
+          "opponent_abbr": "WLO",
+          "role": "home",
+          "opponent": "Anwil Włocławek",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+          "date": "26.12.2026 17:30"
+        },
+        {
+          "game_id": 39662,
+          "score": "70-74",
+          "win": false,
+          "opponent_abbr": "OST",
+          "role": "away",
+          "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "date": "23.12.2026 18:00"
+        },
+        {
+          "game_id": 39646,
+          "score": "72-78",
+          "win": false,
+          "opponent_abbr": "LEG",
+          "role": "away",
+          "opponent": "Legia Warszawa",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+          "date": "19.12.2026 15:00"
+        },
+        {
+          "game_id": 39639,
+          "score": "83-71",
+          "win": true,
+          "opponent_abbr": "ECS",
+          "role": "home",
+          "opponent": "Energa Czarni Słupsk",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "date": "11.12.2026 20:15"
+        },
+        {
+          "game_id": 39628,
+          "score": "72-102",
+          "win": false,
+          "opponent_abbr": "WAL",
+          "role": "away",
+          "opponent": "Górnik Zamek Książ Wałbrzych",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "date": "04.12.2026 18:00"
+        },
+        {
+          "game_id": 39626,
+          "score": "101-94",
+          "win": true,
+          "opponent_abbr": "LUB",
+          "role": "away",
+          "opponent": "PGE Start Lublin",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "date": "21.11.2026 12:30"
+        },
+        {
+          "game_id": 39615,
+          "score": "106-76",
+          "win": true,
+          "opponent_abbr": "SOP",
+          "role": "home",
+          "opponent": "Energa Trefl Sopot",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+          "date": "14.11.2026 15:00"
+        },
+        {
+          "game_id": 39607,
+          "score": "76-81",
+          "win": false,
+          "opponent_abbr": "WRO",
+          "role": "away",
+          "opponent": "WKS Śląsk Wrocław",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+          "date": "07.11.2026 19:30"
+        },
+        {
+          "game_id": 39598,
+          "score": "87-71",
+          "win": true,
+          "opponent_abbr": "ZIE",
+          "role": "home",
+          "opponent": "ORLEN Zastal Zielona Góra",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "date": "31.10.2026 20:00"
+        },
+        {
+          "game_id": 39588,
+          "score": "69-90",
+          "win": false,
+          "opponent_abbr": "GLI",
+          "role": "away",
+          "opponent": "Euvic GTK Gliwice",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "date": "23.10.2026 20:15"
+        },
+        {
+          "game_id": 39582,
+          "score": "110-96",
+          "win": true,
+          "opponent_abbr": "BYD",
+          "role": "home",
+          "opponent": "Enea Łaciate Astoria Bydgoszcz",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "date": "16.10.2026 18:00"
+        },
+        {
+          "game_id": 39574,
+          "score": "83-87",
+          "win": false,
+          "opponent_abbr": "DAB",
+          "role": "away",
+          "opponent": "MKS Dąbrowa Górnicza",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "date": "10.10.2026 15:00"
+        },
+        {
+          "game_id": 39566,
+          "score": "85-104",
+          "win": false,
+          "opponent_abbr": "SZC",
+          "role": "home",
+          "opponent": "King Szczecin",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "date": "03.10.2026 15:00"
+        }
+      ],
+      "next_games_list": [
+        {
+          "name": "Legia Warszawa",
+          "game_id": 39802,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+          "date": "06.05.2027",
+          "team_id": 37,
+          "role": "home"
+        },
+        {
+          "name": "ORLEN Zastal Zielona Góra",
+          "game_id": 39794,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
+          "date": "02.05.2027",
+          "team_id": 26,
+          "role": "away"
+        },
+        {
+          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "game_id": 39783,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
+          "date": "23.04.2027",
+          "team_id": 6,
+          "role": "home"
+        },
+        {
+          "name": "Energa Trefl Sopot",
+          "game_id": 39774,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
+          "date": "17.04.2027",
+          "team_id": 23,
+          "role": "away"
+        },
+        {
+          "name": "MKS Dąbrowa Górnicza",
+          "game_id": 39765,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
+          "date": "09.04.2027",
+          "team_id": 32,
+          "role": "home"
+        },
+        {
+          "name": "Górnik Zamek Książ Wałbrzych",
+          "game_id": 39761,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
+          "date": "04.04.2027",
+          "team_id": 19,
+          "role": "home"
+        },
+        {
+          "name": "Euvic GTK Gliwice",
+          "game_id": 39748,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+          "date": "26.03.2027",
+          "team_id": 36,
+          "role": "home"
+        },
+        {
+          "name": "AMW Arka Gdynia",
+          "game_id": 39743,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
+          "date": "20.03.2027",
+          "team_id": 9,
+          "role": "home"
+        },
+        {
+          "name": "Anwil Włocławek",
+          "game_id": 39736,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
+          "date": "14.03.2027",
+          "team_id": 1,
+          "role": "away"
+        },
+        {
+          "name": "Energa Czarni Słupsk",
+          "game_id": 39731,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
+          "date": "08.03.2027",
+          "team_id": 38,
+          "role": "away"
+        },
+        {
+          "name": "WKS Śląsk Wrocław",
+          "game_id": 39716,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
+          "date": "11.02.2027",
+          "team_id": 5,
+          "role": "home"
+        },
+        {
+          "name": "King Szczecin",
+          "game_id": 39711,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
+          "date": "06.02.2027",
+          "team_id": 31,
+          "role": "away"
+        },
+        {
+          "name": "Enea Łaciate Astoria Bydgoszcz",
+          "game_id": 39704,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
+          "date": "31.01.2027",
+          "team_id": 7,
+          "role": "away"
+        },
+        {
+          "name": "PGE Start Lublin",
+          "game_id": 39693,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
+          "date": "22.01.2027",
+          "team_id": 11,
+          "role": "home"
+        },
+        {
+          "name": "Dziki Warszawa",
+          "game_id": 39686,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
+          "date": "16.01.2027",
+          "team_id": 40,
+          "role": "away"
+        },
+        {
+          "name": "AMW Arka Gdynia",
+          "game_id": 39677,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
+          "date": "08.01.2027",
+          "team_id": 9,
+          "role": "away"
+        },
+        {
+          "name": "Dziki Warszawa",
+          "game_id": 39670,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
+          "date": "02.01.2027",
+          "team_id": 40,
+          "role": "home"
+        }
+      ],
+      "points": 19,
+      "offensive_rating": 112.6,
+      "defensive_rating": 112.6,
+      "wins_percent": 46.2,
+      "small_points_per_100_possessions": 112.6,
+      "avg_small_points_scored": 84.5,
+      "avg_small_points_lost": 84.3,
+      "avg_possessions": 75.1,
+      "avg_opponents_possessions": 74.8,
+      "net_rating": 0.0,
+      "small_points_plus_minus": 3,
+      "small_points_ratio": 1.003,
+      "position": 6
     },
     {
       "team": "Dziki Warszawa",
@@ -1053,7 +2096,7 @@
       "seconds": 135000.0,
       "pace": 78.7,
       "ot_number": 2,
-      "real_position": 4,
+      "real_position": 8,
       "games_list": [
         {
           "game_id": 39650,
@@ -1370,7 +2413,7 @@
       "net_rating": 11.9,
       "small_points_plus_minus": 110,
       "small_points_ratio": 1.123,
-      "position": 4
+      "position": 7
     },
     {
       "team": "ORLEN Zastal Zielona Góra",
@@ -1396,7 +2439,7 @@
       "seconds": 144000.0,
       "pace": 75.7,
       "ot_number": 0,
-      "real_position": 5,
+      "real_position": 7,
       "games_list": [
         {
           "game_id": 39652,
@@ -1713,693 +2756,364 @@
       "net_rating": 3.3,
       "small_points_plus_minus": 30,
       "small_points_ratio": 1.029,
-      "position": 5
+      "position": 8
     },
     {
-      "team": "Anwil Włocławek",
-      "abbr": "WLO",
-      "team_id": 1,
+      "team": "Legia Warszawa",
+      "abbr": "LEG",
+      "team_id": 37,
       "games": 12,
-      "wins": 7,
+      "wins": 6,
       "losses": 5,
-      "small_points_scored": 997,
-      "small_points_lost": 951,
+      "small_points_scored": 859,
+      "small_points_lost": 890,
       "wins_home": 5,
-      "wins_away": 2,
-      "losses_home": 1,
+      "wins_away": 1,
+      "losses_home": 2,
       "losses_away": 4,
       "losses_walkovers": 0,
-      "possessions": 883,
-      "opponents_possessions": 888,
-      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-      "live_game": null,
-      "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
-      "streak": "WLWWWLLWLLWW",
-      "seconds": 145500.0,
-      "pace": 72.8,
-      "ot_number": 1,
-      "real_position": 6,
+      "possessions": 833,
+      "opponents_possessions": 836,
+      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+      "live_game": {
+        "game_id": 39654,
+        "score": "0-0",
+        "win": false,
+        "opponent_abbr": "WRO",
+        "role": "away",
+        "opponent": "WKS Śląsk Wrocław",
+        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+        "date": "26.12.2026 20:00",
+        "draw": true,
+        "fiba_game_id": "2970400",
+        "win_prob": 50.0,
+        "info": "Q1 10:00"
+      },
+      "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
+      "streak": "DWWWLLLLWWLW",
+      "seconds": 132000.0,
+      "pace": 75.7,
+      "ot_number": 0,
+      "real_position": 11,
       "games_list": [
         {
-          "game_id": 39651,
-          "score": "80-78",
-          "win": true,
-          "opponent_abbr": "GLI",
-          "role": "away",
-          "opponent": "Euvic GTK Gliwice",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "date": "21.12.2026 18:00"
-        },
-        {
-          "game_id": 39638,
-          "score": "77-80",
+          "game_id": 39654,
+          "score": "0-0",
           "win": false,
-          "opponent_abbr": "BYD",
-          "role": "away",
-          "opponent": "Enea Łaciate Astoria Bydgoszcz",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "date": "12.12.2026 17:30"
-        },
-        {
-          "game_id": 39635,
-          "score": "107-83",
-          "win": true,
-          "opponent_abbr": "DAB",
-          "role": "home",
-          "opponent": "MKS Dąbrowa Górnicza",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "date": "07.12.2026 20:15"
-        },
-        {
-          "game_id": 39660,
-          "score": "95-57",
-          "win": true,
           "opponent_abbr": "WRO",
-          "role": "home",
+          "role": "away",
           "opponent": "WKS Śląsk Wrocław",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-          "date": "03.12.2026 20:00"
+          "date": "26.12.2026 20:00",
+          "draw": true
         },
         {
-          "game_id": 39622,
-          "score": "97-80",
-          "win": true,
-          "opponent_abbr": "SZC",
-          "role": "away",
-          "opponent": "King Szczecin",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "date": "21.11.2026 17:30"
-        },
-        {
-          "game_id": 39613,
-          "score": "67-79",
-          "win": false,
-          "opponent_abbr": "GDY",
-          "role": "home",
-          "opponent": "AMW Arka Gdynia",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "date": "13.11.2026 20:15"
-        },
-        {
-          "game_id": 39609,
-          "score": "75-96",
-          "win": false,
-          "opponent_abbr": "DZI",
-          "role": "away",
-          "opponent": "Dziki Warszawa",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "date": "07.11.2026 17:30"
-        },
-        {
-          "game_id": 39597,
-          "score": "83-82",
-          "win": true,
-          "opponent_abbr": "OST",
-          "role": "home",
-          "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "date": "30.10.2026 20:15"
-        },
-        {
-          "game_id": 39590,
-          "score": "77-78",
-          "win": false,
-          "opponent_abbr": "ZIE",
-          "role": "away",
-          "opponent": "ORLEN Zastal Zielona Góra",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "date": "24.10.2026 17:30"
-        },
-        {
-          "game_id": 39581,
-          "score": "72-73",
-          "win": false,
-          "opponent_abbr": "LEG",
-          "role": "away",
-          "opponent": "Legia Warszawa",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-          "date": "16.10.2026 20:15"
-        },
-        {
-          "game_id": 39578,
-          "score": "79-78",
-          "win": true,
-          "opponent_abbr": "ECS",
-          "role": "home",
-          "opponent": "Energa Czarni Słupsk",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "date": "11.10.2026 17:30"
-        },
-        {
-          "game_id": 39571,
-          "score": "88-87",
-          "win": true,
-          "opponent_abbr": "WAL",
-          "role": "home",
-          "opponent": "Górnik Zamek Książ Wałbrzych",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "date": "05.10.2026 19:00"
-        }
-      ],
-      "next_games_list": [
-        {
-          "name": "MKS Dąbrowa Górnicza",
-          "game_id": 39798,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
-          "date": "06.05.2027",
-          "team_id": 32,
-          "role": "away"
-        },
-        {
-          "name": "Górnik Zamek Książ Wałbrzych",
-          "game_id": 39791,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
-          "date": "01.05.2027",
-          "team_id": 19,
-          "role": "away"
-        },
-        {
-          "name": "Euvic GTK Gliwice",
-          "game_id": 39787,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
-          "date": "26.04.2027",
-          "team_id": 36,
-          "role": "home"
-        },
-        {
-          "name": "AMW Arka Gdynia",
-          "game_id": 39778,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
-          "date": "18.04.2027",
-          "team_id": 9,
-          "role": "away"
-        },
-        {
-          "name": "Enea Łaciate Astoria Bydgoszcz",
-          "game_id": 39766,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
-          "date": "10.04.2027",
-          "team_id": 7,
-          "role": "home"
-        },
-        {
-          "name": "Energa Czarni Słupsk",
-          "game_id": 39762,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
-          "date": "04.04.2027",
-          "team_id": 38,
-          "role": "away"
-        },
-        {
-          "name": "WKS Śląsk Wrocław",
-          "game_id": 39754,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
-          "date": "29.03.2027",
-          "team_id": 5,
-          "role": "away"
-        },
-        {
-          "name": "King Szczecin",
-          "game_id": 39745,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
-          "date": "21.03.2027",
-          "team_id": 31,
-          "role": "home"
-        },
-        {
-          "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "game_id": 39736,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-          "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
-          "date": "14.03.2027",
-          "team_id": 34,
-          "role": "home"
-        },
-        {
-          "name": "PGE Start Lublin",
-          "game_id": 39728,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
-          "date": "06.03.2027",
-          "team_id": 11,
-          "role": "away"
-        },
-        {
-          "name": "Dziki Warszawa",
-          "game_id": 39718,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-          "date": "13.02.2027",
-          "team_id": 40,
-          "role": "home"
-        },
-        {
-          "name": "Legia Warszawa",
-          "game_id": 39714,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
-          "date": "07.02.2027",
-          "team_id": 37,
-          "role": "home"
-        },
-        {
-          "name": "ORLEN Zastal Zielona Góra",
-          "game_id": 39702,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
-          "date": "30.01.2027",
-          "team_id": 26,
-          "role": "home"
-        },
-        {
-          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "game_id": 39696,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
-          "date": "24.01.2027",
-          "team_id": 6,
-          "role": "away"
-        },
-        {
-          "name": "Energa Trefl Sopot",
-          "game_id": 39687,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
-          "date": "16.01.2027",
-          "team_id": 23,
-          "role": "home"
-        },
-        {
-          "name": "PGE Start Lublin",
-          "game_id": 39676,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
-          "date": "07.01.2027",
-          "team_id": 11,
-          "role": "home"
-        },
-        {
-          "name": "Energa Trefl Sopot",
-          "game_id": 39675,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
-          "date": "03.01.2027",
-          "team_id": 23,
-          "role": "away"
-        },
-        {
-          "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "game_id": 39653,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-          "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
-          "date": "26.12.2026",
-          "team_id": 34,
-          "role": "away"
-        }
-      ],
-      "points": 19,
-      "offensive_rating": 112.9,
-      "defensive_rating": 107.1,
-      "wins_percent": 58.3,
-      "small_points_per_100_possessions": 112.9,
-      "avg_small_points_scored": 83.1,
-      "avg_small_points_lost": 79.2,
-      "avg_possessions": 73.6,
-      "avg_opponents_possessions": 74.0,
-      "net_rating": 5.8,
-      "small_points_plus_minus": 46,
-      "small_points_ratio": 1.048,
-      "position": 6
-    },
-    {
-      "team": "WKS Śląsk Wrocław",
-      "abbr": "WRO",
-      "team_id": 5,
-      "games": 12,
-      "wins": 7,
-      "losses": 5,
-      "small_points_scored": 1014,
-      "small_points_lost": 1009,
-      "wins_home": 5,
-      "wins_away": 2,
-      "losses_home": 0,
-      "losses_away": 5,
-      "losses_walkovers": 0,
-      "possessions": 920,
-      "opponents_possessions": 916,
-      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
-      "live_game": null,
-      "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
-      "streak": "WLLLWWWWWLWL",
-      "seconds": 144000.0,
-      "pace": 76.7,
-      "ot_number": 0,
-      "real_position": 7,
-      "games_list": [
-        {
-          "game_id": 39645,
-          "score": "102-73",
-          "win": true,
-          "opponent_abbr": "ECS",
-          "role": "home",
-          "opponent": "Energa Czarni Słupsk",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "date": "19.12.2026 17:30"
-        },
-        {
-          "game_id": 39643,
-          "score": "73-75",
-          "win": false,
-          "opponent_abbr": "WAL",
-          "role": "away",
-          "opponent": "Górnik Zamek Książ Wałbrzych",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "date": "12.12.2026 12:30"
-        },
-        {
-          "game_id": 39633,
-          "score": "95-100",
-          "win": false,
-          "opponent_abbr": "LUB",
-          "role": "away",
-          "opponent": "PGE Start Lublin",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "date": "06.12.2026 12:30"
-        },
-        {
-          "game_id": 39660,
-          "score": "57-95",
-          "win": false,
-          "opponent_abbr": "WLO",
-          "role": "away",
-          "opponent": "Anwil Włocławek",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "date": "03.12.2026 20:00"
-        },
-        {
-          "game_id": 39627,
-          "score": "87-83",
-          "win": true,
-          "opponent_abbr": "SOP",
-          "role": "home",
-          "opponent": "Energa Trefl Sopot",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "date": "22.11.2026 15:00"
-        },
-        {
-          "game_id": 39614,
-          "score": "91-85",
-          "win": true,
-          "opponent_abbr": "ZIE",
-          "role": "home",
-          "opponent": "ORLEN Zastal Zielona Góra",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "date": "14.11.2026 19:30"
-        },
-        {
-          "game_id": 39607,
-          "score": "81-76",
+          "game_id": 39646,
+          "score": "78-72",
           "win": true,
           "opponent_abbr": "TOR",
           "role": "home",
           "opponent": "Arriva Lotto Twarde Pierniki Toruń",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-          "date": "07.11.2026 19:30"
+          "date": "19.12.2026 15:00"
         },
         {
-          "game_id": 39602,
-          "score": "96-84",
+          "game_id": 39636,
+          "score": "85-82",
           "win": true,
           "opponent_abbr": "GLI",
-          "role": "away",
+          "role": "home",
           "opponent": "Euvic GTK Gliwice",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "date": "01.11.2026 17:30"
+          "date": "10.12.2026 19:00"
         },
         {
-          "game_id": 39591,
-          "score": "100-77",
+          "game_id": 39629,
+          "score": "77-73",
           "win": true,
           "opponent_abbr": "BYD",
           "role": "home",
           "opponent": "Enea Łaciate Astoria Bydgoszcz",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "date": "24.10.2026 19:30"
+          "date": "04.12.2026 20:15"
         },
         {
-          "game_id": 39586,
-          "score": "80-97",
+          "game_id": 39625,
+          "score": "81-93",
           "win": false,
           "opponent_abbr": "DAB",
           "role": "away",
           "opponent": "MKS Dąbrowa Górnicza",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "date": "18.10.2026 17:30"
+          "date": "22.11.2026 19:30"
         },
         {
-          "game_id": 39575,
-          "score": "82-69",
-          "win": true,
+          "game_id": 39617,
+          "score": "78-85",
+          "win": false,
           "opponent_abbr": "SZC",
-          "role": "away",
+          "role": "home",
           "opponent": "King Szczecin",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "date": "10.10.2026 17:30"
+          "date": "14.11.2026 17:30"
         },
         {
-          "game_id": 39570,
-          "score": "70-95",
+          "game_id": 39611,
+          "score": "60-67",
           "win": false,
           "opponent_abbr": "GDY",
           "role": "away",
           "opponent": "AMW Arka Gdynia",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "date": "04.10.2026 17:30"
+          "date": "08.11.2026 12:30"
+        },
+        {
+          "game_id": 39601,
+          "score": "77-92",
+          "win": false,
+          "opponent_abbr": "DZI",
+          "role": "home",
+          "opponent": "Dziki Warszawa",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "date": "31.10.2026 17:30"
+        },
+        {
+          "game_id": 39593,
+          "score": "84-74",
+          "win": true,
+          "opponent_abbr": "OST",
+          "role": "home",
+          "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "date": "25.10.2026 15:00"
+        },
+        {
+          "game_id": 39581,
+          "score": "73-72",
+          "win": true,
+          "opponent_abbr": "WLO",
+          "role": "home",
+          "opponent": "Anwil Włocławek",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+          "date": "16.10.2026 20:15"
+        },
+        {
+          "game_id": 39573,
+          "score": "87-104",
+          "win": false,
+          "opponent_abbr": "ZIE",
+          "role": "away",
+          "opponent": "ORLEN Zastal Zielona Góra",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "date": "09.10.2026 18:00"
+        },
+        {
+          "game_id": 39564,
+          "score": "79-76",
+          "win": true,
+          "opponent_abbr": "ECS",
+          "role": "away",
+          "opponent": "Energa Czarni Słupsk",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "date": "02.10.2026 18:00"
         }
       ],
       "next_games_list": [
         {
-          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "game_id": 39800,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
-          "date": "06.05.2027",
-          "team_id": 6,
-          "role": "home"
-        },
-        {
-          "name": "Energa Trefl Sopot",
-          "game_id": 39792,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
-          "date": "01.05.2027",
-          "team_id": 23,
-          "role": "away"
-        },
-        {
-          "name": "MKS Dąbrowa Górnicza",
-          "game_id": 39785,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
-          "date": "25.04.2027",
-          "team_id": 32,
-          "role": "home"
-        },
-        {
-          "name": "Górnik Zamek Książ Wałbrzych",
-          "game_id": 39779,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
-          "date": "19.04.2027",
-          "team_id": 19,
-          "role": "home"
-        },
-        {
-          "name": "Euvic GTK Gliwice",
-          "game_id": 39764,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
-          "date": "08.04.2027",
-          "team_id": 36,
-          "role": "home"
-        },
-        {
-          "name": "AMW Arka Gdynia",
-          "game_id": 39756,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
-          "date": "02.04.2027",
-          "team_id": 9,
-          "role": "home"
-        },
-        {
-          "name": "Anwil Włocławek",
-          "game_id": 39754,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-          "date": "29.03.2027",
-          "team_id": 1,
-          "role": "home"
-        },
-        {
-          "name": "Energa Czarni Słupsk",
-          "game_id": 39746,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
-          "date": "21.03.2027",
-          "team_id": 38,
-          "role": "away"
-        },
-        {
-          "name": "Enea Łaciate Astoria Bydgoszcz",
-          "game_id": 39734,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
-          "date": "13.03.2027",
-          "team_id": 7,
-          "role": "away"
-        },
-        {
-          "name": "King Szczecin",
-          "game_id": 39727,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
-          "date": "05.03.2027",
-          "team_id": 31,
-          "role": "home"
-        },
-        {
           "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "game_id": 39716,
+          "game_id": 39802,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
           "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
           "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
-          "date": "11.02.2027",
+          "date": "06.05.2027",
           "team_id": 34,
           "role": "away"
         },
         {
           "name": "PGE Start Lublin",
-          "game_id": 39715,
+          "game_id": 39793,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
           "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
           "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
-          "date": "07.02.2027",
+          "date": "02.05.2027",
           "team_id": 11,
           "role": "home"
         },
         {
           "name": "Dziki Warszawa",
-          "game_id": 39706,
+          "game_id": 39786,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
           "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
           "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-          "date": "31.01.2027",
+          "date": "25.04.2027",
           "team_id": 40,
           "role": "away"
         },
         {
-          "name": "Legia Warszawa",
-          "game_id": 39695,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
-          "date": "23.01.2027",
-          "team_id": 37,
+          "name": "Enea Łaciate Astoria Bydgoszcz",
+          "game_id": 39773,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
+          "date": "16.04.2027",
+          "team_id": 7,
           "role": "away"
         },
         {
           "name": "ORLEN Zastal Zielona Góra",
-          "game_id": 39689,
+          "game_id": 39770,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
           "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
           "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
-          "date": "17.01.2027",
+          "date": "11.04.2027",
           "team_id": 26,
-          "role": "away"
-        },
-        {
-          "name": "Dziki Warszawa",
-          "game_id": 39679,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-          "date": "09.01.2027",
-          "team_id": 40,
           "role": "home"
         },
         {
           "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "game_id": 39671,
+          "game_id": 39760,
           "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
           "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
           "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
-          "date": "02.01.2027",
+          "date": "04.04.2027",
           "team_id": 6,
           "role": "away"
         },
         {
-          "name": "Legia Warszawa",
-          "game_id": 39654,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
-          "date": "26.12.2026",
-          "team_id": 37,
+          "name": "Energa Trefl Sopot",
+          "game_id": 39755,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
+          "date": "29.03.2027",
+          "team_id": 23,
+          "role": "away"
+        },
+        {
+          "name": "MKS Dąbrowa Górnicza",
+          "game_id": 39744,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
+          "date": "21.03.2027",
+          "team_id": 32,
+          "role": "home"
+        },
+        {
+          "name": "Górnik Zamek Książ Wałbrzych",
+          "game_id": 39737,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
+          "date": "14.03.2027",
+          "team_id": 19,
+          "role": "away"
+        },
+        {
+          "name": "Euvic GTK Gliwice",
+          "game_id": 39726,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+          "date": "05.03.2027",
+          "team_id": 36,
+          "role": "away"
+        },
+        {
+          "name": "AMW Arka Gdynia",
+          "game_id": 39721,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
+          "date": "14.02.2027",
+          "team_id": 9,
+          "role": "home"
+        },
+        {
+          "name": "Anwil Włocławek",
+          "game_id": 39714,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
+          "date": "07.02.2027",
+          "team_id": 1,
+          "role": "away"
+        },
+        {
+          "name": "Energa Czarni Słupsk",
+          "game_id": 39701,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
+          "date": "30.01.2027",
+          "team_id": 38,
+          "role": "home"
+        },
+        {
+          "name": "WKS Śląsk Wrocław",
+          "game_id": 39695,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
+          "date": "23.01.2027",
+          "team_id": 5,
+          "role": "home"
+        },
+        {
+          "name": "King Szczecin",
+          "game_id": 39688,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
+          "date": "17.01.2027",
+          "team_id": 31,
+          "role": "away"
+        },
+        {
+          "name": "Górnik Zamek Książ Wałbrzych",
+          "game_id": 39682,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
+          "date": "10.01.2027",
+          "team_id": 19,
+          "role": "home"
+        },
+        {
+          "name": "PGE Start Lublin",
+          "game_id": 39668,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
+          "date": "01.01.2027",
+          "team_id": 11,
+          "role": "away"
+        },
+        {
+          "name": "Energa Trefl Sopot",
+          "game_id": 39664,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
+          "date": "29.12.2026",
+          "team_id": 23,
           "role": "home"
         }
       ],
-      "points": 19,
-      "offensive_rating": 110.2,
-      "defensive_rating": 110.2,
-      "wins_percent": 58.3,
-      "small_points_per_100_possessions": 110.2,
-      "avg_small_points_scored": 84.5,
-      "avg_small_points_lost": 84.1,
-      "avg_possessions": 76.7,
-      "avg_opponents_possessions": 76.3,
-      "net_rating": 0.0,
-      "small_points_plus_minus": 5,
-      "small_points_ratio": 1.005,
-      "position": 7
+      "points": 18,
+      "offensive_rating": 103.1,
+      "defensive_rating": 106.5,
+      "wins_percent": 50.0,
+      "small_points_per_100_possessions": 103.1,
+      "avg_small_points_scored": 71.6,
+      "avg_small_points_lost": 74.2,
+      "avg_possessions": 69.4,
+      "avg_opponents_possessions": 69.7,
+      "net_rating": -3.4,
+      "small_points_plus_minus": -31,
+      "small_points_ratio": 0.965,
+      "position": 9
     },
     {
       "team": "Enea Łaciate Astoria Bydgoszcz",
@@ -2425,7 +3139,7 @@
       "seconds": 145500.0,
       "pace": 78.3,
       "ot_number": 1,
-      "real_position": 8,
+      "real_position": 9,
       "games_list": [
         {
           "game_id": 39663,
@@ -2742,350 +3456,7 @@
       "net_rating": 0.6,
       "small_points_plus_minus": 13,
       "small_points_ratio": 1.013,
-      "position": 8
-    },
-    {
-      "team": "Arriva Lotto Twarde Pierniki Toruń",
-      "abbr": "TOR",
-      "team_id": 34,
-      "games": 12,
-      "wins": 5,
-      "losses": 7,
-      "small_points_scored": 1014,
-      "small_points_lost": 1024,
-      "wins_home": 4,
-      "wins_away": 1,
-      "losses_home": 1,
-      "losses_away": 6,
-      "losses_walkovers": 0,
-      "possessions": 902,
-      "opponents_possessions": 901,
-      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
-      "live_game": null,
-      "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
-      "streak": "LLWLWWLWLWLL",
-      "seconds": 144000.0,
-      "pace": 75.2,
-      "ot_number": 0,
-      "real_position": 9,
-      "games_list": [
-        {
-          "game_id": 39662,
-          "score": "70-74",
-          "win": false,
-          "opponent_abbr": "OST",
-          "role": "away",
-          "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "date": "23.12.2026 18:00"
-        },
-        {
-          "game_id": 39646,
-          "score": "72-78",
-          "win": false,
-          "opponent_abbr": "LEG",
-          "role": "away",
-          "opponent": "Legia Warszawa",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-          "date": "19.12.2026 15:00"
-        },
-        {
-          "game_id": 39639,
-          "score": "83-71",
-          "win": true,
-          "opponent_abbr": "ECS",
-          "role": "home",
-          "opponent": "Energa Czarni Słupsk",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "date": "11.12.2026 20:15"
-        },
-        {
-          "game_id": 39628,
-          "score": "72-102",
-          "win": false,
-          "opponent_abbr": "WAL",
-          "role": "away",
-          "opponent": "Górnik Zamek Książ Wałbrzych",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "date": "04.12.2026 18:00"
-        },
-        {
-          "game_id": 39626,
-          "score": "101-94",
-          "win": true,
-          "opponent_abbr": "LUB",
-          "role": "away",
-          "opponent": "PGE Start Lublin",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "date": "21.11.2026 12:30"
-        },
-        {
-          "game_id": 39615,
-          "score": "106-76",
-          "win": true,
-          "opponent_abbr": "SOP",
-          "role": "home",
-          "opponent": "Energa Trefl Sopot",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "date": "14.11.2026 15:00"
-        },
-        {
-          "game_id": 39607,
-          "score": "76-81",
-          "win": false,
-          "opponent_abbr": "WRO",
-          "role": "away",
-          "opponent": "WKS Śląsk Wrocław",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-          "date": "07.11.2026 19:30"
-        },
-        {
-          "game_id": 39598,
-          "score": "87-71",
-          "win": true,
-          "opponent_abbr": "ZIE",
-          "role": "home",
-          "opponent": "ORLEN Zastal Zielona Góra",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "date": "31.10.2026 20:00"
-        },
-        {
-          "game_id": 39588,
-          "score": "69-90",
-          "win": false,
-          "opponent_abbr": "GLI",
-          "role": "away",
-          "opponent": "Euvic GTK Gliwice",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "date": "23.10.2026 20:15"
-        },
-        {
-          "game_id": 39582,
-          "score": "110-96",
-          "win": true,
-          "opponent_abbr": "BYD",
-          "role": "home",
-          "opponent": "Enea Łaciate Astoria Bydgoszcz",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "date": "16.10.2026 18:00"
-        },
-        {
-          "game_id": 39574,
-          "score": "83-87",
-          "win": false,
-          "opponent_abbr": "DAB",
-          "role": "away",
-          "opponent": "MKS Dąbrowa Górnicza",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "date": "10.10.2026 15:00"
-        },
-        {
-          "game_id": 39566,
-          "score": "85-104",
-          "win": false,
-          "opponent_abbr": "SZC",
-          "role": "home",
-          "opponent": "King Szczecin",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "date": "03.10.2026 15:00"
-        }
-      ],
-      "next_games_list": [
-        {
-          "name": "Legia Warszawa",
-          "game_id": 39802,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
-          "date": "06.05.2027",
-          "team_id": 37,
-          "role": "home"
-        },
-        {
-          "name": "ORLEN Zastal Zielona Góra",
-          "game_id": 39794,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
-          "date": "02.05.2027",
-          "team_id": 26,
-          "role": "away"
-        },
-        {
-          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "game_id": 39783,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
-          "date": "23.04.2027",
-          "team_id": 6,
-          "role": "home"
-        },
-        {
-          "name": "Energa Trefl Sopot",
-          "game_id": 39774,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
-          "date": "17.04.2027",
-          "team_id": 23,
-          "role": "away"
-        },
-        {
-          "name": "MKS Dąbrowa Górnicza",
-          "game_id": 39765,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
-          "date": "09.04.2027",
-          "team_id": 32,
-          "role": "home"
-        },
-        {
-          "name": "Górnik Zamek Książ Wałbrzych",
-          "game_id": 39761,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
-          "date": "04.04.2027",
-          "team_id": 19,
-          "role": "home"
-        },
-        {
-          "name": "Euvic GTK Gliwice",
-          "game_id": 39748,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
-          "date": "26.03.2027",
-          "team_id": 36,
-          "role": "home"
-        },
-        {
-          "name": "AMW Arka Gdynia",
-          "game_id": 39743,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
-          "date": "20.03.2027",
-          "team_id": 9,
-          "role": "home"
-        },
-        {
-          "name": "Anwil Włocławek",
-          "game_id": 39736,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-          "date": "14.03.2027",
-          "team_id": 1,
-          "role": "away"
-        },
-        {
-          "name": "Energa Czarni Słupsk",
-          "game_id": 39731,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
-          "date": "08.03.2027",
-          "team_id": 38,
-          "role": "away"
-        },
-        {
-          "name": "WKS Śląsk Wrocław",
-          "game_id": 39716,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
-          "date": "11.02.2027",
-          "team_id": 5,
-          "role": "home"
-        },
-        {
-          "name": "King Szczecin",
-          "game_id": 39711,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
-          "date": "06.02.2027",
-          "team_id": 31,
-          "role": "away"
-        },
-        {
-          "name": "Enea Łaciate Astoria Bydgoszcz",
-          "game_id": 39704,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
-          "date": "31.01.2027",
-          "team_id": 7,
-          "role": "away"
-        },
-        {
-          "name": "PGE Start Lublin",
-          "game_id": 39693,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
-          "date": "22.01.2027",
-          "team_id": 11,
-          "role": "home"
-        },
-        {
-          "name": "Dziki Warszawa",
-          "game_id": 39686,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-          "date": "16.01.2027",
-          "team_id": 40,
-          "role": "away"
-        },
-        {
-          "name": "AMW Arka Gdynia",
-          "game_id": 39677,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
-          "date": "08.01.2027",
-          "team_id": 9,
-          "role": "away"
-        },
-        {
-          "name": "Dziki Warszawa",
-          "game_id": 39670,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-          "date": "02.01.2027",
-          "team_id": 40,
-          "role": "home"
-        },
-        {
-          "name": "Anwil Włocławek",
-          "game_id": 39653,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-          "date": "26.12.2026",
-          "team_id": 1,
-          "role": "home"
-        }
-      ],
-      "points": 17,
-      "offensive_rating": 112.4,
-      "defensive_rating": 113.7,
-      "wins_percent": 41.7,
-      "small_points_per_100_possessions": 112.4,
-      "avg_small_points_scored": 84.5,
-      "avg_small_points_lost": 85.3,
-      "avg_possessions": 75.2,
-      "avg_opponents_possessions": 75.1,
-      "net_rating": -1.3,
-      "small_points_plus_minus": -10,
-      "small_points_ratio": 0.99,
-      "position": 9
+      "position": 10
     },
     {
       "team": "Górnik Zamek Książ Wałbrzych",
@@ -3428,349 +3799,6 @@
       "net_rating": 6.7,
       "small_points_plus_minus": 51,
       "small_points_ratio": 1.058,
-      "position": 10
-    },
-    {
-      "team": "Legia Warszawa",
-      "abbr": "LEG",
-      "team_id": 37,
-      "games": 11,
-      "wins": 6,
-      "losses": 5,
-      "small_points_scored": 859,
-      "small_points_lost": 890,
-      "wins_home": 5,
-      "wins_away": 1,
-      "losses_home": 2,
-      "losses_away": 3,
-      "losses_walkovers": 0,
-      "possessions": 833,
-      "opponents_possessions": 836,
-      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
-      "live_game": null,
-      "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
-      "streak": "WWWLLLLWWLW",
-      "seconds": 132000.0,
-      "pace": 75.7,
-      "ot_number": 0,
-      "real_position": 11,
-      "games_list": [
-        {
-          "game_id": 39646,
-          "score": "78-72",
-          "win": true,
-          "opponent_abbr": "TOR",
-          "role": "home",
-          "opponent": "Arriva Lotto Twarde Pierniki Toruń",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-          "date": "19.12.2026 15:00"
-        },
-        {
-          "game_id": 39636,
-          "score": "85-82",
-          "win": true,
-          "opponent_abbr": "GLI",
-          "role": "home",
-          "opponent": "Euvic GTK Gliwice",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "date": "10.12.2026 19:00"
-        },
-        {
-          "game_id": 39629,
-          "score": "77-73",
-          "win": true,
-          "opponent_abbr": "BYD",
-          "role": "home",
-          "opponent": "Enea Łaciate Astoria Bydgoszcz",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "date": "04.12.2026 20:15"
-        },
-        {
-          "game_id": 39625,
-          "score": "81-93",
-          "win": false,
-          "opponent_abbr": "DAB",
-          "role": "away",
-          "opponent": "MKS Dąbrowa Górnicza",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "date": "22.11.2026 19:30"
-        },
-        {
-          "game_id": 39617,
-          "score": "78-85",
-          "win": false,
-          "opponent_abbr": "SZC",
-          "role": "home",
-          "opponent": "King Szczecin",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "date": "14.11.2026 17:30"
-        },
-        {
-          "game_id": 39611,
-          "score": "60-67",
-          "win": false,
-          "opponent_abbr": "GDY",
-          "role": "away",
-          "opponent": "AMW Arka Gdynia",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "date": "08.11.2026 12:30"
-        },
-        {
-          "game_id": 39601,
-          "score": "77-92",
-          "win": false,
-          "opponent_abbr": "DZI",
-          "role": "home",
-          "opponent": "Dziki Warszawa",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "date": "31.10.2026 17:30"
-        },
-        {
-          "game_id": 39593,
-          "score": "84-74",
-          "win": true,
-          "opponent_abbr": "OST",
-          "role": "home",
-          "opponent": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "date": "25.10.2026 15:00"
-        },
-        {
-          "game_id": 39581,
-          "score": "73-72",
-          "win": true,
-          "opponent_abbr": "WLO",
-          "role": "home",
-          "opponent": "Anwil Włocławek",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "date": "16.10.2026 20:15"
-        },
-        {
-          "game_id": 39573,
-          "score": "87-104",
-          "win": false,
-          "opponent_abbr": "ZIE",
-          "role": "away",
-          "opponent": "ORLEN Zastal Zielona Góra",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "date": "09.10.2026 18:00"
-        },
-        {
-          "game_id": 39564,
-          "score": "79-76",
-          "win": true,
-          "opponent_abbr": "ECS",
-          "role": "away",
-          "opponent": "Energa Czarni Słupsk",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "date": "02.10.2026 18:00"
-        }
-      ],
-      "next_games_list": [
-        {
-          "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "game_id": 39802,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-          "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
-          "date": "06.05.2027",
-          "team_id": 34,
-          "role": "away"
-        },
-        {
-          "name": "PGE Start Lublin",
-          "game_id": 39793,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
-          "date": "02.05.2027",
-          "team_id": 11,
-          "role": "home"
-        },
-        {
-          "name": "Dziki Warszawa",
-          "game_id": 39786,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-          "date": "25.04.2027",
-          "team_id": 40,
-          "role": "away"
-        },
-        {
-          "name": "Enea Łaciate Astoria Bydgoszcz",
-          "game_id": 39773,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
-          "date": "16.04.2027",
-          "team_id": 7,
-          "role": "away"
-        },
-        {
-          "name": "ORLEN Zastal Zielona Góra",
-          "game_id": 39770,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
-          "date": "11.04.2027",
-          "team_id": 26,
-          "role": "home"
-        },
-        {
-          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "game_id": 39760,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
-          "date": "04.04.2027",
-          "team_id": 6,
-          "role": "away"
-        },
-        {
-          "name": "Energa Trefl Sopot",
-          "game_id": 39755,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
-          "date": "29.03.2027",
-          "team_id": 23,
-          "role": "away"
-        },
-        {
-          "name": "MKS Dąbrowa Górnicza",
-          "game_id": 39744,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
-          "date": "21.03.2027",
-          "team_id": 32,
-          "role": "home"
-        },
-        {
-          "name": "Górnik Zamek Książ Wałbrzych",
-          "game_id": 39737,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
-          "date": "14.03.2027",
-          "team_id": 19,
-          "role": "away"
-        },
-        {
-          "name": "Euvic GTK Gliwice",
-          "game_id": 39726,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
-          "date": "05.03.2027",
-          "team_id": 36,
-          "role": "away"
-        },
-        {
-          "name": "AMW Arka Gdynia",
-          "game_id": 39721,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
-          "date": "14.02.2027",
-          "team_id": 9,
-          "role": "home"
-        },
-        {
-          "name": "Anwil Włocławek",
-          "game_id": 39714,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-          "date": "07.02.2027",
-          "team_id": 1,
-          "role": "away"
-        },
-        {
-          "name": "Energa Czarni Słupsk",
-          "game_id": 39701,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
-          "date": "30.01.2027",
-          "team_id": 38,
-          "role": "home"
-        },
-        {
-          "name": "WKS Śląsk Wrocław",
-          "game_id": 39695,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
-          "date": "23.01.2027",
-          "team_id": 5,
-          "role": "home"
-        },
-        {
-          "name": "King Szczecin",
-          "game_id": 39688,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
-          "date": "17.01.2027",
-          "team_id": 31,
-          "role": "away"
-        },
-        {
-          "name": "Górnik Zamek Książ Wałbrzych",
-          "game_id": 39682,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
-          "date": "10.01.2027",
-          "team_id": 19,
-          "role": "home"
-        },
-        {
-          "name": "PGE Start Lublin",
-          "game_id": 39668,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
-          "date": "01.01.2027",
-          "team_id": 11,
-          "role": "away"
-        },
-        {
-          "name": "Energa Trefl Sopot",
-          "game_id": 39664,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
-          "date": "29.12.2026",
-          "team_id": 23,
-          "role": "home"
-        },
-        {
-          "name": "WKS Śląsk Wrocław",
-          "game_id": 39654,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
-          "date": "26.12.2026",
-          "team_id": 5,
-          "role": "away"
-        }
-      ],
-      "points": 17,
-      "offensive_rating": 103.1,
-      "defensive_rating": 106.5,
-      "wins_percent": 54.5,
-      "small_points_per_100_possessions": 103.1,
-      "avg_small_points_scored": 78.1,
-      "avg_small_points_lost": 80.9,
-      "avg_possessions": 75.7,
-      "avg_opponents_possessions": 76.0,
-      "net_rating": -3.4,
-      "small_points_plus_minus": -31,
-      "small_points_ratio": 0.965,
       "position": 11
     },
     {
@@ -4460,54 +4488,383 @@
       "position": 13
     },
     {
+      "team": "Energa Trefl Sopot",
+      "abbr": "SOP",
+      "team_id": 23,
+      "games": 12,
+      "wins": 3,
+      "losses": 9,
+      "small_points_scored": 1002,
+      "small_points_lost": 1098,
+      "wins_home": 1,
+      "wins_away": 2,
+      "losses_home": 4,
+      "losses_away": 5,
+      "losses_walkovers": 0,
+      "possessions": 919,
+      "opponents_possessions": 927,
+      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
+      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
+      "live_game": null,
+      "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
+      "streak": "WWLWLLLLLLLL",
+      "seconds": 145500.0,
+      "pace": 75.8,
+      "ot_number": 1,
+      "real_position": 14,
+      "games_list": [
+        {
+          "game_id": 39655,
+          "score": "94-88",
+          "win": true,
+          "opponent_abbr": "ECS",
+          "role": "away",
+          "opponent": "Energa Czarni Słupsk",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "date": "26.12.2026 15:00"
+        },
+        {
+          "game_id": 39649,
+          "score": "87-84",
+          "win": true,
+          "opponent_abbr": "WAL",
+          "role": "away",
+          "opponent": "Górnik Zamek Książ Wałbrzych",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "date": "20.12.2026 17:30"
+        },
+        {
+          "game_id": 39640,
+          "score": "91-95",
+          "win": false,
+          "opponent_abbr": "LUB",
+          "role": "home",
+          "opponent": "PGE Start Lublin",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "date": "12.12.2026 19:45"
+        },
+        {
+          "game_id": 39632,
+          "score": "99-87",
+          "win": true,
+          "opponent_abbr": "ZIE",
+          "role": "home",
+          "opponent": "ORLEN Zastal Zielona Góra",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "date": "06.12.2026 17:30"
+        },
+        {
+          "game_id": 39627,
+          "score": "83-87",
+          "win": false,
+          "opponent_abbr": "WRO",
+          "role": "away",
+          "opponent": "WKS Śląsk Wrocław",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+          "date": "22.11.2026 15:00"
+        },
+        {
+          "game_id": 39615,
+          "score": "76-106",
+          "win": false,
+          "opponent_abbr": "TOR",
+          "role": "away",
+          "opponent": "Arriva Lotto Twarde Pierniki Toruń",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
+          "date": "14.11.2026 15:00"
+        },
+        {
+          "game_id": 39610,
+          "score": "77-84",
+          "win": false,
+          "opponent_abbr": "GLI",
+          "role": "away",
+          "opponent": "Euvic GTK Gliwice",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "date": "08.11.2026 15:00"
+        },
+        {
+          "game_id": 39599,
+          "score": "87-90",
+          "win": false,
+          "opponent_abbr": "BYD",
+          "role": "home",
+          "opponent": "Enea Łaciate Astoria Bydgoszcz",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "date": "31.10.2026 12:30"
+        },
+        {
+          "game_id": 39595,
+          "score": "82-88",
+          "win": false,
+          "opponent_abbr": "DAB",
+          "role": "away",
+          "opponent": "MKS Dąbrowa Górnicza",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "date": "25.10.2026 19:30"
+        },
+        {
+          "game_id": 39584,
+          "score": "81-91",
+          "win": false,
+          "opponent_abbr": "SZC",
+          "role": "home",
+          "opponent": "King Szczecin",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "date": "17.10.2026 19:00"
+        },
+        {
+          "game_id": 39576,
+          "score": "82-96",
+          "win": false,
+          "opponent_abbr": "GDY",
+          "role": "away",
+          "opponent": "AMW Arka Gdynia",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "date": "11.10.2026 12:30"
+        },
+        {
+          "game_id": 39565,
+          "score": "63-102",
+          "win": false,
+          "opponent_abbr": "DZI",
+          "role": "home",
+          "opponent": "Dziki Warszawa",
+          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "date": "02.10.2026 20:15"
+        }
+      ],
+      "next_games_list": [
+        {
+          "name": "Energa Czarni Słupsk",
+          "game_id": 39799,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
+          "date": "06.05.2027",
+          "team_id": 38,
+          "role": "home"
+        },
+        {
+          "name": "WKS Śląsk Wrocław",
+          "game_id": 39792,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
+          "date": "01.05.2027",
+          "team_id": 5,
+          "role": "home"
+        },
+        {
+          "name": "King Szczecin",
+          "game_id": 39782,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
+          "date": "24.04.2027",
+          "team_id": 31,
+          "role": "away"
+        },
+        {
+          "name": "Arriva Lotto Twarde Pierniki Toruń",
+          "game_id": 39774,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
+          "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
+          "date": "17.04.2027",
+          "team_id": 34,
+          "role": "home"
+        },
+        {
+          "name": "PGE Start Lublin",
+          "game_id": 39771,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
+          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
+          "date": "12.04.2027",
+          "team_id": 11,
+          "role": "away"
+        },
+        {
+          "name": "Dziki Warszawa",
+          "game_id": 39757,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
+          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
+          "date": "03.04.2027",
+          "team_id": 40,
+          "role": "away"
+        },
+        {
+          "name": "Legia Warszawa",
+          "game_id": 39755,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+          "date": "29.03.2027",
+          "team_id": 37,
+          "role": "home"
+        },
+        {
+          "name": "ORLEN Zastal Zielona Góra",
+          "game_id": 39747,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
+          "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
+          "date": "22.03.2027",
+          "team_id": 26,
+          "role": "away"
+        },
+        {
+          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "game_id": 39732,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
+          "date": "11.03.2027",
+          "team_id": 6,
+          "role": "away"
+        },
+        {
+          "name": "Enea Łaciate Astoria Bydgoszcz",
+          "game_id": 39724,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
+          "date": "05.03.2027",
+          "team_id": 7,
+          "role": "away"
+        },
+        {
+          "name": "MKS Dąbrowa Górnicza",
+          "game_id": 39719,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
+          "date": "13.02.2027",
+          "team_id": 32,
+          "role": "home"
+        },
+        {
+          "name": "Górnik Zamek Książ Wałbrzych",
+          "game_id": 39708,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
+          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
+          "date": "06.02.2027",
+          "team_id": 19,
+          "role": "home"
+        },
+        {
+          "name": "Euvic GTK Gliwice",
+          "game_id": 39703,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+          "date": "30.01.2027",
+          "team_id": 36,
+          "role": "home"
+        },
+        {
+          "name": "AMW Arka Gdynia",
+          "game_id": 39698,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
+          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
+          "date": "24.01.2027",
+          "team_id": 9,
+          "role": "home"
+        },
+        {
+          "name": "Anwil Włocławek",
+          "game_id": 39687,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
+          "date": "16.01.2027",
+          "team_id": 1,
+          "role": "away"
+        },
+        {
+          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
+          "game_id": 39678,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
+          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
+          "date": "09.01.2027",
+          "team_id": 6,
+          "role": "home"
+        },
+        {
+          "name": "Anwil Włocławek",
+          "game_id": 39675,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
+          "date": "03.01.2027",
+          "team_id": 1,
+          "role": "home"
+        },
+        {
+          "name": "Legia Warszawa",
+          "game_id": 39664,
+          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
+          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+          "date": "29.12.2026",
+          "team_id": 37,
+          "role": "away"
+        }
+      ],
+      "points": 15,
+      "offensive_rating": 109.0,
+      "defensive_rating": 118.4,
+      "wins_percent": 25.0,
+      "small_points_per_100_possessions": 109.0,
+      "avg_small_points_scored": 83.5,
+      "avg_small_points_lost": 91.5,
+      "avg_possessions": 76.6,
+      "avg_opponents_possessions": 77.2,
+      "net_rating": -9.4,
+      "small_points_plus_minus": -96,
+      "small_points_ratio": 0.913,
+      "position": 14
+    },
+    {
       "team": "Energa Czarni Słupsk",
       "abbr": "ECS",
       "team_id": 38,
       "games": 13,
-      "wins": 2,
-      "losses": 11,
-      "small_points_scored": 974,
-      "small_points_lost": 1107,
-      "wins_home": 2,
+      "wins": 1,
+      "losses": 12,
+      "small_points_scored": 1022,
+      "small_points_lost": 1162,
+      "wins_home": 1,
       "wins_away": 0,
-      "losses_home": 5,
+      "losses_home": 6,
       "losses_away": 6,
       "losses_walkovers": 0,
-      "possessions": 937,
-      "opponents_possessions": 934,
+      "possessions": 983,
+      "opponents_possessions": 981,
       "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
       "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
-      "live_game": {
-        "game_id": 39655,
-        "score": "40-39",
-        "win": true,
-        "opponent_abbr": "SOP",
-        "role": "home",
-        "opponent": "Energa Trefl Sopot",
-        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-        "date": "26.12.2026 15:00",
-        "draw": false,
-        "fiba_game_id": "2970401",
-        "win_prob": 50.0,
-        "info": "Q2 03:27"
-      },
+      "live_game": null,
       "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
-      "streak": "WLLLWLLLLLLLL",
-      "seconds": 148965.0,
-      "pace": 75.5,
+      "streak": "LLLLWLLLLLLLL",
+      "seconds": 156000.0,
+      "pace": 75.6,
       "ot_number": 0,
       "real_position": 15,
       "games_list": [
         {
           "game_id": 39655,
-          "score": "40-39",
-          "win": true,
+          "score": "88-94",
+          "win": false,
           "opponent_abbr": "SOP",
           "role": "home",
           "opponent": "Energa Trefl Sopot",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-          "date": "26.12.2026 15:00",
-          "draw": false
+          "date": "26.12.2026 15:00"
         },
         {
           "game_id": 39661,
@@ -4802,19 +5159,19 @@
           "role": "away"
         }
       ],
-      "points": 15,
-      "offensive_rating": 103.9,
+      "points": 14,
+      "offensive_rating": 104.0,
       "defensive_rating": 118.5,
-      "wins_percent": 15.4,
-      "small_points_per_100_possessions": 103.9,
-      "avg_small_points_scored": 74.9,
-      "avg_small_points_lost": 85.2,
-      "avg_possessions": 72.1,
-      "avg_opponents_possessions": 71.8,
-      "net_rating": -14.6,
-      "small_points_plus_minus": -133,
+      "wins_percent": 7.7,
+      "small_points_per_100_possessions": 104.0,
+      "avg_small_points_scored": 78.6,
+      "avg_small_points_lost": 89.4,
+      "avg_possessions": 75.6,
+      "avg_opponents_possessions": 75.5,
+      "net_rating": -14.5,
+      "small_points_plus_minus": -140,
       "small_points_ratio": 0.88,
-      "position": 14
+      "position": 15
     },
     {
       "team": "Euvic GTK Gliwice",
@@ -4840,7 +5197,7 @@
       "seconds": 132000.0,
       "pace": 75.3,
       "ot_number": 0,
-      "real_position": 14,
+      "real_position": 16,
       "games_list": [
         {
           "game_id": 39651,
@@ -5157,410 +5514,11 @@
       "net_rating": -4.5,
       "small_points_plus_minus": -33,
       "small_points_ratio": 0.963,
-      "position": 15
-    },
-    {
-      "team": "Energa Trefl Sopot",
-      "abbr": "SOP",
-      "team_id": 23,
-      "games": 12,
-      "wins": 2,
-      "losses": 10,
-      "small_points_scored": 947,
-      "small_points_lost": 1050,
-      "wins_home": 1,
-      "wins_away": 1,
-      "losses_home": 4,
-      "losses_away": 6,
-      "losses_walkovers": 0,
-      "possessions": 872,
-      "opponents_possessions": 881,
-      "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-      "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
-      "live_game": {
-        "game_id": 39655,
-        "score": "39-40",
-        "win": false,
-        "opponent_abbr": "ECS",
-        "role": "away",
-        "opponent": "Energa Czarni Słupsk",
-        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-        "date": "26.12.2026 15:00",
-        "draw": false,
-        "fiba_game_id": "2970401",
-        "win_prob": 50.0,
-        "info": "Q2 03:27"
-      },
-      "logo_without_background_path": "teams-logos/t112_l1_s2027.png?v=15",
-      "streak": "LWLWLLLLLLLL",
-      "seconds": 138465.0,
-      "pace": 75.6,
-      "ot_number": 1,
-      "real_position": 16,
-      "games_list": [
-        {
-          "game_id": 39655,
-          "score": "39-40",
-          "win": false,
-          "opponent_abbr": "ECS",
-          "role": "away",
-          "opponent": "Energa Czarni Słupsk",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "date": "26.12.2026 15:00",
-          "draw": false
-        },
-        {
-          "game_id": 39649,
-          "score": "87-84",
-          "win": true,
-          "opponent_abbr": "WAL",
-          "role": "away",
-          "opponent": "Górnik Zamek Książ Wałbrzych",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "date": "20.12.2026 17:30"
-        },
-        {
-          "game_id": 39640,
-          "score": "91-95",
-          "win": false,
-          "opponent_abbr": "LUB",
-          "role": "home",
-          "opponent": "PGE Start Lublin",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "date": "12.12.2026 19:45"
-        },
-        {
-          "game_id": 39632,
-          "score": "99-87",
-          "win": true,
-          "opponent_abbr": "ZIE",
-          "role": "home",
-          "opponent": "ORLEN Zastal Zielona Góra",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "date": "06.12.2026 17:30"
-        },
-        {
-          "game_id": 39627,
-          "score": "83-87",
-          "win": false,
-          "opponent_abbr": "WRO",
-          "role": "away",
-          "opponent": "WKS Śląsk Wrocław",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-          "date": "22.11.2026 15:00"
-        },
-        {
-          "game_id": 39615,
-          "score": "76-106",
-          "win": false,
-          "opponent_abbr": "TOR",
-          "role": "away",
-          "opponent": "Arriva Lotto Twarde Pierniki Toruń",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-          "date": "14.11.2026 15:00"
-        },
-        {
-          "game_id": 39610,
-          "score": "77-84",
-          "win": false,
-          "opponent_abbr": "GLI",
-          "role": "away",
-          "opponent": "Euvic GTK Gliwice",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "date": "08.11.2026 15:00"
-        },
-        {
-          "game_id": 39599,
-          "score": "87-90",
-          "win": false,
-          "opponent_abbr": "BYD",
-          "role": "home",
-          "opponent": "Enea Łaciate Astoria Bydgoszcz",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "date": "31.10.2026 12:30"
-        },
-        {
-          "game_id": 39595,
-          "score": "82-88",
-          "win": false,
-          "opponent_abbr": "DAB",
-          "role": "away",
-          "opponent": "MKS Dąbrowa Górnicza",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "date": "25.10.2026 19:30"
-        },
-        {
-          "game_id": 39584,
-          "score": "81-91",
-          "win": false,
-          "opponent_abbr": "SZC",
-          "role": "home",
-          "opponent": "King Szczecin",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "date": "17.10.2026 19:00"
-        },
-        {
-          "game_id": 39576,
-          "score": "82-96",
-          "win": false,
-          "opponent_abbr": "GDY",
-          "role": "away",
-          "opponent": "AMW Arka Gdynia",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "date": "11.10.2026 12:30"
-        },
-        {
-          "game_id": 39565,
-          "score": "63-102",
-          "win": false,
-          "opponent_abbr": "DZI",
-          "role": "home",
-          "opponent": "Dziki Warszawa",
-          "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "date": "02.10.2026 20:15"
-        }
-      ],
-      "next_games_list": [
-        {
-          "name": "Energa Czarni Słupsk",
-          "game_id": 39799,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
-          "logo_without_background_path": "teams-logos/t3008_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
-          "date": "06.05.2027",
-          "team_id": 38,
-          "role": "home"
-        },
-        {
-          "name": "WKS Śląsk Wrocław",
-          "game_id": 39792,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-          "logo_without_background_path": "teams-logos/t768_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
-          "date": "01.05.2027",
-          "team_id": 5,
-          "role": "home"
-        },
-        {
-          "name": "King Szczecin",
-          "game_id": 39782,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
-          "logo_without_background_path": "teams-logos/t546_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
-          "date": "24.04.2027",
-          "team_id": 31,
-          "role": "away"
-        },
-        {
-          "name": "Arriva Lotto Twarde Pierniki Toruń",
-          "game_id": 39774,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-          "logo_without_background_path": "teams-logos/t101_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
-          "date": "17.04.2027",
-          "team_id": 34,
-          "role": "home"
-        },
-        {
-          "name": "PGE Start Lublin",
-          "game_id": 39771,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-          "logo_without_background_path": "teams-logos/t810_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
-          "date": "12.04.2027",
-          "team_id": 11,
-          "role": "away"
-        },
-        {
-          "name": "Dziki Warszawa",
-          "game_id": 39757,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-          "date": "03.04.2027",
-          "team_id": 40,
-          "role": "away"
-        },
-        {
-          "name": "Legia Warszawa",
-          "game_id": 39755,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
-          "date": "29.03.2027",
-          "team_id": 37,
-          "role": "home"
-        },
-        {
-          "name": "ORLEN Zastal Zielona Góra",
-          "game_id": 39747,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-          "logo_without_background_path": "teams-logos/t769_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
-          "date": "22.03.2027",
-          "team_id": 26,
-          "role": "away"
-        },
-        {
-          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "game_id": 39732,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
-          "date": "11.03.2027",
-          "team_id": 6,
-          "role": "away"
-        },
-        {
-          "name": "Enea Łaciate Astoria Bydgoszcz",
-          "game_id": 39724,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
-          "date": "05.03.2027",
-          "team_id": 7,
-          "role": "away"
-        },
-        {
-          "name": "MKS Dąbrowa Górnicza",
-          "game_id": 39719,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
-          "logo_without_background_path": "teams-logos/t71_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
-          "date": "13.02.2027",
-          "team_id": 32,
-          "role": "home"
-        },
-        {
-          "name": "Górnik Zamek Książ Wałbrzych",
-          "game_id": 39708,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-          "logo_without_background_path": "teams-logos/t69_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
-          "date": "06.02.2027",
-          "team_id": 19,
-          "role": "home"
-        },
-        {
-          "name": "Euvic GTK Gliwice",
-          "game_id": 39703,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-          "logo_without_background_path": "teams-logos/t42_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
-          "date": "30.01.2027",
-          "team_id": 36,
-          "role": "home"
-        },
-        {
-          "name": "AMW Arka Gdynia",
-          "game_id": 39698,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/121.png",
-          "logo_without_background_path": "teams-logos/t121_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t121_l1_s2027.png?v=15",
-          "date": "24.01.2027",
-          "team_id": 9,
-          "role": "home"
-        },
-        {
-          "name": "Anwil Włocławek",
-          "game_id": 39687,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-          "date": "16.01.2027",
-          "team_id": 1,
-          "role": "away"
-        },
-        {
-          "name": "Tasomix Rosiek Stal Ostrów Wielkopolski",
-          "game_id": 39678,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11309.png",
-          "logo_without_background_path": "teams-logos/t93_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t93_l1_s2027.png?v=15",
-          "date": "09.01.2027",
-          "team_id": 6,
-          "role": "home"
-        },
-        {
-          "name": "Anwil Włocławek",
-          "game_id": 39675,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-          "logo_without_background_path": "teams-logos/t33_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-          "date": "03.01.2027",
-          "team_id": 1,
-          "role": "home"
-        },
-        {
-          "name": "Legia Warszawa",
-          "game_id": 39664,
-          "logo": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-          "logo_without_background_path": "teams-logos/t11_l1_s2027.png?v=15",
-          "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
-          "date": "29.12.2026",
-          "team_id": 37,
-          "role": "away"
-        }
-      ],
-      "points": 14,
-      "offensive_rating": 108.6,
-      "defensive_rating": 119.2,
-      "wins_percent": 16.7,
-      "small_points_per_100_possessions": 108.6,
-      "avg_small_points_scored": 78.9,
-      "avg_small_points_lost": 87.5,
-      "avg_possessions": 72.7,
-      "avg_opponents_possessions": 73.4,
-      "net_rating": -10.6,
-      "small_points_plus_minus": -103,
-      "small_points_ratio": 0.902,
       "position": 16
     }
   ],
   "tied_info": {
     "2": [
-      {
-        "step": "small_points_plus_minus",
-        "teams": [
-          {
-            "team": "MKS Dąbrowa Górnicza",
-            "abbr": "DAB",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
-            "points": 0,
-            "games": 0,
-            "wins": 0,
-            "losses": 0,
-            "small_points_scored": 0,
-            "small_points_lost": 0,
-            "small_points_plus_minus": 0,
-            "total_small_points_scored": 1036,
-            "total_small_points_plus_minus": 76,
-            "total_wins": 9,
-            "total_losses": 2,
-            "games_list": []
-          },
-          {
-            "team": "King Szczecin",
-            "abbr": "SZC",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
-            "points": 0,
-            "games": 0,
-            "wins": 0,
-            "losses": 0,
-            "small_points_scored": 0,
-            "small_points_lost": 0,
-            "small_points_plus_minus": 0,
-            "total_small_points_scored": 1047,
-            "total_small_points_plus_minus": 36,
-            "total_wins": 8,
-            "total_losses": 4,
-            "games_list": []
-          }
-        ],
-        "on_position": 2
-      }
-    ],
-    "4": [
       {
         "step": "small_table_points",
         "teams": [
@@ -5568,38 +5526,18 @@
             "team": "Anwil Włocławek",
             "abbr": "WLO",
             "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-            "points": 4,
+            "points": 6,
             "games": 3,
-            "wins": 1,
-            "losses": 2,
-            "small_points_scored": 247,
-            "small_points_lost": 231,
-            "small_points_plus_minus": 16,
-            "total_small_points_scored": 997,
-            "total_small_points_plus_minus": 46,
+            "wins": 3,
+            "losses": 0,
+            "small_points_scored": 299,
+            "small_points_lost": 220,
+            "small_points_plus_minus": 79,
+            "total_small_points_scored": 1069,
+            "total_small_points_plus_minus": 33,
             "total_wins": 7,
-            "total_losses": 5,
+            "total_losses": 6,
             "games_list": [
-              {
-                "game_id": 39609,
-                "score": "75-96",
-                "win": false,
-                "opponent_abbr": "DZI",
-                "role": "away",
-                "opponent": "Dziki Warszawa",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-                "date": "07.11.2026 17:30"
-              },
-              {
-                "game_id": 39590,
-                "score": "77-78",
-                "win": false,
-                "opponent_abbr": "ZIE",
-                "role": "away",
-                "opponent": "ORLEN Zastal Zielona Góra",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-                "date": "24.10.2026 17:30"
-              },
               {
                 "game_id": 39660,
                 "score": "95-57",
@@ -5609,92 +5547,26 @@
                 "opponent": "WKS Śląsk Wrocław",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
                 "date": "03.12.2026 20:00"
-              }
-            ]
-          },
-          {
-            "team": "Dziki Warszawa",
-            "abbr": "DZI",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-            "points": 4,
-            "games": 2,
-            "wins": 2,
-            "losses": 0,
-            "small_points_scored": 192,
-            "small_points_lost": 158,
-            "small_points_plus_minus": 34,
-            "total_small_points_scored": 1005,
-            "total_small_points_plus_minus": 110,
-            "total_wins": 8,
-            "total_losses": 3,
-            "games_list": [
-              {
-                "game_id": 39609,
-                "score": "96-75",
-                "win": true,
-                "opponent_abbr": "WLO",
-                "role": "home",
-                "opponent": "Anwil Włocławek",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-                "date": "07.11.2026 17:30"
               },
               {
-                "game_id": 39623,
-                "score": "96-83",
+                "game_id": 39635,
+                "score": "107-83",
                 "win": true,
-                "opponent_abbr": "ZIE",
+                "opponent_abbr": "DAB",
+                "role": "home",
+                "opponent": "MKS Dąbrowa Górnicza",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+                "date": "07.12.2026 20:15"
+              },
+              {
+                "game_id": 39622,
+                "score": "97-80",
+                "win": true,
+                "opponent_abbr": "SZC",
                 "role": "away",
-                "opponent": "ORLEN Zastal Zielona Góra",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-                "date": "22.11.2026 12:30"
-              }
-            ]
-          },
-          {
-            "team": "ORLEN Zastal Zielona Góra",
-            "abbr": "ZIE",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
-            "points": 4,
-            "games": 3,
-            "wins": 1,
-            "losses": 2,
-            "small_points_scored": 246,
-            "small_points_lost": 264,
-            "small_points_plus_minus": -18,
-            "total_small_points_scored": 1062,
-            "total_small_points_plus_minus": 30,
-            "total_wins": 7,
-            "total_losses": 5,
-            "games_list": [
-              {
-                "game_id": 39590,
-                "score": "78-77",
-                "win": true,
-                "opponent_abbr": "WLO",
-                "role": "home",
-                "opponent": "Anwil Włocławek",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-                "date": "24.10.2026 17:30"
-              },
-              {
-                "game_id": 39623,
-                "score": "83-96",
-                "win": false,
-                "opponent_abbr": "DZI",
-                "role": "home",
-                "opponent": "Dziki Warszawa",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-                "date": "22.11.2026 12:30"
-              },
-              {
-                "game_id": 39614,
-                "score": "85-91",
-                "win": false,
-                "opponent_abbr": "WRO",
-                "role": "away",
-                "opponent": "WKS Śląsk Wrocław",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
-                "date": "14.11.2026 19:30"
+                "opponent": "King Szczecin",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+                "date": "21.11.2026 17:30"
               }
             ]
           },
@@ -5702,13 +5574,13 @@
             "team": "WKS Śląsk Wrocław",
             "abbr": "WRO",
             "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t768_l1_s2027.png?v=15",
-            "points": 3,
-            "games": 2,
+            "points": 4,
+            "games": 3,
             "wins": 1,
-            "losses": 1,
-            "small_points_scored": 148,
-            "small_points_lost": 180,
-            "small_points_plus_minus": -32,
+            "losses": 2,
+            "small_points_scored": 219,
+            "small_points_lost": 261,
+            "small_points_plus_minus": -42,
             "total_small_points_scored": 1014,
             "total_small_points_plus_minus": 5,
             "total_wins": 7,
@@ -5725,34 +5597,150 @@
                 "date": "03.12.2026 20:00"
               },
               {
-                "game_id": 39614,
-                "score": "91-85",
+                "game_id": 39586,
+                "score": "80-97",
+                "win": false,
+                "opponent_abbr": "DAB",
+                "role": "away",
+                "opponent": "MKS Dąbrowa Górnicza",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/1490.png",
+                "date": "18.10.2026 17:30"
+              },
+              {
+                "game_id": 39575,
+                "score": "82-69",
+                "win": true,
+                "opponent_abbr": "SZC",
+                "role": "away",
+                "opponent": "King Szczecin",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/943.png",
+                "date": "10.10.2026 17:30"
+              }
+            ]
+          },
+          {
+            "team": "MKS Dąbrowa Górnicza",
+            "abbr": "DAB",
+            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t71_l1_s2027.png?v=15",
+            "points": 3,
+            "games": 2,
+            "wins": 1,
+            "losses": 1,
+            "small_points_scored": 180,
+            "small_points_lost": 187,
+            "small_points_plus_minus": -7,
+            "total_small_points_scored": 1036,
+            "total_small_points_plus_minus": 76,
+            "total_wins": 9,
+            "total_losses": 2,
+            "games_list": [
+              {
+                "game_id": 39635,
+                "score": "83-107",
+                "win": false,
+                "opponent_abbr": "WLO",
+                "role": "away",
+                "opponent": "Anwil Włocławek",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+                "date": "07.12.2026 20:15"
+              },
+              {
+                "game_id": 39586,
+                "score": "97-80",
+                "win": true,
+                "opponent_abbr": "WRO",
+                "role": "home",
+                "opponent": "WKS Śląsk Wrocław",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+                "date": "18.10.2026 17:30"
+              }
+            ]
+          },
+          {
+            "team": "King Szczecin",
+            "abbr": "SZC",
+            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t546_l1_s2027.png?v=15",
+            "points": 2,
+            "games": 2,
+            "wins": 0,
+            "losses": 2,
+            "small_points_scored": 149,
+            "small_points_lost": 179,
+            "small_points_plus_minus": -30,
+            "total_small_points_scored": 1047,
+            "total_small_points_plus_minus": 36,
+            "total_wins": 8,
+            "total_losses": 4,
+            "games_list": [
+              {
+                "game_id": 39622,
+                "score": "80-97",
+                "win": false,
+                "opponent_abbr": "WLO",
+                "role": "home",
+                "opponent": "Anwil Włocławek",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
+                "date": "21.11.2026 17:30"
+              },
+              {
+                "game_id": 39575,
+                "score": "69-82",
+                "win": false,
+                "opponent_abbr": "WRO",
+                "role": "home",
+                "opponent": "WKS Śląsk Wrocław",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/110.png",
+                "date": "10.10.2026 17:30"
+              }
+            ]
+          }
+        ],
+        "on_position": 2
+      }
+    ],
+    "6": [
+      {
+        "step": "small_table_plus_minus",
+        "teams": [
+          {
+            "team": "Arriva Lotto Twarde Pierniki Toruń",
+            "abbr": "TOR",
+            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
+            "points": 2,
+            "games": 1,
+            "wins": 1,
+            "losses": 0,
+            "small_points_scored": 87,
+            "small_points_lost": 71,
+            "small_points_plus_minus": 16,
+            "total_small_points_scored": 1099,
+            "total_small_points_plus_minus": 3,
+            "total_wins": 6,
+            "total_losses": 7,
+            "games_list": [
+              {
+                "game_id": 39598,
+                "score": "87-71",
                 "win": true,
                 "opponent_abbr": "ZIE",
                 "role": "home",
                 "opponent": "ORLEN Zastal Zielona Góra",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-                "date": "14.11.2026 19:30"
+                "date": "31.10.2026 20:00"
               }
             ]
-          }
-        ],
-        "on_position": 4
-      },
-      {
-        "step": "small_table_points",
-        "teams": [
+          },
           {
             "team": "Dziki Warszawa",
             "abbr": "DZI",
             "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-            "points": 4,
-            "games": 2,
-            "wins": 2,
+            "points": 2,
+            "games": 1,
+            "wins": 1,
             "losses": 0,
-            "small_points_scored": 192,
-            "small_points_lost": 158,
-            "small_points_plus_minus": 34,
+            "small_points_scored": 96,
+            "small_points_lost": 83,
+            "small_points_plus_minus": 13,
             "total_small_points_scored": 1005,
             "total_small_points_plus_minus": 110,
             "total_wins": 8,
@@ -5767,16 +5755,6 @@
                 "opponent": "ORLEN Zastal Zielona Góra",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
                 "date": "22.11.2026 12:30"
-              },
-              {
-                "game_id": 39609,
-                "score": "96-75",
-                "win": true,
-                "opponent_abbr": "WLO",
-                "role": "home",
-                "opponent": "Anwil Włocławek",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-                "date": "07.11.2026 17:30"
               }
             ]
           },
@@ -5784,18 +5762,28 @@
             "team": "ORLEN Zastal Zielona Góra",
             "abbr": "ZIE",
             "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t769_l1_s2027.png?v=15",
-            "points": 3,
+            "points": 2,
             "games": 2,
-            "wins": 1,
-            "losses": 1,
-            "small_points_scored": 161,
-            "small_points_lost": 173,
-            "small_points_plus_minus": -12,
+            "wins": 0,
+            "losses": 2,
+            "small_points_scored": 154,
+            "small_points_lost": 183,
+            "small_points_plus_minus": -29,
             "total_small_points_scored": 1062,
             "total_small_points_plus_minus": 30,
             "total_wins": 7,
             "total_losses": 5,
             "games_list": [
+              {
+                "game_id": 39598,
+                "score": "71-87",
+                "win": false,
+                "opponent_abbr": "TOR",
+                "role": "away",
+                "opponent": "Arriva Lotto Twarde Pierniki Toruń",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
+                "date": "31.10.2026 20:00"
+              },
               {
                 "game_id": 39623,
                 "score": "83-96",
@@ -5805,141 +5793,17 @@
                 "opponent": "Dziki Warszawa",
                 "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
                 "date": "22.11.2026 12:30"
-              },
-              {
-                "game_id": 39590,
-                "score": "78-77",
-                "win": true,
-                "opponent_abbr": "WLO",
-                "role": "home",
-                "opponent": "Anwil Włocławek",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s22/350-350/33.png",
-                "date": "24.10.2026 17:30"
-              }
-            ]
-          },
-          {
-            "team": "Anwil Włocławek",
-            "abbr": "WLO",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t33_l1_s2027.png?v=15",
-            "points": 2,
-            "games": 2,
-            "wins": 0,
-            "losses": 2,
-            "small_points_scored": 152,
-            "small_points_lost": 174,
-            "small_points_plus_minus": -22,
-            "total_small_points_scored": 997,
-            "total_small_points_plus_minus": 46,
-            "total_wins": 7,
-            "total_losses": 5,
-            "games_list": [
-              {
-                "game_id": 39609,
-                "score": "75-96",
-                "win": false,
-                "opponent_abbr": "DZI",
-                "role": "away",
-                "opponent": "Dziki Warszawa",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-                "date": "07.11.2026 17:30"
-              },
-              {
-                "game_id": 39590,
-                "score": "77-78",
-                "win": false,
-                "opponent_abbr": "ZIE",
-                "role": "away",
-                "opponent": "ORLEN Zastal Zielona Góra",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s23/350-350/769.png",
-                "date": "24.10.2026 17:30"
               }
             ]
           }
         ],
-        "on_position": 4
+        "on_position": 6
       }
     ],
     "9": [
       {
         "step": "small_table_points",
         "teams": [
-          {
-            "team": "Arriva Lotto Twarde Pierniki Toruń",
-            "abbr": "TOR",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t101_l1_s2027.png?v=15",
-            "points": 4,
-            "games": 3,
-            "wins": 1,
-            "losses": 2,
-            "small_points_scored": 245,
-            "small_points_lost": 274,
-            "small_points_plus_minus": -29,
-            "total_small_points_scored": 1014,
-            "total_small_points_plus_minus": -10,
-            "total_wins": 5,
-            "total_losses": 7,
-            "games_list": [
-              {
-                "game_id": 39628,
-                "score": "72-102",
-                "win": false,
-                "opponent_abbr": "WAL",
-                "role": "away",
-                "opponent": "Górnik Zamek Książ Wałbrzych",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s27/350-350/11296.png",
-                "date": "04.12.2026 18:00"
-              },
-              {
-                "game_id": 39646,
-                "score": "72-78",
-                "win": false,
-                "opponent_abbr": "LEG",
-                "role": "away",
-                "opponent": "Legia Warszawa",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
-                "date": "19.12.2026 15:00"
-              },
-              {
-                "game_id": 39626,
-                "score": "101-94",
-                "win": true,
-                "opponent_abbr": "LUB",
-                "role": "away",
-                "opponent": "PGE Start Lublin",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/22.png",
-                "date": "21.11.2026 12:30"
-              }
-            ]
-          },
-          {
-            "team": "Górnik Zamek Książ Wałbrzych",
-            "abbr": "WAL",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t69_l1_s2027.png?v=15",
-            "points": 2,
-            "games": 1,
-            "wins": 1,
-            "losses": 0,
-            "small_points_scored": 102,
-            "small_points_lost": 72,
-            "small_points_plus_minus": 30,
-            "total_small_points_scored": 926,
-            "total_small_points_plus_minus": 51,
-            "total_wins": 6,
-            "total_losses": 5,
-            "games_list": [
-              {
-                "game_id": 39628,
-                "score": "102-72",
-                "win": true,
-                "opponent_abbr": "TOR",
-                "role": "home",
-                "opponent": "Arriva Lotto Twarde Pierniki Toruń",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-                "date": "04.12.2026 18:00"
-              }
-            ]
-          },
           {
             "team": "Legia Warszawa",
             "abbr": "LEG",
@@ -5948,57 +5812,59 @@
             "games": 1,
             "wins": 1,
             "losses": 0,
-            "small_points_scored": 78,
-            "small_points_lost": 72,
-            "small_points_plus_minus": 6,
+            "small_points_scored": 77,
+            "small_points_lost": 73,
+            "small_points_plus_minus": 4,
             "total_small_points_scored": 859,
             "total_small_points_plus_minus": -31,
             "total_wins": 6,
             "total_losses": 5,
             "games_list": [
               {
-                "game_id": 39646,
-                "score": "78-72",
+                "game_id": 39629,
+                "score": "77-73",
                 "win": true,
-                "opponent_abbr": "TOR",
+                "opponent_abbr": "BYD",
                 "role": "home",
-                "opponent": "Arriva Lotto Twarde Pierniki Toruń",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-                "date": "19.12.2026 15:00"
+                "opponent": "Enea Łaciate Astoria Bydgoszcz",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
+                "date": "04.12.2026 20:15"
               }
             ]
           },
           {
-            "team": "PGE Start Lublin",
-            "abbr": "LUB",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
+            "team": "Enea Łaciate Astoria Bydgoszcz",
+            "abbr": "BYD",
+            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
             "points": 1,
             "games": 1,
             "wins": 0,
             "losses": 1,
-            "small_points_scored": 94,
-            "small_points_lost": 101,
-            "small_points_plus_minus": -7,
-            "total_small_points_scored": 991,
-            "total_small_points_plus_minus": -40,
-            "total_wins": 5,
-            "total_losses": 7,
+            "small_points_scored": 73,
+            "small_points_lost": 77,
+            "small_points_plus_minus": -4,
+            "total_small_points_scored": 1018,
+            "total_small_points_plus_minus": 13,
+            "total_wins": 6,
+            "total_losses": 6,
             "games_list": [
               {
-                "game_id": 39626,
-                "score": "94-101",
+                "game_id": 39629,
+                "score": "73-77",
                 "win": false,
-                "opponent_abbr": "TOR",
-                "role": "home",
-                "opponent": "Arriva Lotto Twarde Pierniki Toruń",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/101.png",
-                "date": "21.11.2026 12:30"
+                "opponent_abbr": "LEG",
+                "role": "away",
+                "opponent": "Legia Warszawa",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s29/350-350/11.png",
+                "date": "04.12.2026 20:15"
               }
             ]
           }
         ],
         "on_position": 9
-      },
+      }
+    ],
+    "11": [
       {
         "step": "small_points_plus_minus",
         "teams": [
@@ -6020,9 +5886,9 @@
             "games_list": []
           },
           {
-            "team": "Legia Warszawa",
-            "abbr": "LEG",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t11_l1_s2027.png?v=15",
+            "team": "PGE Start Lublin",
+            "abbr": "LUB",
+            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t810_l1_s2027.png?v=15",
             "points": 0,
             "games": 0,
             "wins": 0,
@@ -6030,14 +5896,14 @@
             "small_points_scored": 0,
             "small_points_lost": 0,
             "small_points_plus_minus": 0,
-            "total_small_points_scored": 859,
-            "total_small_points_plus_minus": -31,
-            "total_wins": 6,
-            "total_losses": 5,
+            "total_small_points_scored": 991,
+            "total_small_points_plus_minus": -40,
+            "total_wins": 5,
+            "total_losses": 7,
             "games_list": []
           }
         ],
-        "on_position": 10
+        "on_position": 11
       }
     ],
     "15": [
@@ -6045,58 +5911,58 @@
         "step": "small_table_points",
         "teams": [
           {
-            "team": "Euvic GTK Gliwice",
-            "abbr": "GLI",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+            "team": "Energa Czarni Słupsk",
+            "abbr": "ECS",
+            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t3008_l1_s2027.png?v=15",
             "points": 2,
             "games": 1,
             "wins": 1,
             "losses": 0,
-            "small_points_scored": 84,
-            "small_points_lost": 77,
-            "small_points_plus_minus": 7,
+            "small_points_scored": 78,
+            "small_points_lost": 74,
+            "small_points_plus_minus": 4,
+            "total_small_points_scored": 1022,
+            "total_small_points_plus_minus": -140,
+            "total_wins": 1,
+            "total_losses": 12,
+            "games_list": [
+              {
+                "game_id": 39634,
+                "score": "78-74",
+                "win": true,
+                "opponent_abbr": "GLI",
+                "role": "home",
+                "opponent": "Euvic GTK Gliwice",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
+                "date": "07.12.2026 18:00"
+              }
+            ]
+          },
+          {
+            "team": "Euvic GTK Gliwice",
+            "abbr": "GLI",
+            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t42_l1_s2027.png?v=15",
+            "points": 1,
+            "games": 1,
+            "wins": 0,
+            "losses": 1,
+            "small_points_scored": 74,
+            "small_points_lost": 78,
+            "small_points_plus_minus": -4,
             "total_small_points_scored": 856,
             "total_small_points_plus_minus": -33,
             "total_wins": 3,
             "total_losses": 8,
             "games_list": [
               {
-                "game_id": 39610,
-                "score": "84-77",
-                "win": true,
-                "opponent_abbr": "SOP",
-                "role": "home",
-                "opponent": "Energa Trefl Sopot",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/112.png",
-                "date": "08.11.2026 15:00"
-              }
-            ]
-          },
-          {
-            "team": "Energa Trefl Sopot",
-            "abbr": "SOP",
-            "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t112_l1_s2027.png?v=15",
-            "points": 1,
-            "games": 1,
-            "wins": 0,
-            "losses": 1,
-            "small_points_scored": 77,
-            "small_points_lost": 84,
-            "small_points_plus_minus": -7,
-            "total_small_points_scored": 947,
-            "total_small_points_plus_minus": -103,
-            "total_wins": 2,
-            "total_losses": 10,
-            "games_list": [
-              {
-                "game_id": 39610,
-                "score": "77-84",
+                "game_id": 39634,
+                "score": "74-78",
                 "win": false,
-                "opponent_abbr": "GLI",
+                "opponent_abbr": "ECS",
                 "role": "away",
-                "opponent": "Euvic GTK Gliwice",
-                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/2310.png",
-                "date": "08.11.2026 15:00"
+                "opponent": "Energa Czarni Słupsk",
+                "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/8607.png",
+                "date": "07.12.2026 18:00"
               }
             ]
           }
