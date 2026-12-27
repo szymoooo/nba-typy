@@ -700,30 +700,17 @@
       "losses_home": 0,
       "losses_away": 3,
       "losses_walkovers": 0,
-      "possessions": 961,
-      "opponents_possessions": 956,
+      "possessions": 963,
+      "opponents_possessions": 959,
       "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
       "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t2277_l1_s2027.png?v=15",
-      "live_game": {
-        "game_id": 39657,
-        "score": "88-76",
-        "win": true,
-        "opponent_abbr": "BYD",
-        "role": "away",
-        "opponent": "Enea Łaciate Astoria Bydgoszcz",
-        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-        "date": "27.12.2026 20:00",
-        "draw": false,
-        "fiba_game_id": "2970673",
-        "win_prob": 50.0,
-        "info": "Q4 00:00"
-      },
+      "live_game": null,
       "logo_without_background_path": "teams-logos/t2277_l1_s2027.png?v=15",
       "streak": "WWLLWWWWWLWW",
       "seconds": 147000.0,
-      "pace": 78.4,
+      "pace": 78.6,
       "ot_number": 2,
-      "real_position": 7,
+      "real_position": 3,
       "games_list": [
         {
           "game_id": 39657,
@@ -733,8 +720,7 @@
           "role": "away",
           "opponent": "Enea Łaciate Astoria Bydgoszcz",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
-          "date": "27.12.2026 20:00",
-          "draw": false
+          "date": "27.12.2026 20:00"
         },
         {
           "game_id": 39650,
@@ -1030,15 +1016,15 @@
         }
       ],
       "points": 21,
-      "offensive_rating": 113.7,
-      "defensive_rating": 101.6,
+      "offensive_rating": 113.5,
+      "defensive_rating": 101.3,
       "wins_percent": 75.0,
-      "small_points_per_100_possessions": 113.7,
+      "small_points_per_100_possessions": 113.5,
       "avg_small_points_scored": 91.1,
       "avg_small_points_lost": 80.9,
-      "avg_possessions": 80.1,
-      "avg_opponents_possessions": 79.7,
-      "net_rating": 12.1,
+      "avg_possessions": 80.2,
+      "avg_opponents_possessions": 79.9,
+      "net_rating": 12.2,
       "small_points_plus_minus": 122,
       "small_points_ratio": 1.126,
       "position": 3
@@ -1067,7 +1053,7 @@
       "seconds": 156000.0,
       "pace": 76.5,
       "ot_number": 0,
-      "real_position": 3,
+      "real_position": 4,
       "games_list": [
         {
           "game_id": 39654,
@@ -1410,7 +1396,7 @@
       "seconds": 157500.0,
       "pace": 72.8,
       "ot_number": 1,
-      "real_position": 4,
+      "real_position": 5,
       "games_list": [
         {
           "game_id": 39653,
@@ -1753,7 +1739,7 @@
       "seconds": 144000.0,
       "pace": 76.2,
       "ot_number": 0,
-      "real_position": 5,
+      "real_position": 6,
       "games_list": [
         {
           "game_id": 39652,
@@ -2096,7 +2082,7 @@
       "seconds": 156000.0,
       "pace": 75.1,
       "ot_number": 0,
-      "real_position": 6,
+      "real_position": 7,
       "games_list": [
         {
           "game_id": 39653,
@@ -2429,30 +2415,17 @@
       "losses_home": 2,
       "losses_away": 5,
       "losses_walkovers": 0,
-      "possessions": 1025,
-      "opponents_possessions": 1018,
+      "possessions": 1028,
+      "opponents_possessions": 1020,
       "logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s24/350-350/4162.png",
       "server_logo_url": "https://pulsbasketu.com/images/teams-logos/t4_l1_s2027.png?v=15",
-      "live_game": {
-        "game_id": 39657,
-        "score": "76-88",
-        "win": false,
-        "opponent_abbr": "DZI",
-        "role": "home",
-        "opponent": "Dziki Warszawa",
-        "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-        "date": "27.12.2026 20:00",
-        "draw": false,
-        "fiba_game_id": "2970673",
-        "win_prob": 50.0,
-        "info": "Q4 00:00"
-      },
+      "live_game": null,
       "logo_without_background_path": "teams-logos/t4_l1_s2027.png?v=15",
       "streak": "LLLWLWWWWLLLW",
       "seconds": 157500.0,
-      "pace": 78.1,
+      "pace": 78.3,
       "ot_number": 1,
-      "real_position": 12,
+      "real_position": 8,
       "games_list": [
         {
           "game_id": 39657,
@@ -2462,8 +2435,7 @@
           "role": "home",
           "opponent": "Dziki Warszawa",
           "opponent_logo_url": "https://s1.static.esor.pzkosz.pl/internalfiles/image/kluby/s28/350-350/11257.png",
-          "date": "27.12.2026 20:00",
-          "draw": false
+          "date": "27.12.2026 20:00"
         },
         {
           "game_id": 39663,
@@ -2759,15 +2731,15 @@
         }
       ],
       "points": 19,
-      "offensive_rating": 106.7,
-      "defensive_rating": 107.4,
+      "offensive_rating": 106.4,
+      "defensive_rating": 107.2,
       "wins_percent": 46.2,
-      "small_points_per_100_possessions": 106.7,
+      "small_points_per_100_possessions": 106.4,
       "avg_small_points_scored": 84.2,
       "avg_small_points_lost": 84.1,
-      "avg_possessions": 78.8,
-      "avg_opponents_possessions": 78.3,
-      "net_rating": -0.7,
+      "avg_possessions": 79.1,
+      "avg_opponents_possessions": 78.5,
+      "net_rating": -0.8,
       "small_points_plus_minus": 1,
       "small_points_ratio": 1.001,
       "position": 8
@@ -2796,7 +2768,7 @@
       "seconds": 144000.0,
       "pace": 75.7,
       "ot_number": 0,
-      "real_position": 8,
+      "real_position": 9,
       "games_list": [
         {
           "game_id": 39652,
@@ -3139,7 +3111,7 @@
       "seconds": 157500.0,
       "pace": 73.9,
       "ot_number": 1,
-      "real_position": 9,
+      "real_position": 10,
       "games_list": [
         {
           "game_id": 39659,
@@ -3482,7 +3454,7 @@
       "seconds": 145500.0,
       "pace": 73.3,
       "ot_number": 1,
-      "real_position": 13,
+      "real_position": 11,
       "games_list": [
         {
           "game_id": 39659,
@@ -3825,7 +3797,7 @@
       "seconds": 144000.0,
       "pace": 75.7,
       "ot_number": 0,
-      "real_position": 10,
+      "real_position": 12,
       "games_list": [
         {
           "game_id": 39654,
@@ -4168,7 +4140,7 @@
       "seconds": 157500.0,
       "pace": 73.5,
       "ot_number": 1,
-      "real_position": 11,
+      "real_position": 13,
       "games_list": [
         {
           "game_id": 39658,
