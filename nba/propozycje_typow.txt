@@ -1,3 +1,6 @@
-Nets @ Trail Blazers -> Typ: Trail Blazers
-76ers @ Kings -> Typ: 76ers
-Rockets @ Lakers -> Typ: Lakers
+Pelicans @ Pistons -> Typ: Pistons
+Wizards @ Raptors -> Typ: Raptors
+Celtics @ Bulls -> Typ: Celtics
+76ers @ Suns -> Typ: 76ers
+Knicks @ Jazz -> Typ: Knicks
+Rockets @ Warriors -> Typ: Rockets
