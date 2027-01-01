@@ -1,14 +1,26 @@
 {
-  "generated_at": "2026-12-31T22:26:39.218909",
-  "date": "2027-01-01",
+  "generated_at": "2027-01-01T22:31:34.352127",
+  "date": "2027-01-02",
   "league": "PLK",
   "model": "gemini-2.5-flash",
   "data_source": "pulsbasketu.com",
   "matches": [
     {
-      "matchup": "Legia Warszawa @ PGE Start Lublin",
+      "matchup": "Energa Czarni Słupsk @ Górnik Zamek Książ Wałbrzych",
       "ai_pick": null,
-      "formula_pick": "PGE Start Lublin",
+      "formula_pick": "Górnik Zamek Książ Wałbrzych",
+      "note": "AI fallback"
+    },
+    {
+      "matchup": "Dziki Warszawa @ Arriva Lotto Twarde Pierniki Toruń",
+      "ai_pick": null,
+      "formula_pick": "Dziki Warszawa",
+      "note": "AI fallback"
+    },
+    {
+      "matchup": "WKS Śląsk Wrocław @ Tasomix Rosiek Stal Ostrów Wielkopolski",
+      "ai_pick": null,
+      "formula_pick": "WKS Śląsk Wrocław",
       "note": "AI fallback"
     }
   ]
